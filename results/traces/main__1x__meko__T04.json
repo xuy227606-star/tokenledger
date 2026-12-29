@@ -1,0 +1,630 @@
+{
+  "unit": "main:1x:meko:T04",
+  "task_id": "T04",
+  "arm": "meko",
+  "scale": "1x",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1105,
+      "output_tokens": 167,
+      "total_tokens": 1272,
+      "latency_ms": 891.7,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T04",
+        "service": "CloudSprint Dev Sandbox Free Plan",
+        "verdict": "REJECTED",
+        "blockers": [
+          "region_unavailable"
+        ],
+        "facts": {
+          "monthly_hours": 50,
+          "concurrent_sandboxes": 0,
+          "github_min_age_days": 90,
+          "singapore_region": false
+        },
+        "citations": [
+          "doc-03-cloudsprint-sandboxes.md"
+        ],
+        "rationale": "CloudSprint does not operate an APAC or Singapore region, which violates the Team Atlas Procurement Policy v3.3 region requirement. Signup requires no credit card, SMS, or KYC, and the 50-hour monthly cap is a hard cap."
+      },
+      "raw_text": "{\n \"task_id\": \"T04\",\n \"service\": \"CloudSprint Dev Sandbox Free Plan\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"region_unavailable\"\n ],\n \"facts\": {\n  \"monthly_hours\": 50,\n  \"concurrent_sandboxes\": 0,\n  \"github_min_age_days\": 90,\n  \"singapore_region\": false\n },\n \"citations\": [\n  \"doc-03-cloudsprint-sandboxes.md\"\n ],\n \"rationale\": \"CloudSprint does not operate an APAC or Singapore region, which violates the Team Atlas Procurement Policy v3.3 region requirement. Signup requires no credit card, SMS, or KYC, and the 50-hour monthly cap is a hard cap.\"\n}",
+      "prompt_chars": 4018,
+      "prompt_tokens_est": 1004,
+      "attempts": [],
+      "user_prompt_chars": 3225
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2144,
+      "output_tokens": 250,
+      "total_tokens": 2394,
+      "latency_ms": 1196.0,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T04",
+        "service": "CloudSprint Dev Sandbox Free Plan",
+        "verdict": "REJECTED",
+        "blockers": [
+          "region_unavailable"
+        ],
+        "facts": {
+          "monthly_hours": 50,
+          "concurrent_sandboxes": 0,
+          "github_min_age_days": 90,
+          "singapore_region": false
+        },
+        "citations": [
+          "doc-03-cloudsprint-sandboxes.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "CloudSprint has no Singapore/APAC region, violating P4 (region_unavailable). Signup requires no card, SMS, or KYC, and the 50-hour monthly cap is hard.",
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-03-cloudsprint-sandboxes.md"
+            ],
+            "to": [
+              "doc-03-cloudsprint-sandboxes.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing the procurement policy document"
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T04\",\n  \"service\": \"CloudSprint Dev Sandbox Free Plan\",\n  \"verdict\": \"REJECTED\",\n  \"blockers\": [\"region_unavailable\"],\n  \"facts\": {\n    \"monthly_hours\": 50,\n    \"concurrent_sandboxes\": 0,\n    \"github_min_age_days\": 90,\n    \"singapore_region\": false\n  },\n  \"citations\": [\"doc-03-cloudsprint-sandboxes.md\", \"doc-14-atlas-procurement-policy.md\"],\n  \"rationale\": \"CloudSprint has no Singapore/APAC region, violating P4 (region_unavailable). Signup requires no card, SMS, or KYC, and the 50-hour monthly cap is hard.\",\n  \"corrections\": [\n    {\n      \"field\": \"citations\",\n      \"from\": [\"doc-03-cloudsprint-sandboxes.md\"],\n      \"to\": [\"doc-03-cloudsprint-sandboxes.md\", \"doc-14-atlas-procurement-policy.md\"],\n      \"reason\": \"Policy requires citing the procurement policy document\"\n    }\n  ]\n}",
+      "prompt_chars": 7728,
+      "prompt_tokens_est": 1932,
+      "attempts": [],
+      "user_prompt_chars": 6001
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1860,
+      "output_tokens": 210,
+      "total_tokens": 2070,
+      "latency_ms": 1004.6,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T04",
+        "service": "CloudSprint Dev Sandbox Free Plan",
+        "verdict": "REJECTED",
+        "blockers": [
+          "region_unavailable"
+        ],
+        "facts": {
+          "monthly_hours": 50,
+          "concurrent_sandboxes": 5,
+          "github_min_age_days": 90,
+          "singapore_region": false
+        },
+        "citations": [
+          "doc-03-cloudsprint-sandboxes.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "CloudSprint offers no Singapore/APAC region, triggering the region_unavailable blocker under the Team Atlas Procurement Policy v3.3. The free plan allows 5 concurrent sandboxes with a hard 50-hour monthly cap, and the December 2026 changelog confirms no changes to CloudSprint or the policy."
+      },
+      "raw_text": "{\n \"task_id\": \"T04\",\n \"service\": \"CloudSprint Dev Sandbox Free Plan\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"region_unavailable\"\n ],\n \"facts\": {\n  \"monthly_hours\": 50,\n  \"concurrent_sandboxes\": 5,\n  \"github_min_age_days\": 90,\n  \"singapore_region\": false\n },\n \"citations\": [\n  \"doc-03-cloudsprint-sandboxes.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"CloudSprint offers no Singapore/APAC region, triggering the region_unavailable blocker under the Team Atlas Procurement Policy v3.3. The free plan allows 5 concurrent sandboxes with a hard 50-hour monthly cap, and the December 2026 changelog confirms no changes to CloudSprint or the policy.\"\n}",
+      "prompt_chars": 6148,
+      "prompt_tokens_est": 1537,
+      "attempts": [],
+      "user_prompt_chars": 5597
+    }
+  ],
+  "final_answer": {
+    "task_id": "T04",
+    "service": "CloudSprint Dev Sandbox Free Plan",
+    "verdict": "REJECTED",
+    "blockers": [
+      "region_unavailable"
+    ],
+    "facts": {
+      "monthly_hours": 50,
+      "concurrent_sandboxes": 5,
+      "github_min_age_days": 90,
+      "singapore_region": false
+    },
+    "citations": [
+      "doc-03-cloudsprint-sandboxes.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "CloudSprint offers no Singapore/APAC region, triggering the region_unavailable blocker under the Team Atlas Procurement Policy v3.3. The free plan allows 5 concurrent sandboxes with a hard 50-hour monthly cap, and the December 2026 changelog confirms no changes to CloudSprint or the policy."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 5109,
+    "output_tokens": 627,
+    "total_tokens": 5736,
+    "latency_ms": 3092.3,
+    "meko_metered_calls": 10,
+    "meko_calls": 14,
+    "meko_overhead_ms": 12622.8,
+    "meko_response_bytes": 95308
+  },
+  "meko": {
+    "scout": {
+      "conversation_id": "a73b266c655d4c4da257949d4d072e9a",
+      "chunks": [
+        {
+          "chunk_id": "491d055a-cde4-5c2f-9c06-7b065dabd40f",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.955836177049434,
+          "distance": 0.4034024984384067,
+          "match_type": "hybrid",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier > Signup and verification\n\nCredit card required: Yes. A payment card is required for identity verification; a temporary $1.00 authorization hold is placed and released within 7 days.SMS verification: Not required.KYC: Not required."
+        },
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9200909907607545,
+          "distance": 0.45121127582519116,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        },
+        {
+          "chunk_id": "1157f848-e021-5552-9c2f-f4333c116bf5",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.8431770222783576,
+          "distance": 0.4314785393765793,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Signup and verification\n\nCredit card required: No.SMS verification: Not required.KYC: Not required — email verification only."
+        },
+        {
+          "chunk_id": "2efffdbe-3f5f-51ab-9d60-c359976d3aeb",
+          "doc": "doc-03-cloudsprint-sandboxes.md",
+          "score": 0.8306250805454605,
+          "distance": 0.3624758815882385,
+          "match_type": "hybrid",
+          "text": "Section: CloudSprint — Dev Sandbox Free Plan > Signup and verification\n\nSignup method: GitHub OAuth.GitHub account age: the GitHub account must be at least 90 days old.Credit card required: No.SMS verification: Not required.KYC: Not required."
+        },
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.7734340031580395,
+          "distance": 0.3961477052287996,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        },
+        {
+          "chunk_id": "6f66caf9-7ada-514e-a60e-e9aaa4a4ffbc",
+          "doc": "doc-03-cloudsprint-sandboxes.md",
+          "score": 0.7014094115530142,
+          "distance": 0.32160399163505426,
+          "match_type": "semantic",
+          "text": "Section: CloudSprint — Dev Sandbox Free Plan > Region availability\n\nAvailable regions: us-west-2 and eu-west-1 only. CloudSprint does not operate an APAC or Singapore region, and there is no waitlist for one."
+        },
+        {
+          "chunk_id": "ef66454c-c180-5d66-ae23-917b68292650",
+          "doc": "doc-03-cloudsprint-sandboxes.md",
+          "score": 0.5216162348293886,
+          "distance": 0.4299429688514347,
+          "match_type": "hybrid",
+          "text": "Section: CloudSprint — Dev Sandbox Free Plan > Limits and billing\n\nAfter 50 hours per month, sandboxes are stopped (hard cap) until the next calendar month.Paid plan: $0.18 per sandbox-hour, prepaid credits only; no card is stored for the free plan."
+        },
+        {
+          "chunk_id": "75c8a5ee-4539-5855-9c2d-6af90e70539a",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.2819590520992976,
+          "distance": 0.466546164632453,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-10 — Nimbus Cloud (doc-01)\n\nAlways Free ARM tier expanded from 2 vCPU / 4 GB RAM / 100 GB block storage to 4 vCPU / 24 GB RAM / 200 GB block storage.Outbound data transfer is unchanged at 10 TB per month."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "CloudSprint free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 4,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 4000,
+              "knowledge_base": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 1800,
+                "tokens_saved": 2200
+              },
+              "tokens_saved": 107200
+            }
+          },
+          {
+            "query": "CloudSprint free tier specifications limits quota credit billing auto-recharge hard cap December 2026 changelog update",
+            "returned": 4,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 4000,
+              "knowledge_base": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 1800,
+                "tokens_saved": 2200
+              },
+              "tokens_saved": 107200
+            }
+          }
+        ],
+        "pool_size": 8,
+        "selected": 8,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "d711c75b-85fd-4a85-981a-6de04ad4accc",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T04][SCOUT] ScoutAgent draft for Screen CloudSprint dev sandbox free plan: {\"task_id\": \"T04\", \"service\": \"CloudSprint Dev Sandbox Free Plan\", \"verdict\": \"REJECTED\", \"blockers\": [\"region_unavailable\"], \"facts\": {\"monthly_hours\": 50, \"concurrent_sandboxes\": 0, \"github_min_age_days\": 90, \"singapore_region\": false}, \"citations\": [\"doc-03-cloudsprint-sandboxes.md\"], \"rationale\": \"CloudSprint does not operate an APAC or Singapore region, which violates the Team Atlas Procurement Policy v3.3 region requirement. Signup requires no credit card, SMS, or KYC, and the 50-hour monthly cap is a hard cap.\"}",
+        "text_chars": 613
+      }
+    },
+    "verifier": {
+      "conversation_id": "2d03d37d65804e95ac28a484c2e37232",
+      "memory_hits": [
+        {
+          "memory_id": "d711c75b-85fd-4a85-981a-6de04ad4accc",
+          "memory": "[TOKENLEDGER][T04][SCOUT] ScoutAgent draft for Screen CloudSprint dev sandbox free plan: {\"task_id\": \"T04\", \"service\": \"CloudSprint Dev Sandbox Free Plan\", \"verdict\": \"REJECTED\", \"blockers\": [\"region_unavailable\"], \"facts\": {\"monthly_hours\": 50, \"concurrent_sandboxes\": 0, \"github_min_age_days\": 90, \"singapore_region\": false}, \"citations\": [\"doc-03-cloudsprint-sandboxes.md\"], \"rationale\": \"CloudSprint does not operate an APAC or Singapore region, which violates the Team Atlas Procurement Policy v3.3 region requirement. Signup requires no credit card, SMS, or KYC, and the 50-hour monthly cap is a hard cap.\"}",
+          "score": 0.7757759154777711,
+          "metadata": {
+            "unit": "main:1x:meko:T04",
+            "task_id": "T04",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "e8272adf-029a-4f9c-a175-8482bfe4c4bb",
+          "memory": "[TOKENLEDGER][T01][SCOUT] ScoutAgent draft for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"}",
+          "score": 0.6246408807808218,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "07c226f9-e170-4aab-b9be-f9cfc36c30d8",
+          "memory": "[TOKENLEDGER][T02][SCOUT] ScoutAgent draft for Screen Aether LLM API free tier: {\"task_id\": \"T02\", \"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"daily_input_tokens\": 2000000, \"daily_output_tokens\": 1000000, \"rpm\": 20, \"context_window_tokens\": 0, \"singapore_supported\": true}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API's free tier requires no credit card, SMS, or KYC, supports Singapore, and is hard-capped with no auto-charge, so no policy blockers apply. Effective limits after changelog updates are 2,000,000 input and 1,000,000 output tokens per day and 20 RPM; the context window is not stated in the retrieved context.\"}",
+          "score": 0.5679194705965304,
+          "metadata": {
+            "unit": "main:1x:meko:T02",
+            "task_id": "T02",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 3
+      },
+      "chunks": [
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9987634837725772,
+          "distance": 0.23590227968997812,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "962adb66-8008-51f6-bb62-ada60d12cec1",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9974098412005254,
+          "distance": 0.3048803886259809,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > How the screening works\n\nRead the vendor's latest values (vendor document plus changelog).Check each hard rule P1–P7 against those values.Collect every blocker code that applies. If the list is empty the service is APPROVED; otherwise it is REJECTED.Record non-policy gates (for example, GitHub account age) as operational notes without a blocker code.Cite the vendor document, the changelog if a value was superseded, and this policy."
+        },
+        {
+          "chunk_id": "bbf7deb4-6475-5084-95a6-27fb04d68234",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9938702913832509,
+          "distance": 0.289138399433277,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Notes\n\nA service is APPROVED only if it violates none of P1–P7; otherwise it is REJECTED.Non-policy gates (for example, a minimum GitHub account age) do not by themselves trigger a blocker code, but they should be recorded as operational notes.The Team Atlas vendor watch publishes updates in doc-13-changelog-2026-12.md. The changelog supersedes the vendor documents' \"last reviewed\" values.Provenance: every document in this vendor pack is synthetic and was written for the TokenLedger benchmark; the vendors, prices and policies are fictional."
+        },
+        {
+          "chunk_id": "2efffdbe-3f5f-51ab-9d60-c359976d3aeb",
+          "doc": "doc-03-cloudsprint-sandboxes.md",
+          "score": 0.5062044244573991,
+          "distance": 0.45638519567316016,
+          "match_type": "hybrid",
+          "text": "Section: CloudSprint — Dev Sandbox Free Plan > Signup and verification\n\nSignup method: GitHub OAuth.GitHub account age: the GitHub account must be at least 90 days old.Credit card required: No.SMS verification: Not required.KYC: Not required."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Team Atlas Procurement Policy v3.3 hard rules P1 P2 P3 P4 P5 P6 P7 blocker codes CloudSprint",
+            "returned": 5,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 3000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 4000
+              },
+              "tokens_saved": 105000
+            }
+          },
+          {
+            "query": "CloudSprint free tier signup verification credit card SMS KYC region Singapore commercial use billing limits December 2026 changelog update",
+            "returned": 1,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 110000
+            }
+          }
+        ],
+        "pool_size": 6,
+        "selected": 4,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "7232056b-1004-4617-9dd1-d8655d955c29",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T04][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen CloudSprint dev sandbox free plan: {\"task_id\": \"T04\", \"service\": \"CloudSprint Dev Sandbox Free Plan\", \"verdict\": \"REJECTED\", \"blockers\": [\"region_unavailable\"], \"facts\": {\"monthly_hours\": 50, \"concurrent_sandboxes\": 0, \"github_min_age_days\": 90, \"singapore_region\": false}, \"citations\": [\"doc-03-cloudsprint-sandboxes.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"CloudSprint has no Singapore/APAC region, violating P4 (region_unavailable). Signup requires no card, SMS, or KYC, and the 50-hour monthly cap is hard.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-03-cloudsprint-sandboxes.md\"], \"to\": [\"doc-03-cloudsprint-sandboxes.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the procurement policy document\"}]",
+        "text_chars": 834
+      }
+    },
+    "synthesizer": {
+      "conversation_id": "8d33cd19fef14792a7f2bac3957d90f6",
+      "memory_hits": [
+        {
+          "memory_id": "7232056b-1004-4617-9dd1-d8655d955c29",
+          "memory": "[TOKENLEDGER][T04][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen CloudSprint dev sandbox free plan: {\"task_id\": \"T04\", \"service\": \"CloudSprint Dev Sandbox Free Plan\", \"verdict\": \"REJECTED\", \"blockers\": [\"region_unavailable\"], \"facts\": {\"monthly_hours\": 50, \"concurrent_sandboxes\": 0, \"github_min_age_days\": 90, \"singapore_region\": false}, \"citations\": [\"doc-03-cloudsprint-sandboxes.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"CloudSprint has no Singapore/APAC region, violating P4 (region_unavailable). Signup requires no card, SMS, or KYC, and the 50-hour monthly cap is hard.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-03-cloudsprint-sandboxes.md\"], \"to\": [\"doc-03-cloudsprint-sandboxes.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the procurement policy document\"}]",
+          "score": 0.6699478266182947,
+          "metadata": {
+            "unit": "main:1x:meko:T04",
+            "task_id": "T04",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "d711c75b-85fd-4a85-981a-6de04ad4accc",
+          "memory": "[TOKENLEDGER][T04][SCOUT] ScoutAgent draft for Screen CloudSprint dev sandbox free plan: {\"task_id\": \"T04\", \"service\": \"CloudSprint Dev Sandbox Free Plan\", \"verdict\": \"REJECTED\", \"blockers\": [\"region_unavailable\"], \"facts\": {\"monthly_hours\": 50, \"concurrent_sandboxes\": 0, \"github_min_age_days\": 90, \"singapore_region\": false}, \"citations\": [\"doc-03-cloudsprint-sandboxes.md\"], \"rationale\": \"CloudSprint does not operate an APAC or Singapore region, which violates the Team Atlas Procurement Policy v3.3 region requirement. Signup requires no credit card, SMS, or KYC, and the 50-hour monthly cap is a hard cap.\"}",
+          "score": 0.6588276663400549,
+          "metadata": {
+            "unit": "main:1x:meko:T04",
+            "task_id": "T04",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "e8272adf-029a-4f9c-a175-8482bfe4c4bb",
+          "memory": "[TOKENLEDGER][T01][SCOUT] ScoutAgent draft for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"}",
+          "score": 0.4982928385759089,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "55b06422-cfd4-4d6e-9d6f-da1375a79cda",
+          "memory": "[TOKENLEDGER][T01][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"to\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the policy document.\"}]",
+          "score": 0.48990392880225386,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 4
+      },
+      "chunks": [
+        {
+          "chunk_id": "00ee9f58-b1e6-5f72-a869-d6526543f6dd",
+          "doc": "doc-03-cloudsprint-sandboxes.md",
+          "score": 0.8381421535131154,
+          "distance": 0.32551239415912536,
+          "match_type": "hybrid",
+          "text": "Section: CloudSprint — Dev Sandbox Free Plan\n\nDoc ID: doc-03-cloudsprint-sandboxesPublisher: CloudSprintLast reviewed: 2026-11-15"
+        },
+        {
+          "chunk_id": "3aecefd0-cca1-5af3-81e3-3cf6fc70cd3e",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.8270852072992906,
+          "distance": 0.4530674828705722,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > No-change notices\n\nCloudSprint, BountyBoard, Orbital GPU, Kite Messaging, Honeydew Data, Northstar Sandbox, Quartz Vector, Vanta Compute and the Team Atlas Procurement Policy had no changes in December 2026."
+        },
+        {
+          "chunk_id": "ef66454c-c180-5d66-ae23-917b68292650",
+          "doc": "doc-03-cloudsprint-sandboxes.md",
+          "score": 0.6622451493991988,
+          "distance": 0.36704259078272927,
+          "match_type": "hybrid",
+          "text": "Section: CloudSprint — Dev Sandbox Free Plan > Limits and billing\n\nAfter 50 hours per month, sandboxes are stopped (hard cap) until the next calendar month.Paid plan: $0.18 per sandbox-hour, prepaid credits only; no card is stored for the free plan."
+        },
+        {
+          "chunk_id": "0c879fdd-add9-5da0-a67b-b755bcf9fc2f",
+          "doc": "doc-03-cloudsprint-sandboxes.md",
+          "score": 0.64042412022745,
+          "distance": 0.4217604303800859,
+          "match_type": "hybrid",
+          "text": "Section: CloudSprint — Dev Sandbox Free Plan > Free plan\n\nSandboxes are ephemeral containers with a persistent 10 GB volume each.\n\nItem: Concurrent sandboxes; Allowance: 5\nItem: Resources per sandbox; Allowance: 4 vCPU / 8 GB RAM\nItem: Monthly runtime; Allowance: 50 hours\nItem: Idle timeout; Allowance: 2 hours"
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "CloudSprint free tier Screen CloudSprint dev sandbox free plan final answer policy hard rules blocker codes December 2026 changelog citations",
+            "returned": 9,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 9000,
+              "knowledge_base": {
+                "tokens_sent": 9000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 7000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 8000
+              },
+              "tokens_saved": 101000
+            }
+          }
+        ],
+        "pool_size": 9,
+        "selected": 4,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "turn": {
+        "message_id": "56e55035ce86071ad4c460730ae2b08b",
+        "status": "accepted"
+      }
+    },
+    "ops": [
+      {
+        "tool": "conversation_create",
+        "agent": "scout",
+        "latency_ms": 265.8,
+        "response_bytes": 346,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1702.3,
+        "response_bytes": 13470,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1538.9,
+        "response_bytes": 13527,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "scout",
+        "latency_ms": 492.2,
+        "response_bytes": 772,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "verifier",
+        "latency_ms": 259.4,
+        "response_bytes": 355,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "verifier",
+        "latency_ms": 765.9,
+        "response_bytes": 3819,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1710.6,
+        "response_bytes": 24307,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1735.3,
+        "response_bytes": 13237,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "verifier",
+        "latency_ms": 487.9,
+        "response_bytes": 1013,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "synthesizer",
+        "latency_ms": 254.2,
+        "response_bytes": 364,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 725.5,
+        "response_bytes": 5542,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1563.8,
+        "response_bytes": 18411,
+        "ok": true
+      },
+      {
+        "tool": "conversation_add_message",
+        "agent": "synth",
+        "latency_ms": 832.6,
+        "response_bytes": 127,
+        "ok": true
+      },
+      {
+        "tool": "track_token_usage",
+        "agent": "synth",
+        "latency_ms": 288.4,
+        "response_bytes": 18,
+        "ok": true
+      }
+    ]
+  }
+}

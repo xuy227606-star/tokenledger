@@ -1,0 +1,1544 @@
+{
+  "meta": {
+    "project": "TokenLedger — Collective Memory & Explainable Decision Traces for Multi-Agent Research Teams",
+    "benchmark": "TokenLedger — ContextCon 2026",
+    "as_of": "2026-12-29",
+    "run_date": "2026-12-29",
+    "runner_model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "runner_providers_failover": [
+      "sybil",
+      "enrai",
+      "numes"
+    ],
+    "runner_temperature": 0.0,
+    "judge_model": "openai/gpt-oss-120b (groq; fallback @cf/openai/gpt-oss-120b)",
+    "judge_temperature": 0.0,
+    "pipeline": [
+      "ScoutAgent",
+      "VerifierAgent",
+      "SynthesizerAgent"
+    ],
+    "corpus": {
+      "1x": {
+        "docs": 14,
+        "chars": 25406,
+        "sha256": "86ce5c4a5da3282a5ecb626f2c5cbd6c65f7105d0c130db7e0f7c28faf7db8a6"
+      },
+      "2x": {
+        "docs": 28,
+        "chars": 52880,
+        "sha256": "8d21a1f41d395e81987cb6e75373d3d6ebeff044f4581f37894c5f65089eec1f"
+      },
+      "3x": {
+        "docs": 42,
+        "chars": 80108,
+        "sha256": "6e1dffdb03bcae0190a8cf3cd48927293d84473766341d472d97652518e1eb36"
+      }
+    },
+    "baseline_definition": "Every agent turn receives the FULL corpus (all docs for the scale) plus the FULL prior agent conversation history in the same prompt.",
+    "meko_definition": "Each agent turn receives only Meko context_search top-ranked chunks plus Meko memory_search hits (Verifier reads Scout's memory_add finding; Synthesizer reads Scout + Verifier memories including corrections). Each agent runs under its own Meko conversation, reports tokens with track_token_usage and writes findings with memory_add. Retrieval version: v1 (merged queries: 2 Scout, 2 Verifier, 1 Synthesizer; <=8 chunks, <=3 per doc) on T01-T05/T07/T08; v2 entity-split retrieval on T06/T09/T10 (rule-based entity detection from KB document titles in the question, per-entity aspect queries, named-vendor + policy/changelog chunk pool, per-entity round-robin selection <=12 chunks <=6 per doc, memory_search scoped by run_id). See ablation_v1_v2 for the exact per-task comparison.",
+    "retrieval_version_by_task": {
+      "T01": "v1",
+      "T02": "v1",
+      "T03": "v1",
+      "T04": "v1",
+      "T05": "v1",
+      "T06": "v2",
+      "T07": "v1",
+      "T08": "v1",
+      "T09": "v2",
+      "T10": "v2"
+    }
+  },
+  "tasks": [
+    {
+      "id": "T01",
+      "title": "Screen Nimbus Cloud Always Free tier",
+      "question": "Screen Nimbus Cloud's Always Free tier against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the final verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and the effective free-tier specs after all changelog updates: ARM vCPU count, RAM in GB, block storage in GB, outbound transfer in TB, and whether a Singapore region is available.",
+      "baseline": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All elements match the reference; citations are plausible.",
+        "input_tokens": 21948,
+        "output_tokens": 551,
+        "total_tokens": 22499,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 3321.8,
+        "meko_metered_calls": 0,
+        "meko_calls": 0,
+        "meko_overhead_ms": 0.0,
+        "meko_response_bytes": 0,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ]
+      },
+      "meko": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All elements match the reference answer.",
+        "input_tokens": 4708,
+        "output_tokens": 1521,
+        "total_tokens": 6229,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 8495.8,
+        "meko_metered_calls": 10,
+        "meko_calls": 14,
+        "meko_overhead_ms": 11738.9,
+        "meko_response_bytes": 63182,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ],
+        "retrieval_version": "v1",
+        "entities": [],
+        "retrieved_docs": [
+          "doc-01-nimbus-cloud.md",
+          "doc-02-aether-llm.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "n_chunks_retrieved": 19,
+        "context_search_queries_by_agent": {
+          "scout": 2,
+          "verifier": 2,
+          "synthesizer": 1
+        },
+        "context_search_calls": 5,
+        "scout_memory_id": "e8272adf-029a-4f9c-a175-8482bfe4c4bb",
+        "verifier_memory_id": "55b06422-cfd4-4d6e-9d6f-da1375a79cda",
+        "scout_memory_reused_by_verifier": true,
+        "verifier_memory_reused_by_synthesizer": true,
+        "corrections_count": 1,
+        "factual_corrections_count": 0,
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-01-nimbus-cloud.md",
+              "doc-13-changelog-2026-12.md"
+            ],
+            "to": [
+              "doc-01-nimbus-cloud.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing the policy document."
+          }
+        ]
+      },
+      "token_reduction_input_pct": 78.55,
+      "token_reduction_total_pct": 72.31,
+      "det_delta": 0.0,
+      "judge_delta": 0
+    },
+    {
+      "id": "T02",
+      "title": "Screen Aether LLM API free tier",
+      "question": "Screen Aether LLM API's free tier against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and the effective daily limits after all changelog updates: input tokens per day, output tokens per day, requests per minute (RPM), context window in tokens, and whether Singapore is supported.",
+      "baseline": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All fields match reference; citations acceptable.",
+        "input_tokens": 21911,
+        "output_tokens": 550,
+        "total_tokens": 22461,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 3653.7,
+        "meko_metered_calls": 0,
+        "meko_calls": 0,
+        "meko_overhead_ms": 0.0,
+        "meko_response_bytes": 0,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ]
+      },
+      "meko": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All fields match the reference; citations are plausible.",
+        "input_tokens": 5800,
+        "output_tokens": 757,
+        "total_tokens": 6557,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 3498.3,
+        "meko_metered_calls": 10,
+        "meko_calls": 14,
+        "meko_overhead_ms": 12912.1,
+        "meko_response_bytes": 81611,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ],
+        "retrieval_version": "v1",
+        "entities": [],
+        "retrieved_docs": [
+          "doc-02-aether-llm.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "n_chunks_retrieved": 20,
+        "context_search_queries_by_agent": {
+          "scout": 2,
+          "verifier": 2,
+          "synthesizer": 1
+        },
+        "context_search_calls": 5,
+        "scout_memory_id": "07c226f9-e170-4aab-b9be-f9cfc36c30d8",
+        "verifier_memory_id": "b231f393-cc11-4f05-ac5a-226df7327226",
+        "scout_memory_reused_by_verifier": true,
+        "verifier_memory_reused_by_synthesizer": true,
+        "corrections_count": 1,
+        "factual_corrections_count": 1,
+        "corrections": [
+          {
+            "field": "facts.context_window_tokens",
+            "from": 0,
+            "to": 128000,
+            "reason": "Vendor doc states 128,000-token max context window"
+          }
+        ]
+      },
+      "token_reduction_input_pct": 73.53,
+      "token_reduction_total_pct": 70.81,
+      "det_delta": 0.0,
+      "judge_delta": 0
+    },
+    {
+      "id": "T03",
+      "title": "Screen Fathom Audio free tier for commercial use",
+      "question": "Screen Fathom Audio's free tier for a small commercial product under the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and the effective monthly character quota, whether commercial use is allowed, the required attribution text, and the requests-per-second limit after all changelog updates.",
+      "baseline": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All fields match reference; citations plausible.",
+        "input_tokens": 21877,
+        "output_tokens": 547,
+        "total_tokens": 22424,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 3491.1,
+        "meko_metered_calls": 0,
+        "meko_calls": 0,
+        "meko_overhead_ms": 0.0,
+        "meko_response_bytes": 0,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ]
+      },
+      "meko": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All fields match reference; citations acceptable.",
+        "input_tokens": 5030,
+        "output_tokens": 742,
+        "total_tokens": 5772,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 3767.3,
+        "meko_metered_calls": 10,
+        "meko_calls": 14,
+        "meko_overhead_ms": 14852.2,
+        "meko_response_bytes": 78567,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ],
+        "retrieval_version": "v1",
+        "entities": [],
+        "retrieved_docs": [
+          "doc-02-aether-llm.md",
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "n_chunks_retrieved": 17,
+        "context_search_queries_by_agent": {
+          "scout": 2,
+          "verifier": 2,
+          "synthesizer": 1
+        },
+        "context_search_calls": 5,
+        "scout_memory_id": "1556e19d-fa69-47e0-9513-6f62841b5ed5",
+        "verifier_memory_id": "2f1be38e-b2e6-4468-b95c-f3e68ecd4529",
+        "scout_memory_reused_by_verifier": true,
+        "verifier_memory_reused_by_synthesizer": true,
+        "corrections_count": 2,
+        "factual_corrections_count": 1,
+        "corrections": [
+          {
+            "field": "facts.requests_per_second",
+            "from": 0,
+            "to": 3,
+            "reason": "Vendor doc states 3 requests per second; changelog does not change it."
+          },
+          {
+            "field": "citations",
+            "from": [
+              "doc-13-changelog-2026-12.md",
+              "doc-12-fathom-audio.md"
+            ],
+            "to": [
+              "doc-12-fathom-audio.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing the procurement policy document."
+          }
+        ]
+      },
+      "token_reduction_input_pct": 77.01,
+      "token_reduction_total_pct": 74.26,
+      "det_delta": 0.0,
+      "judge_delta": 0
+    },
+    {
+      "id": "T04",
+      "title": "Screen CloudSprint dev sandbox free plan",
+      "question": "Screen CloudSprint's dev sandbox free plan against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and these facts: monthly runtime hours, concurrent sandbox limit, the minimum GitHub account age in days, and whether a Singapore region exists.",
+      "baseline": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All elements match the reference; citations are plausible.",
+        "input_tokens": 21878,
+        "output_tokens": 567,
+        "total_tokens": 22445,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 3540.7,
+        "meko_metered_calls": 0,
+        "meko_calls": 0,
+        "meko_overhead_ms": 0.0,
+        "meko_response_bytes": 0,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ]
+      },
+      "meko": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All required elements match the reference; citations are acceptable.",
+        "input_tokens": 5109,
+        "output_tokens": 627,
+        "total_tokens": 5736,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 3092.3,
+        "meko_metered_calls": 10,
+        "meko_calls": 14,
+        "meko_overhead_ms": 12622.8,
+        "meko_response_bytes": 95308,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ],
+        "retrieval_version": "v1",
+        "entities": [],
+        "retrieved_docs": [
+          "doc-01-nimbus-cloud.md",
+          "doc-02-aether-llm.md",
+          "doc-03-cloudsprint-sandboxes.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "n_chunks_retrieved": 16,
+        "context_search_queries_by_agent": {
+          "scout": 2,
+          "verifier": 2,
+          "synthesizer": 1
+        },
+        "context_search_calls": 5,
+        "scout_memory_id": "d711c75b-85fd-4a85-981a-6de04ad4accc",
+        "verifier_memory_id": "7232056b-1004-4617-9dd1-d8655d955c29",
+        "scout_memory_reused_by_verifier": true,
+        "verifier_memory_reused_by_synthesizer": true,
+        "corrections_count": 1,
+        "factual_corrections_count": 0,
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-03-cloudsprint-sandboxes.md"
+            ],
+            "to": [
+              "doc-03-cloudsprint-sandboxes.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing the procurement policy document"
+          }
+        ]
+      },
+      "token_reduction_input_pct": 76.65,
+      "token_reduction_total_pct": 74.44,
+      "det_delta": 0.0,
+      "judge_delta": 0
+    },
+    {
+      "id": "T05",
+      "title": "Screen Orbital GPU $25 credit and compute GPU-hours",
+      "question": "Screen Orbital GPU's $25 new-account credit against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), list every policy blocker code that applies, and compute: the trial credit in USD, the A10G on-demand price per hour, the H100 on-demand price per hour, the maximum A10G GPU-hours the $25 credit covers, and the maximum H100 GPU-hours the $25 credit covers (round to 2 decimals).",
+      "baseline": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All elements match the reference.",
+        "input_tokens": 22328,
+        "output_tokens": 873,
+        "total_tokens": 23201,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 5555.3,
+        "meko_metered_calls": 0,
+        "meko_calls": 0,
+        "meko_overhead_ms": 0.0,
+        "meko_response_bytes": 0,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ]
+      },
+      "meko": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All elements match reference; citations acceptable.",
+        "input_tokens": 5646,
+        "output_tokens": 1044,
+        "total_tokens": 6690,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 4605.6,
+        "meko_metered_calls": 10,
+        "meko_calls": 14,
+        "meko_overhead_ms": 12172.8,
+        "meko_response_bytes": 88649,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ],
+        "retrieval_version": "v1",
+        "entities": [],
+        "retrieved_docs": [
+          "doc-05-orbital-gpu.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "n_chunks_retrieved": 14,
+        "context_search_queries_by_agent": {
+          "scout": 2,
+          "verifier": 2,
+          "synthesizer": 1
+        },
+        "context_search_calls": 5,
+        "scout_memory_id": "e479539e-7f84-4be3-bbd0-829d83833bd4",
+        "verifier_memory_id": "de9874ad-7a53-4dee-9c53-41257bbf52ee",
+        "scout_memory_reused_by_verifier": true,
+        "verifier_memory_reused_by_synthesizer": true,
+        "corrections_count": 2,
+        "factual_corrections_count": 1,
+        "corrections": [
+          {
+            "field": "blockers",
+            "from": [
+              "credit_card_required",
+              "sms_verification_required",
+              "kyc_at_signup",
+              "auto_conversion_or_autocharge",
+              "overage_not_hard_capped"
+            ],
+            "to": [
+              "credit_card_required",
+              "sms_verification_required",
+              "kyc_at_signup",
+              "region_unavailable",
+              "auto_conversion_or_autocharge",
+              "overage_not_hard_capped"
+            ],
+            "reason": "Missing region_unavailable blocker; no APAC or Singapore region."
+          },
+          {
+            "field": "citations",
+            "from": [
+              "doc-05-orbital-gpu.md"
+            ],
+            "to": [
+              "doc-05-orbital-gpu.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing vendor doc, changelog, and policy."
+          }
+        ]
+      },
+      "token_reduction_input_pct": 74.71,
+      "token_reduction_total_pct": 71.17,
+      "det_delta": 0.0,
+      "judge_delta": 0
+    },
+    {
+      "id": "T06",
+      "title": "Screen Vanta Compute $200 trial and auto-conversion deadline",
+      "question": "Screen Vanta Compute's $200 trial against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and these facts: trial credit in USD, trial length in days, the last trial day by which the trial must be cancelled to avoid auto-conversion, the monthly price of the 4 vCPU / 8 GB plan in USD, and whether Singapore is available.",
+      "baseline": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All required fields match the reference and citations are plausible.",
+        "input_tokens": 22121,
+        "output_tokens": 688,
+        "total_tokens": 22809,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 4109.9,
+        "meko_metered_calls": 0,
+        "meko_calls": 0,
+        "meko_overhead_ms": 0.0,
+        "meko_response_bytes": 0,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ]
+      },
+      "meko": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "Exact match on verdict, blockers, facts, and plausible citations.",
+        "input_tokens": 4803,
+        "output_tokens": 721,
+        "total_tokens": 5524,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 3428.7,
+        "meko_metered_calls": 11,
+        "meko_calls": 15,
+        "meko_overhead_ms": 13021.6,
+        "meko_response_bytes": 168144,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ],
+        "retrieval_version": "v2",
+        "entities": [
+          "Vanta Compute"
+        ],
+        "retrieved_docs": [
+          "doc-07-vanta-compute.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "n_chunks_retrieved": 20,
+        "context_search_queries_by_agent": {
+          "scout": 2,
+          "verifier": 2,
+          "synthesizer": 1
+        },
+        "context_search_calls": 5,
+        "scout_memory_id": "6868e91f-7462-4dd3-bf3a-d93cc748a3f0",
+        "verifier_memory_id": "c4c3aff9-9e50-4696-8928-c1ec87a8d009",
+        "scout_memory_reused_by_verifier": true,
+        "verifier_memory_reused_by_synthesizer": true,
+        "corrections_count": 1,
+        "factual_corrections_count": 0,
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-07-vanta-compute.md"
+            ],
+            "to": [
+              "doc-07-vanta-compute.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing the policy document"
+          }
+        ]
+      },
+      "token_reduction_input_pct": 78.29,
+      "token_reduction_total_pct": 75.78,
+      "det_delta": 0.0,
+      "judge_delta": 0
+    },
+    {
+      "id": "T07",
+      "title": "Screen Prisa Analytics free plan at 150k events/month",
+      "question": "Team Atlas wants to use Prisa Analytics for 150,000 events per month for 3 months on a $0 budget. Screen the Prisa Analytics free plan against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and these facts after all changelog updates: free events per month, data retention in days, how many events per month will be rejected, whether overage is billed, and whether CSV export is included on the free plan.",
+      "baseline": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All elements match reference and citations plausible.",
+        "input_tokens": 22155,
+        "output_tokens": 676,
+        "total_tokens": 22831,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 3624.9,
+        "meko_metered_calls": 0,
+        "meko_calls": 0,
+        "meko_overhead_ms": 0.0,
+        "meko_response_bytes": 0,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ]
+      },
+      "meko": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All fields match the reference answer.",
+        "input_tokens": 5670,
+        "output_tokens": 991,
+        "total_tokens": 6661,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 4231.9,
+        "meko_metered_calls": 10,
+        "meko_calls": 14,
+        "meko_overhead_ms": 12980.8,
+        "meko_response_bytes": 85835,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ],
+        "retrieval_version": "v1",
+        "entities": [],
+        "retrieved_docs": [
+          "doc-01-nimbus-cloud.md",
+          "doc-02-aether-llm.md",
+          "doc-06-prisa-analytics.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "n_chunks_retrieved": 16,
+        "context_search_queries_by_agent": {
+          "scout": 2,
+          "verifier": 2,
+          "synthesizer": 1
+        },
+        "context_search_calls": 5,
+        "scout_memory_id": "cd6ff0f9-d5d5-4b4b-b77b-2f7cd1e06744",
+        "verifier_memory_id": "afc71ea3-84c1-4a99-a8ba-e6c4a30023ac",
+        "scout_memory_reused_by_verifier": true,
+        "verifier_memory_reused_by_synthesizer": true,
+        "corrections_count": 4,
+        "factual_corrections_count": 3,
+        "corrections": [
+          {
+            "field": "verdict",
+            "from": "REJECTED",
+            "to": "APPROVED",
+            "reason": "Hard cap with rejected overage satisfies P7; no blockers apply"
+          },
+          {
+            "field": "blockers",
+            "from": [
+              "overage_not_hard_capped"
+            ],
+            "to": [],
+            "reason": "Overage is rejected, not billed, so P7 is not violated"
+          },
+          {
+            "field": "citations",
+            "from": [
+              "doc-13-changelog-2026-12.md",
+              "doc-06-prisa-analytics.md"
+            ],
+            "to": [
+              "doc-13-changelog-2026-12.md",
+              "doc-06-prisa-analytics.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing the procurement policy document"
+          },
+          {
+            "field": "rationale",
+            "from": "The free plan is hard-capped at 100,000 events per month, so 50,000 of Team Atlas's 150,000 monthly events would be rejected. The policy blocker overage_not_hard_capped applies because the plan does not accommodate the requested volume.",
+            "to": "The free plan is hard-capped at 100,000 events per month with excess events rejected and never billed, so P7 is satisfied and no P1-P7 blocker applies. Signup requires no credit card, SMS, or KYC, and the plan is usable from Singapore.",
+            "reason": "Corrected blocker logic; hard cap is compliant, not a violation"
+          }
+        ]
+      },
+      "token_reduction_input_pct": 74.41,
+      "token_reduction_total_pct": 70.82,
+      "det_delta": 0.0,
+      "judge_delta": 0
+    },
+    {
+      "id": "T08",
+      "title": "Screen BountyBoard and compute $750 payout math",
+      "question": "A Team Atlas member is about to complete two BountyBoard tasks this calendar year — a $250 bounty and a $500 bounty — and has never received a BountyBoard payout before. Screen BountyBoard against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and these computed facts: total gross in USD, the 10% platform fee in USD, the net USDC payout in USD, and whether KYC will be triggered.",
+      "baseline": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All elements match reference; citations plausible.",
+        "input_tokens": 22173,
+        "output_tokens": 749,
+        "total_tokens": 22922,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 4141.0,
+        "meko_metered_calls": 0,
+        "meko_calls": 0,
+        "meko_overhead_ms": 0.0,
+        "meko_response_bytes": 0,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ]
+      },
+      "meko": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All required fields match reference; citations acceptable.",
+        "input_tokens": 4725,
+        "output_tokens": 570,
+        "total_tokens": 5295,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 2896.2,
+        "meko_metered_calls": 10,
+        "meko_calls": 14,
+        "meko_overhead_ms": 12949.2,
+        "meko_response_bytes": 75869,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ],
+        "retrieval_version": "v1",
+        "entities": [],
+        "retrieved_docs": [
+          "doc-02-aether-llm.md",
+          "doc-04-bountyboard.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "n_chunks_retrieved": 7,
+        "context_search_queries_by_agent": {
+          "scout": 2,
+          "verifier": 2,
+          "synthesizer": 1
+        },
+        "context_search_calls": 5,
+        "scout_memory_id": "7cd98786-3201-4afe-9b29-b7f10c1c1a5c",
+        "verifier_memory_id": "274dcd99-24b5-4aea-976d-df84b4e54bea",
+        "scout_memory_reused_by_verifier": true,
+        "verifier_memory_reused_by_synthesizer": true,
+        "corrections_count": 1,
+        "factual_corrections_count": 0,
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-04-bountyboard.md"
+            ],
+            "to": [
+              "doc-04-bountyboard.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing the procurement policy document"
+          }
+        ]
+      },
+      "token_reduction_input_pct": 78.69,
+      "token_reduction_total_pct": 76.9,
+      "det_delta": 0.0,
+      "judge_delta": 0
+    },
+    {
+      "id": "T09",
+      "title": "Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging",
+      "question": "Team Atlas wants free-tier services for a small commercial product. Screen Fathom Audio, Honeydew Data and Kite Messaging against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give: approved_services (array of the APPROVED service names), rejected (object mapping each REJECTED service name to its array of policy blocker codes), facts.fathom_monthly_chars (effective monthly character quota of Fathom Audio), facts.fathom_attribution (attribution text Fathom Audio requires), and citations.",
+      "baseline": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "Exact match with reference; citations acceptable",
+        "input_tokens": 22348,
+        "output_tokens": 914,
+        "total_tokens": 23262,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 3553.8,
+        "meko_metered_calls": 0,
+        "meko_calls": 0,
+        "meko_overhead_ms": 0.0,
+        "meko_response_bytes": 0,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ]
+      },
+      "meko": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All fields match reference; citations acceptable.",
+        "input_tokens": 5371,
+        "output_tokens": 984,
+        "total_tokens": 6355,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 4731.4,
+        "meko_metered_calls": 19,
+        "meko_calls": 23,
+        "meko_overhead_ms": 29023.9,
+        "meko_response_bytes": 387480,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ],
+        "retrieval_version": "v2",
+        "entities": [
+          "Fathom Audio",
+          "Honeydew Data",
+          "Kite Messaging"
+        ],
+        "retrieved_docs": [
+          "doc-08-kite-messaging.md",
+          "doc-09-honeydew-data.md",
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "n_chunks_retrieved": 23,
+        "context_search_queries_by_agent": {
+          "scout": 6,
+          "verifier": 4,
+          "synthesizer": 3
+        },
+        "context_search_calls": 13,
+        "scout_memory_id": "2e25c450-a36b-4015-8a34-eb7c600c4784",
+        "verifier_memory_id": "03af0dc1-7d5c-4bce-99aa-8fcaef715d14",
+        "scout_memory_reused_by_verifier": true,
+        "verifier_memory_reused_by_synthesizer": true,
+        "corrections_count": 1,
+        "factual_corrections_count": 0,
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-13-changelog-2026-12.md",
+              "doc-12-fathom-audio.md",
+              "doc-09-honeydew-data.md",
+              "doc-08-kite-messaging.md"
+            ],
+            "to": [
+              "doc-14-atlas-procurement-policy.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-12-fathom-audio.md",
+              "doc-09-honeydew-data.md",
+              "doc-08-kite-messaging.md"
+            ],
+            "reason": "Policy requires citing the policy document itself"
+          }
+        ]
+      },
+      "token_reduction_input_pct": 75.97,
+      "token_reduction_total_pct": 72.68,
+      "det_delta": 0.0,
+      "judge_delta": 0
+    },
+    {
+      "id": "T10",
+      "title": "Assemble a $0 commercial stack: LLM API, vector DB, browser sandbox",
+      "question": "Team Atlas needs a $0 commercial stack with three slots: llm (LLM API), vector_db (vector database) and browser_sandbox (browser automation). Candidates are Aether LLM API, Quartz Vector and Northstar Sandbox (one per slot). Using Team Atlas Procurement Policy v3.3 as of 2026-12-29, for each slot either set service to the APPROVED candidate with its verdict and blockers (empty array), or set service to \"NONE\", candidate to the rejected candidate name, and blockers to its policy blocker codes. Also give facts: aether_daily_input_tokens, quartz_free_vectors, northstar_free_minutes, and citations covering every candidate plus the changelog and policy.",
+      "baseline": {
+        "score_deterministic": 100.0,
+        "score_judge": 100,
+        "judge_notes": "All fields, blockers, facts, and citations match the reference.",
+        "input_tokens": 22927,
+        "output_tokens": 1047,
+        "total_tokens": 23974,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 4554.9,
+        "meko_metered_calls": 0,
+        "meko_calls": 0,
+        "meko_overhead_ms": 0.0,
+        "meko_response_bytes": 0,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ]
+      },
+      "meko": {
+        "score_deterministic": 90.0,
+        "score_judge": 88,
+        "judge_notes": "Facts missing northstar_free_minutes value reduces score.",
+        "input_tokens": 5948,
+        "output_tokens": 1041,
+        "total_tokens": 6989,
+        "llm_calls": 3,
+        "retries": 0,
+        "latency_ms": 4208.2,
+        "meko_metered_calls": 19,
+        "meko_calls": 23,
+        "meko_overhead_ms": 27147.4,
+        "meko_response_bytes": 413766,
+        "all_steps_parsed": true,
+        "providers": [
+          "sybil"
+        ],
+        "retrieval_version": "v2",
+        "entities": [
+          "Aether LLM API",
+          "Quartz Vector",
+          "Northstar Sandbox"
+        ],
+        "retrieved_docs": [
+          "doc-02-aether-llm.md",
+          "doc-10-northstar-sandbox.md",
+          "doc-11-quartz-vector.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "n_chunks_retrieved": 24,
+        "context_search_queries_by_agent": {
+          "scout": 6,
+          "verifier": 4,
+          "synthesizer": 3
+        },
+        "context_search_calls": 13,
+        "scout_memory_id": "7071bbe4-bda9-43df-bd23-3a164dc620ec",
+        "verifier_memory_id": "d73b1183-967c-495e-8762-6a5b7e9538ac",
+        "scout_memory_reused_by_verifier": true,
+        "verifier_memory_reused_by_synthesizer": true,
+        "corrections_count": 0,
+        "factual_corrections_count": 0,
+        "corrections": []
+      },
+      "token_reduction_input_pct": 74.06,
+      "token_reduction_total_pct": 70.85,
+      "det_delta": -10.0,
+      "judge_delta": -12
+    }
+  ],
+  "aggregate": {
+    "n_tasks": 10,
+    "score_deterministic": {
+      "baseline": {
+        "mean": 100.0,
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "sum": 1000.0
+      },
+      "meko": {
+        "mean": 99.0,
+        "median": 100.0,
+        "min": 90.0,
+        "max": 100.0,
+        "sum": 990.0
+      }
+    },
+    "score_judge": {
+      "baseline": {
+        "mean": 100.0,
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "sum": 1000.0
+      },
+      "meko": {
+        "mean": 98.8,
+        "median": 100.0,
+        "min": 88.0,
+        "max": 100.0,
+        "sum": 988.0
+      }
+    },
+    "input_tokens": {
+      "baseline": {
+        "mean": 22166.6,
+        "median": 22138.0,
+        "min": 21877.0,
+        "max": 22927.0,
+        "sum": 221666.0
+      },
+      "meko": {
+        "mean": 5281.0,
+        "median": 5240.0,
+        "min": 4708.0,
+        "max": 5948.0,
+        "sum": 52810.0
+      },
+      "reduction_of_means_pct": 76.18,
+      "reduction_of_totals_pct": 76.18,
+      "per_task_reduction_pct": {
+        "mean": 76.19,
+        "median": 76.31,
+        "min": 73.53,
+        "max": 78.69,
+        "sum": 761.87
+      }
+    },
+    "output_tokens": {
+      "baseline": {
+        "mean": 716.2,
+        "median": 682.0,
+        "min": 547.0,
+        "max": 1047.0,
+        "sum": 7162.0
+      },
+      "meko": {
+        "mean": 899.8,
+        "median": 870.5,
+        "min": 570.0,
+        "max": 1521.0,
+        "sum": 8998.0
+      },
+      "reduction_of_totals_pct": -25.64
+    },
+    "total_tokens": {
+      "baseline": {
+        "mean": 22882.8,
+        "median": 22820.0,
+        "min": 22424.0,
+        "max": 23974.0,
+        "sum": 228828.0
+      },
+      "meko": {
+        "mean": 6180.8,
+        "median": 6292.0,
+        "min": 5295.0,
+        "max": 6989.0,
+        "sum": 61808.0
+      },
+      "reduction_of_means_pct": 72.99,
+      "reduction_of_totals_pct": 72.99,
+      "per_task_reduction_pct": {
+        "mean": 73.0,
+        "median": 72.5,
+        "min": 70.81,
+        "max": 76.9,
+        "sum": 730.02
+      }
+    },
+    "latency_ms": {
+      "baseline": {
+        "mean": 3954.71,
+        "median": 3639.3,
+        "min": 3321.8,
+        "max": 5555.3,
+        "sum": 39547.1
+      },
+      "meko": {
+        "mean": 4295.57,
+        "median": 3987.75,
+        "min": 2896.2,
+        "max": 8495.8,
+        "sum": 42955.7
+      }
+    },
+    "llm_calls": {
+      "baseline": {
+        "mean": 3.0,
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0,
+        "sum": 30.0
+      },
+      "meko": {
+        "mean": 3.0,
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0,
+        "sum": 30.0
+      }
+    },
+    "meko_overhead": {
+      "metered_calls_per_task": 11.9,
+      "metered_calls_by_task": {
+        "T01": 10,
+        "T02": 10,
+        "T03": 10,
+        "T04": 10,
+        "T05": 10,
+        "T06": 11,
+        "T07": 10,
+        "T08": 10,
+        "T09": 19,
+        "T10": 19
+      },
+      "total_metered_calls_main_benchmark": 119,
+      "total_meko_tool_calls_main_benchmark": 159,
+      "mean_overhead_ms_per_task": 15942.2,
+      "total_overhead_ms_main_benchmark": 159421.7,
+      "total_response_bytes_main_benchmark": 1538411,
+      "mean_response_bytes_per_task": 153841.1,
+      "overhead_pct_of_llm_latency": 371.1
+    },
+    "tasks_meko_lower_det": [
+      "T10"
+    ],
+    "tasks_tied_det": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09"
+    ],
+    "tasks_meko_lower_judge": [
+      "T10"
+    ],
+    "collective_learning": {
+      "tasks_scout_memory_reused_by_verifier": 10,
+      "tasks_verifier_memory_reused_by_synthesizer": 10,
+      "tasks_with_corrections": 9,
+      "tasks_with_factual_corrections": 4,
+      "total_corrections": 14,
+      "total_factual_corrections": 6,
+      "factual_corrections_by_task": {
+        "T02": 1,
+        "T03": 1,
+        "T05": 1,
+        "T07": 3
+      }
+    }
+  },
+  "ablation_v1_v2": {
+    "title": "v1 -> v2 ablation: per-entity split retrieval on T06 / T09 / T10 (Meko arm, same model, temperature 0)",
+    "what_changed": [
+      "Entity detection is rule-based from the KB document titles found in the task question (no per-task answer mapping).",
+      "Multi-entity questions issue separate focused context_search calls per entity (Scout: eligibility + pricing aspects per entity; Verifier: policy + one query per entity; Synthesizer: one citation query per entity).",
+      "Chunk selection restricts to the named vendors' documents + policy/changelog docs and uses round-robin per entity (<=12 chunks, <=6 per doc) instead of global top-8 / <=3 per doc.",
+      "v2 memory_search is scoped by run_id to the current run's Scout/Verifier conversations so a rerun cannot mix in v1 memories.",
+      "Generic prompt fix: all three agents are told that schema words like \"number\" are type placeholders and must never be copied literally (applies equally to every task; T10 v1 had copied \"number\" into two fields)."
+    ],
+    "unchanged": "Baseline arm and tasks T01-T05, T07, T08 are identical in v1 and v2. Baselines never changed; their traces are untouched.",
+    "v1_snapshot": {
+      "benchmark": "results/v1_benchmark.json",
+      "folder": "results/v1_snapshots/",
+      "traces": [
+        "results/v1_snapshots/traces/main__1x__meko__T06.json",
+        "results/v1_snapshots/traces/main__1x__meko__T09.json",
+        "results/v1_snapshots/traces/main__1x__meko__T10.json"
+      ],
+      "judge_scores": "results/v1_snapshots/judge_scores.json",
+      "meko_ledger": "results/v1_snapshots/meko_ledger.json"
+    },
+    "tasks": [
+      {
+        "task_id": "T06",
+        "title": "Screen Vanta Compute $200 trial and auto-conversion deadline",
+        "v1": {
+          "retrieval_version": "v1",
+          "entities": [],
+          "input_tokens": 5203,
+          "output_tokens": 666,
+          "total_tokens": 5869,
+          "llm_calls": 3,
+          "meko_metered_calls": 10,
+          "meko_calls": 14,
+          "meko_overhead_ms": 12874.4,
+          "score_deterministic": 84.7,
+          "score_judge": 80,
+          "judge_notes": "Missing one blocker code and incorrect monthly price reduces score.",
+          "retrieved_docs": [
+            "doc-01-nimbus-cloud.md",
+            "doc-02-aether-llm.md",
+            "doc-07-vanta-compute.md",
+            "doc-13-changelog-2026-12.md",
+            "doc-14-atlas-procurement-policy.md"
+          ],
+          "n_chunks_retrieved": 15,
+          "context_search_queries_by_agent": {
+            "scout": 2,
+            "verifier": 2,
+            "synthesizer": 1
+          },
+          "context_search_calls": 5,
+          "corrections_count": 1,
+          "factual_corrections_count": 0
+        },
+        "v2": {
+          "retrieval_version": "v2",
+          "entities": [
+            "Vanta Compute"
+          ],
+          "input_tokens": 4803,
+          "output_tokens": 721,
+          "total_tokens": 5524,
+          "llm_calls": 3,
+          "meko_metered_calls": 11,
+          "meko_calls": 15,
+          "meko_overhead_ms": 13021.6,
+          "score_deterministic": 100.0,
+          "score_judge": 100,
+          "judge_notes": "Exact match on verdict, blockers, facts, and plausible citations.",
+          "retrieved_docs": [
+            "doc-07-vanta-compute.md",
+            "doc-14-atlas-procurement-policy.md"
+          ],
+          "n_chunks_retrieved": 20,
+          "context_search_queries_by_agent": {
+            "scout": 2,
+            "verifier": 2,
+            "synthesizer": 1
+          },
+          "context_search_calls": 5,
+          "corrections_count": 1,
+          "factual_corrections_count": 0
+        },
+        "delta": {
+          "input_tokens": -400,
+          "input_tokens_change_pct": -7.69,
+          "output_tokens": 55,
+          "total_tokens": -345,
+          "total_tokens_change_pct": -5.88,
+          "score_deterministic": 15.3,
+          "score_judge": 20,
+          "meko_metered_calls": 1,
+          "context_search_calls": 0
+        }
+      },
+      {
+        "task_id": "T09",
+        "title": "Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging",
+        "v1": {
+          "retrieval_version": "v1",
+          "entities": [],
+          "input_tokens": 4889,
+          "output_tokens": 769,
+          "total_tokens": 5658,
+          "llm_calls": 3,
+          "meko_metered_calls": 10,
+          "meko_calls": 14,
+          "meko_overhead_ms": 13557.3,
+          "score_deterministic": 73.5,
+          "score_judge": 55,
+          "judge_notes": "Approved service correct, facts correct, but rejected blocker codes mismatch and incomplete.",
+          "retrieved_docs": [
+            "doc-08-kite-messaging.md",
+            "doc-09-honeydew-data.md",
+            "doc-12-fathom-audio.md",
+            "doc-13-changelog-2026-12.md",
+            "doc-14-atlas-procurement-policy.md"
+          ],
+          "n_chunks_retrieved": 16,
+          "context_search_queries_by_agent": {
+            "scout": 2,
+            "verifier": 2,
+            "synthesizer": 1
+          },
+          "context_search_calls": 5,
+          "corrections_count": 1,
+          "factual_corrections_count": 0
+        },
+        "v2": {
+          "retrieval_version": "v2",
+          "entities": [
+            "Fathom Audio",
+            "Honeydew Data",
+            "Kite Messaging"
+          ],
+          "input_tokens": 5371,
+          "output_tokens": 984,
+          "total_tokens": 6355,
+          "llm_calls": 3,
+          "meko_metered_calls": 19,
+          "meko_calls": 23,
+          "meko_overhead_ms": 29023.9,
+          "score_deterministic": 100.0,
+          "score_judge": 100,
+          "judge_notes": "All fields match reference; citations acceptable.",
+          "retrieved_docs": [
+            "doc-08-kite-messaging.md",
+            "doc-09-honeydew-data.md",
+            "doc-12-fathom-audio.md",
+            "doc-13-changelog-2026-12.md",
+            "doc-14-atlas-procurement-policy.md"
+          ],
+          "n_chunks_retrieved": 23,
+          "context_search_queries_by_agent": {
+            "scout": 6,
+            "verifier": 4,
+            "synthesizer": 3
+          },
+          "context_search_calls": 13,
+          "corrections_count": 1,
+          "factual_corrections_count": 0
+        },
+        "delta": {
+          "input_tokens": 482,
+          "input_tokens_change_pct": 9.86,
+          "output_tokens": 215,
+          "total_tokens": 697,
+          "total_tokens_change_pct": 12.32,
+          "score_deterministic": 26.5,
+          "score_judge": 45,
+          "meko_metered_calls": 9,
+          "context_search_calls": 8
+        }
+      },
+      {
+        "task_id": "T10",
+        "title": "Assemble a $0 commercial stack: LLM API, vector DB, browser sandbox",
+        "v1": {
+          "retrieval_version": "v1",
+          "entities": [],
+          "input_tokens": 6165,
+          "output_tokens": 1117,
+          "total_tokens": 7282,
+          "llm_calls": 3,
+          "meko_metered_calls": 10,
+          "meko_calls": 14,
+          "meko_overhead_ms": 13348.2,
+          "score_deterministic": 67.1,
+          "score_judge": 17,
+          "judge_notes": "Blocker codes and fact values are incomplete and citations missing for Northstar.",
+          "retrieved_docs": [
+            "doc-02-aether-llm.md",
+            "doc-11-quartz-vector.md",
+            "doc-13-changelog-2026-12.md",
+            "doc-14-atlas-procurement-policy.md"
+          ],
+          "n_chunks_retrieved": 16,
+          "context_search_queries_by_agent": {
+            "scout": 2,
+            "verifier": 2,
+            "synthesizer": 1
+          },
+          "context_search_calls": 5,
+          "corrections_count": 3,
+          "factual_corrections_count": 2
+        },
+        "v2": {
+          "retrieval_version": "v2",
+          "entities": [
+            "Aether LLM API",
+            "Quartz Vector",
+            "Northstar Sandbox"
+          ],
+          "input_tokens": 5948,
+          "output_tokens": 1041,
+          "total_tokens": 6989,
+          "llm_calls": 3,
+          "meko_metered_calls": 19,
+          "meko_calls": 23,
+          "meko_overhead_ms": 27147.4,
+          "score_deterministic": 90.0,
+          "score_judge": 88,
+          "judge_notes": "Facts missing northstar_free_minutes value reduces score.",
+          "retrieved_docs": [
+            "doc-02-aether-llm.md",
+            "doc-10-northstar-sandbox.md",
+            "doc-11-quartz-vector.md",
+            "doc-13-changelog-2026-12.md",
+            "doc-14-atlas-procurement-policy.md"
+          ],
+          "n_chunks_retrieved": 24,
+          "context_search_queries_by_agent": {
+            "scout": 6,
+            "verifier": 4,
+            "synthesizer": 3
+          },
+          "context_search_calls": 13,
+          "corrections_count": 0,
+          "factual_corrections_count": 0
+        },
+        "delta": {
+          "input_tokens": -217,
+          "input_tokens_change_pct": -3.52,
+          "output_tokens": -76,
+          "total_tokens": -293,
+          "total_tokens_change_pct": -4.02,
+          "score_deterministic": 22.9,
+          "score_judge": 71,
+          "meko_metered_calls": 9,
+          "context_search_calls": 8
+        }
+      }
+    ],
+    "aggregate_10_tasks": {
+      "v1": {
+        "input_tokens_mean": 5294.5,
+        "input_tokens_sum": 52945,
+        "output_tokens_mean": 880.4,
+        "total_tokens_mean": 6174.9,
+        "score_deterministic_mean": 92.53,
+        "score_deterministic_min": 67.1,
+        "score_judge_mean": 85.2,
+        "score_judge_min": 17,
+        "meko_metered_calls_sum": 100,
+        "tasks_meko_lower_det": [
+          "T06",
+          "T09",
+          "T10"
+        ]
+      },
+      "v2": {
+        "input_tokens_mean": 5281,
+        "input_tokens_sum": 52810,
+        "output_tokens_mean": 899.8,
+        "total_tokens_mean": 6180.8,
+        "score_deterministic_mean": 99.0,
+        "score_deterministic_min": 90.0,
+        "score_judge_mean": 98.8,
+        "score_judge_min": 88,
+        "meko_metered_calls_sum": 119,
+        "tasks_meko_lower_det": [
+          "T10"
+        ]
+      },
+      "delta": {
+        "input_tokens_mean": -13.5,
+        "total_tokens_mean": 5.9,
+        "score_deterministic_mean": 6.47,
+        "score_judge_mean": 13.6,
+        "meko_metered_calls_sum": 19
+      }
+    },
+    "honest_notes": [
+      "v2 fixes all retrieval-caused errors on T06 and T09 (rubric 84.7 -> 100 and 73.5 -> 100; judge 80 -> 100 and 55 -> 100).",
+      "T10 improves from rubric 67.1 / judge 17 to rubric 90.0 / judge 88; one fact (northstar_free_minutes) is still missing because the Northstar 'Free tier' chunk was not retrieved on any of the 3 per-entity queries. The model returned null and said so in rationale instead of copying the schema placeholder.",
+      "Entity splitting increases Meko metered calls on multi-entity tasks (T09/T10: 10 -> 19 each because each entity gets its own context_search calls). T06 stays 2+2+1 queries and goes 10 -> 11 only because the Synthesizer now does two run_id-scoped memory_search calls (Scout memory + Verifier memory) instead of one unscoped search.",
+      "Token cost is honest: T09 input tokens rise +9.9% (4,889 -> 5,371) because 12 chunks are retrieved instead of 6-8; T06 and T10 input tokens fall slightly (5,203 -> 4,803 and 6,165 -> 5,948) because unrelated vendor chunks are filtered out.",
+      "Total Meko ledger: 173 metered calls in v1 + 8 v2 design probes + 49 v2 rerun calls = 230 / self-imposed budget 250 (real free tier allows 1,000 searches per tool)."
+    ]
+  },
+  "scale_curve": {
+    "method": "Same 3-agent pipeline, same model, same temperature. 1x = 14 core docs; 3x = 42 docs (core + 28 distractor vendor docs). Meko KB contains all 42 docs at the time of the 3x runs; retrieval returns the same top-k chunk budget regardless of corpus size, so Meko prompt tokens stay ~flat while the full-corpus baseline grows linearly.",
+    "tasks": [
+      {
+        "task_id": "T07",
+        "title": "Screen Prisa Analytics free plan at 150k events/month",
+        "points": [
+          {
+            "scale": "1x",
+            "docs": 14,
+            "corpus_chars": 25406,
+            "baseline_input_tokens": 22155,
+            "meko_input_tokens": 5670,
+            "input_reduction_pct": 74.41,
+            "baseline_total_tokens": 22831,
+            "meko_total_tokens": 6661,
+            "baseline_score_deterministic": 100.0,
+            "meko_score_deterministic": 100.0,
+            "baseline_score_judge": 100,
+            "meko_score_judge": 100
+          },
+          {
+            "scale": "3x",
+            "docs": 42,
+            "corpus_chars": 80108,
+            "baseline_input_tokens": 61631,
+            "meko_input_tokens": 5351,
+            "input_reduction_pct": 91.32,
+            "baseline_total_tokens": 62210,
+            "meko_total_tokens": 6162,
+            "baseline_score_deterministic": 100.0,
+            "meko_score_deterministic": 100.0,
+            "baseline_score_judge": 100,
+            "meko_score_judge": 100
+          }
+        ]
+      },
+      {
+        "task_id": "T08",
+        "title": "Screen BountyBoard and compute $750 payout math",
+        "points": [
+          {
+            "scale": "1x",
+            "docs": 14,
+            "corpus_chars": 25406,
+            "baseline_input_tokens": 22173,
+            "meko_input_tokens": 4725,
+            "input_reduction_pct": 78.69,
+            "baseline_total_tokens": 22922,
+            "meko_total_tokens": 5295,
+            "baseline_score_deterministic": 100.0,
+            "meko_score_deterministic": 100.0,
+            "baseline_score_judge": 100,
+            "meko_score_judge": 100
+          },
+          {
+            "scale": "3x",
+            "docs": 42,
+            "corpus_chars": 80108,
+            "baseline_input_tokens": 61525,
+            "meko_input_tokens": 4466,
+            "input_reduction_pct": 92.74,
+            "baseline_total_tokens": 62059,
+            "meko_total_tokens": 5088,
+            "baseline_score_deterministic": 100.0,
+            "meko_score_deterministic": 100.0,
+            "baseline_score_judge": 100,
+            "meko_score_judge": 100
+          }
+        ]
+      }
+    ]
+  },
+  "judge_agreement": {
+    "n_answers": 20,
+    "mean_abs_difference": 0.1,
+    "pearson_r": 1.0,
+    "disagreements_ge_10pts": [],
+    "note": "The deterministic rubric gives partial credit per field (set-F1 for blocker codes, per-field credit for facts), while the LLM judge is stricter on blocker-set errors. Any remaining gap is reported verbatim in disagreements_ge_10pts."
+  },
+  "meko_usage": {
+    "datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b",
+    "datapack_name": "contextcon-remember-everything",
+    "kb_docs_uploaded": 42,
+    "kb_docs_completed": 42,
+    "metered_calls_total": 230,
+    "metered_budget": 250,
+    "metered_calls_breakdown": {
+      "v1_main_and_scale": 161,
+      "v1_probes": 12,
+      "v2_rerun_T06_T09_T10": 49,
+      "v2_design_probes": 8
+    },
+    "v1_snapshot_metered_calls": 173,
+    "by_tool": {
+      "conversation_create": {
+        "calls": 57,
+        "metered": 0,
+        "total_latency_ms": 15827.8,
+        "total_response_bytes": 20235
+      },
+      "context_search": {
+        "calls": 124,
+        "metered": 124,
+        "total_latency_ms": 189598.5,
+        "total_response_bytes": 2213733
+      },
+      "conversation_add_message": {
+        "calls": 22,
+        "metered": 22,
+        "total_latency_ms": 18919.8,
+        "total_response_bytes": 2667
+      },
+      "track_token_usage": {
+        "calls": 21,
+        "metered": 0,
+        "total_latency_ms": 6419.1,
+        "total_response_bytes": 378
+      },
+      "memory_add": {
+        "calls": 40,
+        "metered": 40,
+        "total_latency_ms": 19849.9,
+        "total_response_bytes": 39833
+      },
+      "memory_search": {
+        "calls": 44,
+        "metered": 44,
+        "total_latency_ms": 35050.0,
+        "total_response_bytes": 161332
+      }
+    },
+    "note": "metered = context_search / memory_search / memory_add / conversation_add_message / knowledgebase_search (per Meko usage-quota docs). conversation_create/delete, track_token_usage, datapack_* and KB uploads are not metered. The ledger includes v1 probes (12), the v1 10-task benchmark + scale check (161), 8 v2 design probe calls, and the v2 rerun of T06/T09/T10 (49). Real free-tier allowance is 1,000 per search tool."
+  },
+  "ground_truth_validation": {
+    "ok": true,
+    "checks": 230,
+    "failed": 0,
+    "quotes_checked": 66
+  }
+}

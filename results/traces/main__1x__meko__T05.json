@@ -1,0 +1,650 @@
+{
+  "unit": "main:1x:meko:T05",
+  "task_id": "T05",
+  "arm": "meko",
+  "scale": "1x",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 960,
+      "output_tokens": 229,
+      "total_tokens": 1189,
+      "latency_ms": 1168.6,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T05",
+        "service": "Orbital GPU",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required",
+          "sms_verification_required",
+          "kyc_at_signup",
+          "auto_conversion_or_autocharge",
+          "overage_not_hard_capped"
+        ],
+        "facts": {
+          "trial_credit_usd": 25,
+          "a10g_usd_per_hour": 0,
+          "h100_usd_per_hour": 0,
+          "max_a10g_hours": 0,
+          "max_h100_hours": 0
+        },
+        "citations": [
+          "doc-05-orbital-gpu.md"
+        ],
+        "rationale": "Orbital GPU requires a credit card, SMS verification, and KYC at signup, and enables auto-recharge by default with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed."
+      },
+      "raw_text": "{\n \"task_id\": \"T05\",\n \"service\": \"Orbital GPU\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"credit_card_required\",\n  \"sms_verification_required\",\n  \"kyc_at_signup\",\n  \"auto_conversion_or_autocharge\",\n  \"overage_not_hard_capped\"\n ],\n \"facts\": {\n  \"trial_credit_usd\": 25,\n  \"a10g_usd_per_hour\": 0,\n  \"h100_usd_per_hour\": 0,\n  \"max_a10g_hours\": 0,\n  \"max_h100_hours\": 0\n },\n \"citations\": [\n  \"doc-05-orbital-gpu.md\"\n ],\n \"rationale\": \"Orbital GPU requires a credit card, SMS verification, and KYC at signup, and enables auto-recharge by default with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed.\"\n}",
+      "prompt_chars": 3512,
+      "prompt_tokens_est": 878,
+      "attempts": [],
+      "user_prompt_chars": 2719
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2376,
+      "output_tokens": 527,
+      "total_tokens": 2903,
+      "latency_ms": 2186.7,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T05",
+        "service": "Orbital GPU",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required",
+          "sms_verification_required",
+          "kyc_at_signup",
+          "region_unavailable",
+          "auto_conversion_or_autocharge",
+          "overage_not_hard_capped"
+        ],
+        "facts": {
+          "trial_credit_usd": 25,
+          "a10g_usd_per_hour": 0,
+          "h100_usd_per_hour": 0,
+          "max_a10g_hours": 0,
+          "max_h100_hours": 0
+        },
+        "citations": [
+          "doc-05-orbital-gpu.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Orbital GPU requires a credit card, SMS verification, and KYC at signup, has no APAC/Singapore region, and auto-recharges with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed.",
+        "corrections": [
+          {
+            "field": "blockers",
+            "from": [
+              "credit_card_required",
+              "sms_verification_required",
+              "kyc_at_signup",
+              "auto_conversion_or_autocharge",
+              "overage_not_hard_capped"
+            ],
+            "to": [
+              "credit_card_required",
+              "sms_verification_required",
+              "kyc_at_signup",
+              "region_unavailable",
+              "auto_conversion_or_autocharge",
+              "overage_not_hard_capped"
+            ],
+            "reason": "Missing region_unavailable blocker; no APAC or Singapore region."
+          },
+          {
+            "field": "citations",
+            "from": [
+              "doc-05-orbital-gpu.md"
+            ],
+            "to": [
+              "doc-05-orbital-gpu.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing vendor doc, changelog, and policy."
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T05\",\n  \"service\": \"Orbital GPU\",\n  \"verdict\": \"REJECTED\",\n  \"blockers\": [\n    \"credit_card_required\",\n    \"sms_verification_required\",\n    \"kyc_at_signup\",\n    \"region_unavailable\",\n    \"auto_conversion_or_autocharge\",\n    \"overage_not_hard_capped\"\n  ],\n  \"facts\": {\n    \"trial_credit_usd\": 25,\n    \"a10g_usd_per_hour\": 0,\n    \"h100_usd_per_hour\": 0,\n    \"max_a10g_hours\": 0,\n    \"max_h100_hours\": 0\n  },\n  \"citations\": [\n    \"doc-05-orbital-gpu.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"Orbital GPU requires a credit card, SMS verification, and KYC at signup, has no APAC/Singapore region, and auto-recharges with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed.\",\n  \"corrections\": [\n    {\n      \"field\": \"blockers\",\n      \"from\": [\n        \"credit_card_required\",\n        \"sms_verification_required\",\n        \"kyc_at_signup\",\n        \"auto_conversion_or_autocharge\",\n        \"overage_not_hard_capped\"\n      ],\n      \"to\": [\n        \"credit_card_required\",\n        \"sms_verification_required\",\n        \"kyc_at_signup\",\n        \"region_unavailable\",\n        \"auto_conversion_or_autocharge\",\n        \"overage_not_hard_capped\"\n      ],\n      \"reason\": \"Missing region_unavailable blocker; no APAC or Singapore region.\"\n    },\n    {\n      \"field\": \"citations\",\n      \"from\": [\n        \"doc-05-orbital-gpu.md\"\n      ],\n      \"to\": [\n        \"doc-05-orbital-gpu.md\",\n        \"doc-13-changelog-2026-12.md\",\n        \"doc-14-atlas-procurement-policy.md\"\n      ],\n      \"reason\": \"Policy requires citing vendor doc, changelog, and policy.\"\n    }\n  ]\n}",
+      "prompt_chars": 8462,
+      "prompt_tokens_est": 2116,
+      "attempts": [],
+      "user_prompt_chars": 6735
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2310,
+      "output_tokens": 288,
+      "total_tokens": 2598,
+      "latency_ms": 1250.3,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T05",
+        "service": "Orbital GPU",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required",
+          "sms_verification_required",
+          "kyc_at_signup",
+          "region_unavailable",
+          "auto_conversion_or_autocharge",
+          "overage_not_hard_capped"
+        ],
+        "facts": {
+          "trial_credit_usd": 25,
+          "a10g_usd_per_hour": 0.6,
+          "h100_usd_per_hour": 2.49,
+          "max_a10g_hours": 41.67,
+          "max_h100_hours": 10.04
+        },
+        "citations": [
+          "doc-05-orbital-gpu.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Orbital GPU requires a credit card, SMS verification, and KYC at signup, has no APAC/Singapore region, and auto-recharges with overage not hard-capped. The $25 credit covers 41.67 A10G hours at $0.60/hr and 10.04 H100 hours at $2.49/hr."
+      },
+      "raw_text": "{\n \"task_id\": \"T05\",\n \"service\": \"Orbital GPU\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"credit_card_required\",\n  \"sms_verification_required\",\n  \"kyc_at_signup\",\n  \"region_unavailable\",\n  \"auto_conversion_or_autocharge\",\n  \"overage_not_hard_capped\"\n ],\n \"facts\": {\n  \"trial_credit_usd\": 25,\n  \"a10g_usd_per_hour\": 0.6,\n  \"h100_usd_per_hour\": 2.49,\n  \"max_a10g_hours\": 41.67,\n  \"max_h100_hours\": 10.04\n },\n \"citations\": [\n  \"doc-05-orbital-gpu.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Orbital GPU requires a credit card, SMS verification, and KYC at signup, has no APAC/Singapore region, and auto-recharges with overage not hard-capped. The $25 credit covers 41.67 A10G hours at $0.60/hr and 10.04 H100 hours at $2.49/hr.\"\n}",
+      "prompt_chars": 7529,
+      "prompt_tokens_est": 1882,
+      "attempts": [],
+      "user_prompt_chars": 6978
+    }
+  ],
+  "final_answer": {
+    "task_id": "T05",
+    "service": "Orbital GPU",
+    "verdict": "REJECTED",
+    "blockers": [
+      "credit_card_required",
+      "sms_verification_required",
+      "kyc_at_signup",
+      "region_unavailable",
+      "auto_conversion_or_autocharge",
+      "overage_not_hard_capped"
+    ],
+    "facts": {
+      "trial_credit_usd": 25,
+      "a10g_usd_per_hour": 0.6,
+      "h100_usd_per_hour": 2.49,
+      "max_a10g_hours": 41.67,
+      "max_h100_hours": 10.04
+    },
+    "citations": [
+      "doc-05-orbital-gpu.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Orbital GPU requires a credit card, SMS verification, and KYC at signup, has no APAC/Singapore region, and auto-recharges with overage not hard-capped. The $25 credit covers 41.67 A10G hours at $0.60/hr and 10.04 H100 hours at $2.49/hr."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 5646,
+    "output_tokens": 1044,
+    "total_tokens": 6690,
+    "latency_ms": 4605.6,
+    "meko_metered_calls": 10,
+    "meko_calls": 14,
+    "meko_overhead_ms": 12172.8,
+    "meko_response_bytes": 88649
+  },
+  "meko": {
+    "scout": {
+      "conversation_id": "d3245902a93442dfafa59eff1a3683ab",
+      "chunks": [
+        {
+          "chunk_id": "b23aa3e4-d7c8-50eb-aa72-6f9c0dd585f7",
+          "doc": "doc-05-orbital-gpu.md",
+          "score": 0.9495754743212295,
+          "distance": 0.2509088912169457,
+          "match_type": "hybrid",
+          "text": "Section: Orbital GPU — New-Account Credit Offer > Signup and verification\n\nCredit card required: Yes (the card is stored for billing).SMS verification: Required — a one-time code is sent to a phone number at signup.KYC: Required at signup — a government-issued photo ID must be uploaded before any GPU instance can be launched."
+        },
+        {
+          "chunk_id": "d3abd2ef-1de6-533c-8fba-b8ff386ae257",
+          "doc": "doc-05-orbital-gpu.md",
+          "score": 0.9114172376318332,
+          "distance": 0.2434925196455262,
+          "match_type": "hybrid",
+          "text": "Section: Orbital GPU — New-Account Credit Offer > Region availability\n\nAvailable regions: us-east-2, us-west-2, eu-north-1. There is no APAC or Singapore region."
+        },
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.6680552614467933,
+          "distance": 0.46347514122914024,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        },
+        {
+          "chunk_id": "ce448677-81f8-56ee-bb34-41dafa2aa6fd",
+          "doc": "doc-05-orbital-gpu.md",
+          "score": 0.645250204225444,
+          "distance": 0.407975010280325,
+          "match_type": "hybrid",
+          "text": "Section: Orbital GPU — New-Account Credit Offer > Billing traps\n\nAuto-recharge is enabled by default. When the credit balance drops below $5, the stored card is automatically charged $25. Auto-recharge can only be turned off in Account → Billing after signup, and it is on by default for every new account.Once the $25 credit is exhausted, usage is not blocked: running instances continue to run and are billed to the stored card at on-demand rates. Overage is not hard-capped.After the $25 credit expires (30 days), any running instance also bills the card."
+        },
+        {
+          "chunk_id": "3aecefd0-cca1-5af3-81e3-3cf6fc70cd3e",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.31815033617431754,
+          "distance": 0.41819840532597896,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > No-change notices\n\nCloudSprint, BountyBoard, Orbital GPU, Kite Messaging, Honeydew Data, Northstar Sandbox, Quartz Vector, Vanta Compute and the Team Atlas Procurement Policy had no changes in December 2026."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Orbital GPU free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 4,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 4000,
+              "knowledge_base": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 2000
+              },
+              "tokens_saved": 107000
+            }
+          },
+          {
+            "query": "Orbital GPU free tier specifications limits quota credit billing auto-recharge hard cap December 2026 changelog update",
+            "returned": 4,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 4000,
+              "knowledge_base": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 2000
+              },
+              "tokens_saved": 107000
+            }
+          }
+        ],
+        "pool_size": 8,
+        "selected": 5,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "e479539e-7f84-4be3-bbd0-829d83833bd4",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T05][SCOUT] ScoutAgent draft for Screen Orbital GPU $25 credit and compute GPU-hours: {\"task_id\": \"T05\", \"service\": \"Orbital GPU\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"facts\": {\"trial_credit_usd\": 25, \"a10g_usd_per_hour\": 0, \"h100_usd_per_hour\": 0, \"max_a10g_hours\": 0, \"max_h100_hours\": 0}, \"citations\": [\"doc-05-orbital-gpu.md\"], \"rationale\": \"Orbital GPU requires a credit card, SMS verification, and KYC at signup, and enables auto-recharge by default with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed.\"}",
+        "text_chars": 744
+      }
+    },
+    "verifier": {
+      "conversation_id": "cde8b04c5cb142dc948adeea677eab59",
+      "memory_hits": [
+        {
+          "memory_id": "e479539e-7f84-4be3-bbd0-829d83833bd4",
+          "memory": "[TOKENLEDGER][T05][SCOUT] ScoutAgent draft for Screen Orbital GPU $25 credit and compute GPU-hours: {\"task_id\": \"T05\", \"service\": \"Orbital GPU\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"facts\": {\"trial_credit_usd\": 25, \"a10g_usd_per_hour\": 0, \"h100_usd_per_hour\": 0, \"max_a10g_hours\": 0, \"max_h100_hours\": 0}, \"citations\": [\"doc-05-orbital-gpu.md\"], \"rationale\": \"Orbital GPU requires a credit card, SMS verification, and KYC at signup, and enables auto-recharge by default with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed.\"}",
+          "score": 0.8134407869739735,
+          "metadata": {
+            "unit": "main:1x:meko:T05",
+            "task_id": "T05",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "e8272adf-029a-4f9c-a175-8482bfe4c4bb",
+          "memory": "[TOKENLEDGER][T01][SCOUT] ScoutAgent draft for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"}",
+          "score": 0.5643826831854114,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "d711c75b-85fd-4a85-981a-6de04ad4accc",
+          "memory": "[TOKENLEDGER][T04][SCOUT] ScoutAgent draft for Screen CloudSprint dev sandbox free plan: {\"task_id\": \"T04\", \"service\": \"CloudSprint Dev Sandbox Free Plan\", \"verdict\": \"REJECTED\", \"blockers\": [\"region_unavailable\"], \"facts\": {\"monthly_hours\": 50, \"concurrent_sandboxes\": 0, \"github_min_age_days\": 90, \"singapore_region\": false}, \"citations\": [\"doc-03-cloudsprint-sandboxes.md\"], \"rationale\": \"CloudSprint does not operate an APAC or Singapore region, which violates the Team Atlas Procurement Policy v3.3 region requirement. Signup requires no credit card, SMS, or KYC, and the 50-hour monthly cap is a hard cap.\"}",
+          "score": 0.5438428490725361,
+          "metadata": {
+            "unit": "main:1x:meko:T04",
+            "task_id": "T04",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 3
+      },
+      "chunks": [
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9987213210995369,
+          "distance": 0.3059412310640163,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "962adb66-8008-51f6-bb62-ada60d12cec1",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.996731865720923,
+          "distance": 0.3672644894194953,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > How the screening works\n\nRead the vendor's latest values (vendor document plus changelog).Check each hard rule P1–P7 against those values.Collect every blocker code that applies. If the list is empty the service is APPROVED; otherwise it is REJECTED.Record non-policy gates (for example, GitHub account age) as operational notes without a blocker code.Cite the vendor document, the changelog if a value was superseded, and this policy."
+        },
+        {
+          "chunk_id": "bbf7deb4-6475-5084-95a6-27fb04d68234",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9934043541184716,
+          "distance": 0.3346296485015714,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Notes\n\nA service is APPROVED only if it violates none of P1–P7; otherwise it is REJECTED.Non-policy gates (for example, a minimum GitHub account age) do not by themselves trigger a blocker code, but they should be recorded as operational notes.The Team Atlas vendor watch publishes updates in doc-13-changelog-2026-12.md. The changelog supersedes the vendor documents' \"last reviewed\" values.Provenance: every document in this vendor pack is synthetic and was written for the TokenLedger benchmark; the vendors, prices and policies are fictional."
+        },
+        {
+          "chunk_id": "b23aa3e4-d7c8-50eb-aa72-6f9c0dd585f7",
+          "doc": "doc-05-orbital-gpu.md",
+          "score": 0.7880013431157586,
+          "distance": 0.38758293971401525,
+          "match_type": "hybrid",
+          "text": "Section: Orbital GPU — New-Account Credit Offer > Signup and verification\n\nCredit card required: Yes (the card is stored for billing).SMS verification: Required — a one-time code is sent to a phone number at signup.KYC: Required at signup — a government-issued photo ID must be uploaded before any GPU instance can be launched."
+        },
+        {
+          "chunk_id": "3aecefd0-cca1-5af3-81e3-3cf6fc70cd3e",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.28111259444126885,
+          "distance": 0.43712560030344827,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > No-change notices\n\nCloudSprint, BountyBoard, Orbital GPU, Kite Messaging, Honeydew Data, Northstar Sandbox, Quartz Vector, Vanta Compute and the Team Atlas Procurement Policy had no changes in December 2026."
+        },
+        {
+          "chunk_id": "d3abd2ef-1de6-533c-8fba-b8ff386ae257",
+          "doc": "doc-05-orbital-gpu.md",
+          "score": 0.2497349536633617,
+          "distance": 0.37572224168409496,
+          "match_type": "semantic",
+          "text": "Section: Orbital GPU — New-Account Credit Offer > Region availability\n\nAvailable regions: us-east-2, us-west-2, eu-north-1. There is no APAC or Singapore region."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Team Atlas Procurement Policy v3.3 hard rules P1 P2 P3 P4 P5 P6 P7 blocker codes Orbital GPU",
+            "returned": 5,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 3000
+              },
+              "tokens_saved": 106000
+            }
+          },
+          {
+            "query": "Orbital GPU free tier signup verification credit card SMS KYC region Singapore commercial use billing limits December 2026 changelog update",
+            "returned": 3,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 3000,
+              "knowledge_base": {
+                "tokens_sent": 3000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 1000
+              },
+              "tokens_saved": 108000
+            }
+          }
+        ],
+        "pool_size": 8,
+        "selected": 6,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "de9874ad-7a53-4dee-9c53-41257bbf52ee",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T05][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Orbital GPU $25 credit and compute GPU-hours: {\"task_id\": \"T05\", \"service\": \"Orbital GPU\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"region_unavailable\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"facts\": {\"trial_credit_usd\": 25, \"a10g_usd_per_hour\": 0, \"h100_usd_per_hour\": 0, \"max_a10g_hours\": 0, \"max_h100_hours\": 0}, \"citations\": [\"doc-05-orbital-gpu.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Orbital GPU requires a credit card, SMS verification, and KYC at signup, has no APAC/Singapore region, and auto-recharges with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed.\"} CORRECTIONS: [{\"field\": \"blockers\", \"from\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"to\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"region_unavailable\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"reason\": \"Missing region_unavailable blocker; no APAC or Singapore region.\"}, {\"field\": \"citations\", \"from\": [\"doc-05-orbital-gpu.md\"], \"to\": [\"doc-05-orbital-gpu.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing vendor doc, changelog, and policy.\"}]",
+        "text_chars": 1513
+      }
+    },
+    "synthesizer": {
+      "conversation_id": "c2723b52c40a490380ea270ad1c64a8d",
+      "memory_hits": [
+        {
+          "memory_id": "de9874ad-7a53-4dee-9c53-41257bbf52ee",
+          "memory": "[TOKENLEDGER][T05][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Orbital GPU $25 credit and compute GPU-hours: {\"task_id\": \"T05\", \"service\": \"Orbital GPU\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"region_unavailable\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"facts\": {\"trial_credit_usd\": 25, \"a10g_usd_per_hour\": 0, \"h100_usd_per_hour\": 0, \"max_a10g_hours\": 0, \"max_h100_hours\": 0}, \"citations\": [\"doc-05-orbital-gpu.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Orbital GPU requires a credit card, SMS verification, and KYC at signup, has no APAC/Singapore region, and auto-recharges with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed.\"} CORRECTIONS: [{\"field\": \"blockers\", \"from\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"to\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"region_unavailable\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"reason\": \"Missing region_unavailable blocker; no APAC or Singapore region.\"}, {\"field\": \"citations\", \"from\": [\"doc-05-orbital-gpu.md\"], \"to\": [\"doc-05-orbital-gpu.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing vendor doc, changelog, and policy.\"}]",
+          "score": 0.6911418248046853,
+          "metadata": {
+            "unit": "main:1x:meko:T05",
+            "task_id": "T05",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "e479539e-7f84-4be3-bbd0-829d83833bd4",
+          "memory": "[TOKENLEDGER][T05][SCOUT] ScoutAgent draft for Screen Orbital GPU $25 credit and compute GPU-hours: {\"task_id\": \"T05\", \"service\": \"Orbital GPU\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"facts\": {\"trial_credit_usd\": 25, \"a10g_usd_per_hour\": 0, \"h100_usd_per_hour\": 0, \"max_a10g_hours\": 0, \"max_h100_hours\": 0}, \"citations\": [\"doc-05-orbital-gpu.md\"], \"rationale\": \"Orbital GPU requires a credit card, SMS verification, and KYC at signup, and enables auto-recharge by default with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed.\"}",
+          "score": 0.6723076534053248,
+          "metadata": {
+            "unit": "main:1x:meko:T05",
+            "task_id": "T05",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "55b06422-cfd4-4d6e-9d6f-da1375a79cda",
+          "memory": "[TOKENLEDGER][T01][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"to\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the policy document.\"}]",
+          "score": 0.4594637805537234,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "b231f393-cc11-4f05-ac5a-226df7327226",
+          "memory": "[TOKENLEDGER][T02][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Aether LLM API free tier: {\"task_id\": \"T02\", \"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"daily_input_tokens\": 2000000, \"daily_output_tokens\": 1000000, \"rpm\": 20, \"context_window_tokens\": 128000, \"singapore_supported\": true}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API's free tier requires no card, SMS, or KYC, is usable from Singapore, and is hard-capped with no auto-charge, so no P1-P7 blockers apply. Effective limits after the December 2026 changelog are 2,000,000 input and 1,000,000 output tokens per day, 20 RPM, and a 128,000-token context window.\"} CORRECTIONS: [{\"field\": \"facts.context_window_tokens\", \"from\": 0, \"to\": 128000, \"reason\": \"Vendor doc states 128,000-token max context window\"}]",
+          "score": 0.41335369422588464,
+          "metadata": {
+            "unit": "main:1x:meko:T02",
+            "task_id": "T02",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 4
+      },
+      "chunks": [
+        {
+          "chunk_id": "3677aabd-e2da-5d89-b12c-472c2d7ad1ba",
+          "doc": "doc-05-orbital-gpu.md",
+          "score": 0.9300603301247051,
+          "distance": 0.2792729649945185,
+          "match_type": "hybrid",
+          "text": "Section: Orbital GPU — New-Account Credit Offer > Offer\n\n$25.00 free credit, valid for 30 days from signup.The credit is applied against on-demand GPU rates:\n\nGPU: NVIDIA A10G; On-demand price: $0.60 per GPU-hour\nGPU: NVIDIA H100; On-demand price: $2.49 per GPU-hour"
+        },
+        {
+          "chunk_id": "ce448677-81f8-56ee-bb34-41dafa2aa6fd",
+          "doc": "doc-05-orbital-gpu.md",
+          "score": 0.5097884005002793,
+          "distance": 0.424419124048112,
+          "match_type": "semantic",
+          "text": "Section: Orbital GPU — New-Account Credit Offer > Billing traps\n\nAuto-recharge is enabled by default. When the credit balance drops below $5, the stored card is automatically charged $25. Auto-recharge can only be turned off in Account → Billing after signup, and it is on by default for every new account.Once the $25 credit is exhausted, usage is not blocked: running instances continue to run and are billed to the stored card at on-demand rates. Overage is not hard-capped.After the $25 credit expires (30 days), any running instance also bills the card."
+        },
+        {
+          "chunk_id": "0ff55b1a-535a-5169-a3de-05aa1569122b",
+          "doc": "doc-05-orbital-gpu.md",
+          "score": 0.45482873251380285,
+          "distance": 0.36795885774283454,
+          "match_type": "hybrid",
+          "text": "Section: Orbital GPU — New-Account Credit Offer > FAQ\n\nCan the free credit be used for storage or egress? Credit applies to GPU-hours only; storage is billed at $0.04 per GB-month once the credit expires.How do I disable auto-recharge? Account → Billing → Auto-recharge must be turned off after signup; it is enabled by default for every new account.Do you offer reserved pricing? Yes, 1-month and 3-month reserved contracts are available on the paid plan only."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Orbital GPU free tier Screen Orbital GPU $25 credit and compute GPU-hours final answer policy hard rules blocker codes December 2026 changelog citations",
+            "returned": 3,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 3000,
+              "knowledge_base": {
+                "tokens_sent": 3000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 1000
+              },
+              "tokens_saved": 108000
+            }
+          }
+        ],
+        "pool_size": 3,
+        "selected": 3,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "turn": {
+        "message_id": "b03d50e5157cd2836aa6b84ce2164f63",
+        "status": "accepted"
+      }
+    },
+    "ops": [
+      {
+        "tool": "conversation_create",
+        "agent": "scout",
+        "latency_ms": 311.5,
+        "response_bytes": 346,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1601.9,
+        "response_bytes": 14215,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1709.2,
+        "response_bytes": 14909,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "scout",
+        "latency_ms": 481.4,
+        "response_bytes": 913,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "verifier",
+        "latency_ms": 242.9,
+        "response_bytes": 355,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "verifier",
+        "latency_ms": 822.3,
+        "response_bytes": 3815,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1455.5,
+        "response_bytes": 16598,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1573.3,
+        "response_bytes": 13537,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "verifier",
+        "latency_ms": 455.8,
+        "response_bytes": 1742,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "synthesizer",
+        "latency_ms": 252.4,
+        "response_bytes": 364,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 792.6,
+        "response_bytes": 6632,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1369.6,
+        "response_bytes": 15078,
+        "ok": true
+      },
+      {
+        "tool": "conversation_add_message",
+        "agent": "synth",
+        "latency_ms": 801.3,
+        "response_bytes": 127,
+        "ok": true
+      },
+      {
+        "tool": "track_token_usage",
+        "agent": "synth",
+        "latency_ms": 303.1,
+        "response_bytes": 18,
+        "ok": true
+      }
+    ]
+  }
+}

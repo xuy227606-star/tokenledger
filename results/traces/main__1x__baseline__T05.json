@@ -1,0 +1,191 @@
+{
+  "unit": "main:1x:baseline:T05",
+  "task_id": "T05",
+  "arm": "baseline",
+  "scale": "1x",
+  "corpus_docs": 14,
+  "corpus_chars": 25406,
+  "corpus_sha256": "86ce5c4a5da3282a5ecb626f2c5cbd6c65f7105d0c130db7e0f7c28faf7db8a6",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7068,
+      "output_tokens": 284,
+      "total_tokens": 7352,
+      "latency_ms": 1442.5,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T05",
+        "service": "Orbital GPU",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required",
+          "sms_verification_required",
+          "kyc_at_signup",
+          "region_unavailable",
+          "auto_conversion_or_autocharge",
+          "overage_not_hard_capped"
+        ],
+        "facts": {
+          "trial_credit_usd": 25,
+          "a10g_usd_per_hour": 0.6,
+          "h100_usd_per_hour": 2.49,
+          "max_a10g_hours": 41.67,
+          "max_h100_hours": 10.04
+        },
+        "citations": [
+          "doc-05-orbital-gpu.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Orbital GPU requires a stored credit card, SMS verification, and KYC at signup, has no Singapore/APAC region, enables auto-recharge by default, and does not hard-cap overage. It therefore violates P1, P2, P3, P4, P6, and P7 of the Team Atlas Procurement Policy."
+      },
+      "raw_text": "{\n \"task_id\": \"T05\",\n \"service\": \"Orbital GPU\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"credit_card_required\",\n  \"sms_verification_required\",\n  \"kyc_at_signup\",\n  \"region_unavailable\",\n  \"auto_conversion_or_autocharge\",\n  \"overage_not_hard_capped\"\n ],\n \"facts\": {\n  \"trial_credit_usd\": 25,\n  \"a10g_usd_per_hour\": 0.6,\n  \"h100_usd_per_hour\": 2.49,\n  \"max_a10g_hours\": 41.67,\n  \"max_h100_hours\": 10.04\n },\n \"citations\": [\n  \"doc-05-orbital-gpu.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Orbital GPU requires a stored credit card, SMS verification, and KYC at signup, has no Singapore/APAC region, enables auto-recharge by default, and does not hard-cap overage. It therefore violates P1, P2, P3, P4, P6, and P7 of the Team Atlas Procurement Policy.\"\n}",
+      "prompt_chars": 27082,
+      "prompt_tokens_est": 6770,
+      "attempts": [],
+      "user_prompt_chars": 26289
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7646,
+      "output_tokens": 290,
+      "total_tokens": 7936,
+      "latency_ms": 1621.1,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T05",
+        "service": "Orbital GPU",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required",
+          "sms_verification_required",
+          "kyc_at_signup",
+          "region_unavailable",
+          "auto_conversion_or_autocharge",
+          "overage_not_hard_capped"
+        ],
+        "facts": {
+          "trial_credit_usd": 25,
+          "a10g_usd_per_hour": 0.6,
+          "h100_usd_per_hour": 2.49,
+          "max_a10g_hours": 41.67,
+          "max_h100_hours": 10.04
+        },
+        "citations": [
+          "doc-05-orbital-gpu.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Orbital GPU requires a stored credit card, SMS verification, and KYC at signup, has no Singapore/APAC region, enables auto-recharge by default, and does not hard-cap overage. It therefore violates P1, P2, P3, P4, P6, and P7 of the Team Atlas Procurement Policy.",
+        "corrections": []
+      },
+      "raw_text": "{\n \"task_id\": \"T05\",\n \"service\": \"Orbital GPU\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"credit_card_required\",\n  \"sms_verification_required\",\n  \"kyc_at_signup\",\n  \"region_unavailable\",\n  \"auto_conversion_or_autocharge\",\n  \"overage_not_hard_capped\"\n ],\n \"facts\": {\n  \"trial_credit_usd\": 25,\n  \"a10g_usd_per_hour\": 0.6,\n  \"h100_usd_per_hour\": 2.49,\n  \"max_a10g_hours\": 41.67,\n  \"max_h100_hours\": 10.04\n },\n \"citations\": [\n  \"doc-05-orbital-gpu.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Orbital GPU requires a stored credit card, SMS verification, and KYC at signup, has no Singapore/APAC region, enables auto-recharge by default, and does not hard-cap overage. It therefore violates P1, P2, P3, P4, P6, and P7 of the Team Atlas Procurement Policy.\",\n \"corrections\": []\n}",
+      "prompt_chars": 28942,
+      "prompt_tokens_est": 7236,
+      "attempts": [],
+      "user_prompt_chars": 27215
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7614,
+      "output_tokens": 299,
+      "total_tokens": 7913,
+      "latency_ms": 2491.7,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T05",
+        "service": "Orbital GPU",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required",
+          "sms_verification_required",
+          "kyc_at_signup",
+          "region_unavailable",
+          "auto_conversion_or_autocharge",
+          "overage_not_hard_capped"
+        ],
+        "facts": {
+          "trial_credit_usd": 25,
+          "a10g_usd_per_hour": 0.6,
+          "h100_usd_per_hour": 2.49,
+          "max_a10g_hours": 41.67,
+          "max_h100_hours": 10.04
+        },
+        "citations": [
+          "doc-05-orbital-gpu.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Orbital GPU requires a stored credit card, SMS verification, and KYC at signup, has no Singapore/APAC region, enables auto-recharge by default, and does not hard-cap overage, violating P1, P2, P3, P4, P6, and P7. The December 2026 changelog lists no changes for Orbital GPU, so the vendor document values stand."
+      },
+      "raw_text": "{\n \"task_id\": \"T05\",\n \"service\": \"Orbital GPU\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"credit_card_required\",\n  \"sms_verification_required\",\n  \"kyc_at_signup\",\n  \"region_unavailable\",\n  \"auto_conversion_or_autocharge\",\n  \"overage_not_hard_capped\"\n ],\n \"facts\": {\n  \"trial_credit_usd\": 25,\n  \"a10g_usd_per_hour\": 0.6,\n  \"h100_usd_per_hour\": 2.49,\n  \"max_a10g_hours\": 41.67,\n  \"max_h100_hours\": 10.04\n },\n \"citations\": [\n  \"doc-05-orbital-gpu.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Orbital GPU requires a stored credit card, SMS verification, and KYC at signup, has no Singapore/APAC region, enables auto-recharge by default, and does not hard-cap overage, violating P1, P2, P3, P4, P6, and P7. The December 2026 changelog lists no changes for Orbital GPU, so the vendor document values stand.\"\n}",
+      "prompt_chars": 28597,
+      "prompt_tokens_est": 7149,
+      "attempts": [],
+      "user_prompt_chars": 28046
+    }
+  ],
+  "final_answer": {
+    "task_id": "T05",
+    "service": "Orbital GPU",
+    "verdict": "REJECTED",
+    "blockers": [
+      "credit_card_required",
+      "sms_verification_required",
+      "kyc_at_signup",
+      "region_unavailable",
+      "auto_conversion_or_autocharge",
+      "overage_not_hard_capped"
+    ],
+    "facts": {
+      "trial_credit_usd": 25,
+      "a10g_usd_per_hour": 0.6,
+      "h100_usd_per_hour": 2.49,
+      "max_a10g_hours": 41.67,
+      "max_h100_hours": 10.04
+    },
+    "citations": [
+      "doc-05-orbital-gpu.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Orbital GPU requires a stored credit card, SMS verification, and KYC at signup, has no Singapore/APAC region, enables auto-recharge by default, and does not hard-cap overage, violating P1, P2, P3, P4, P6, and P7. The December 2026 changelog lists no changes for Orbital GPU, so the vendor document values stand."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 22328,
+    "output_tokens": 873,
+    "total_tokens": 23201,
+    "latency_ms": 5555.3,
+    "meko_metered_calls": 0,
+    "meko_calls": 0,
+    "meko_overhead_ms": 0.0,
+    "meko_response_bytes": 0
+  },
+  "meko": null
+}

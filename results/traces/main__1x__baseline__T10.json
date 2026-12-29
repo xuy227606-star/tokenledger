@@ -1,0 +1,239 @@
+{
+  "unit": "main:1x:baseline:T10",
+  "task_id": "T10",
+  "arm": "baseline",
+  "scale": "1x",
+  "corpus_docs": 14,
+  "corpus_chars": 25406,
+  "corpus_sha256": "86ce5c4a5da3282a5ecb626f2c5cbd6c65f7105d0c130db7e0f7c28faf7db8a6",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7196,
+      "output_tokens": 364,
+      "total_tokens": 7560,
+      "latency_ms": 1452.5,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T10",
+        "slots": {
+          "llm": {
+            "service": "Aether LLM API",
+            "verdict": "APPROVED",
+            "blockers": []
+          },
+          "vector_db": {
+            "service": "NONE",
+            "candidate": "Quartz Vector",
+            "blockers": [
+              "credit_card_required",
+              "region_unavailable"
+            ]
+          },
+          "browser_sandbox": {
+            "service": "NONE",
+            "candidate": "Northstar Sandbox",
+            "blockers": [
+              "region_unavailable"
+            ]
+          }
+        },
+        "facts": {
+          "aether_daily_input_tokens": "2,000,000",
+          "quartz_free_vectors": "100,000",
+          "northstar_free_minutes": "100"
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-11-quartz-vector.md",
+          "doc-10-northstar-sandbox.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API passes P1–P7 (no card, no SMS, no KYC, global/Singapore, commercial use allowed, hard-capped, no auto-charge), with its daily input allowance doubled to 2,000,000 tokens by the changelog. Quartz Vector requires a card and has no Singapore/APAC region, and Northstar Sandbox has no Singapore endpoint, so both are rejected."
+      },
+      "raw_text": "{\n  \"task_id\": \"T10\",\n  \"slots\": {\n    \"llm\": {\n      \"service\": \"Aether LLM API\",\n      \"verdict\": \"APPROVED\",\n      \"blockers\": []\n    },\n    \"vector_db\": {\n      \"service\": \"NONE\",\n      \"candidate\": \"Quartz Vector\",\n      \"blockers\": [\n        \"credit_card_required\",\n        \"region_unavailable\"\n      ]\n    },\n    \"browser_sandbox\": {\n      \"service\": \"NONE\",\n      \"candidate\": \"Northstar Sandbox\",\n      \"blockers\": [\n        \"region_unavailable\"\n      ]\n    }\n  },\n  \"facts\": {\n    \"aether_daily_input_tokens\": \"2,000,000\",\n    \"quartz_free_vectors\": \"100,000\",\n    \"northstar_free_minutes\": \"100\"\n  },\n  \"citations\": [\n    \"doc-02-aether-llm.md\",\n    \"doc-11-quartz-vector.md\",\n    \"doc-10-northstar-sandbox.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"Aether LLM API passes P1–P7 (no card, no SMS, no KYC, global/Singapore, commercial use allowed, hard-capped, no auto-charge), with its daily input allowance doubled to 2,000,000 tokens by the changelog. Quartz Vector requires a card and has no Singapore/APAC region, and Northstar Sandbox has no Singapore endpoint, so both are rejected.\"\n}",
+      "prompt_chars": 27596,
+      "prompt_tokens_est": 6899,
+      "attempts": [],
+      "user_prompt_chars": 26803
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7854,
+      "output_tokens": 345,
+      "total_tokens": 8199,
+      "latency_ms": 1663.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T10",
+        "slots": {
+          "llm": {
+            "service": "Aether LLM API",
+            "verdict": "APPROVED",
+            "blockers": []
+          },
+          "vector_db": {
+            "service": "NONE",
+            "candidate": "Quartz Vector",
+            "blockers": [
+              "credit_card_required",
+              "region_unavailable"
+            ]
+          },
+          "browser_sandbox": {
+            "service": "NONE",
+            "candidate": "Northstar Sandbox",
+            "blockers": [
+              "region_unavailable"
+            ]
+          }
+        },
+        "facts": {
+          "aether_daily_input_tokens": "2,000,000",
+          "quartz_free_vectors": "100,000",
+          "northstar_free_minutes": "100"
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-11-quartz-vector.md",
+          "doc-10-northstar-sandbox.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API violates none of P1–P7, with its daily input allowance doubled to 2,000,000 tokens by the changelog. Quartz Vector requires a card and lacks a Singapore/APAC region, and Northstar Sandbox has no Singapore endpoint, so both are rejected.",
+        "corrections": []
+      },
+      "raw_text": "{\n  \"task_id\": \"T10\",\n  \"slots\": {\n    \"llm\": {\n      \"service\": \"Aether LLM API\",\n      \"verdict\": \"APPROVED\",\n      \"blockers\": []\n    },\n    \"vector_db\": {\n      \"service\": \"NONE\",\n      \"candidate\": \"Quartz Vector\",\n      \"blockers\": [\n        \"credit_card_required\",\n        \"region_unavailable\"\n      ]\n    },\n    \"browser_sandbox\": {\n      \"service\": \"NONE\",\n      \"candidate\": \"Northstar Sandbox\",\n      \"blockers\": [\n        \"region_unavailable\"\n      ]\n    }\n  },\n  \"facts\": {\n    \"aether_daily_input_tokens\": \"2,000,000\",\n    \"quartz_free_vectors\": \"100,000\",\n    \"northstar_free_minutes\": \"100\"\n  },\n  \"citations\": [\n    \"doc-02-aether-llm.md\",\n    \"doc-11-quartz-vector.md\",\n    \"doc-10-northstar-sandbox.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"Aether LLM API violates none of P1–P7, with its daily input allowance doubled to 2,000,000 tokens by the changelog. Quartz Vector requires a card and lacks a Singapore/APAC region, and Northstar Sandbox has no Singapore endpoint, so both are rejected.\",\n  \"corrections\": []\n}",
+      "prompt_chars": 29812,
+      "prompt_tokens_est": 7453,
+      "attempts": [],
+      "user_prompt_chars": 28085
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7877,
+      "output_tokens": 338,
+      "total_tokens": 8215,
+      "latency_ms": 1439.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T10",
+        "slots": {
+          "llm": {
+            "service": "Aether LLM API",
+            "verdict": "APPROVED",
+            "blockers": []
+          },
+          "vector_db": {
+            "service": "NONE",
+            "candidate": "Quartz Vector",
+            "blockers": [
+              "credit_card_required",
+              "region_unavailable"
+            ]
+          },
+          "browser_sandbox": {
+            "service": "NONE",
+            "candidate": "Northstar Sandbox",
+            "blockers": [
+              "region_unavailable"
+            ]
+          }
+        },
+        "facts": {
+          "aether_daily_input_tokens": "2,000,000",
+          "quartz_free_vectors": "100,000",
+          "northstar_free_minutes": "100"
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-11-quartz-vector.md",
+          "doc-10-northstar-sandbox.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API violates none of P1–P7, with its daily input allowance doubled to 2,000,000 tokens by the changelog. Quartz Vector requires a card and lacks a Singapore/APAC region, and Northstar Sandbox has no Singapore endpoint, so both are rejected."
+      },
+      "raw_text": "{\n  \"task_id\": \"T10\",\n  \"slots\": {\n    \"llm\": {\n      \"service\": \"Aether LLM API\",\n      \"verdict\": \"APPROVED\",\n      \"blockers\": []\n    },\n    \"vector_db\": {\n      \"service\": \"NONE\",\n      \"candidate\": \"Quartz Vector\",\n      \"blockers\": [\n        \"credit_card_required\",\n        \"region_unavailable\"\n      ]\n    },\n    \"browser_sandbox\": {\n      \"service\": \"NONE\",\n      \"candidate\": \"Northstar Sandbox\",\n      \"blockers\": [\n        \"region_unavailable\"\n      ]\n    }\n  },\n  \"facts\": {\n    \"aether_daily_input_tokens\": \"2,000,000\",\n    \"quartz_free_vectors\": \"100,000\",\n    \"northstar_free_minutes\": \"100\"\n  },\n  \"citations\": [\n    \"doc-02-aether-llm.md\",\n    \"doc-11-quartz-vector.md\",\n    \"doc-10-northstar-sandbox.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"Aether LLM API violates none of P1–P7, with its daily input allowance doubled to 2,000,000 tokens by the changelog. Quartz Vector requires a card and lacks a Singapore/APAC region, and Northstar Sandbox has no Singapore endpoint, so both are rejected.\"\n}",
+      "prompt_chars": 29738,
+      "prompt_tokens_est": 7434,
+      "attempts": [],
+      "user_prompt_chars": 29187
+    }
+  ],
+  "final_answer": {
+    "task_id": "T10",
+    "slots": {
+      "llm": {
+        "service": "Aether LLM API",
+        "verdict": "APPROVED",
+        "blockers": []
+      },
+      "vector_db": {
+        "service": "NONE",
+        "candidate": "Quartz Vector",
+        "blockers": [
+          "credit_card_required",
+          "region_unavailable"
+        ]
+      },
+      "browser_sandbox": {
+        "service": "NONE",
+        "candidate": "Northstar Sandbox",
+        "blockers": [
+          "region_unavailable"
+        ]
+      }
+    },
+    "facts": {
+      "aether_daily_input_tokens": "2,000,000",
+      "quartz_free_vectors": "100,000",
+      "northstar_free_minutes": "100"
+    },
+    "citations": [
+      "doc-02-aether-llm.md",
+      "doc-11-quartz-vector.md",
+      "doc-10-northstar-sandbox.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Aether LLM API violates none of P1–P7, with its daily input allowance doubled to 2,000,000 tokens by the changelog. Quartz Vector requires a card and lacks a Singapore/APAC region, and Northstar Sandbox has no Singapore endpoint, so both are rejected."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 22927,
+    "output_tokens": 1047,
+    "total_tokens": 23974,
+    "latency_ms": 4554.9,
+    "meko_metered_calls": 0,
+    "meko_calls": 0,
+    "meko_overhead_ms": 0.0,
+    "meko_response_bytes": 0
+  },
+  "meko": null
+}

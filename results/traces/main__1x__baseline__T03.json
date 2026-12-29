@@ -1,0 +1,159 @@
+{
+  "unit": "main:1x:baseline:T03",
+  "task_id": "T03",
+  "arm": "baseline",
+  "scale": "1x",
+  "corpus_docs": 14,
+  "corpus_chars": 25406,
+  "corpus_sha256": "86ce5c4a5da3282a5ecb626f2c5cbd6c65f7105d0c130db7e0f7c28faf7db8a6",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7021,
+      "output_tokens": 181,
+      "total_tokens": 7202,
+      "latency_ms": 1301.6,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T03",
+        "service": "Fathom Audio",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "monthly_chars": 200000,
+          "commercial_allowed": true,
+          "attribution_required": "Fathom Audio",
+          "requests_per_second": 3
+        },
+        "citations": [
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Fathom Audio's free tier requires only email signup, is globally available including Singapore, is hard-capped at 200,000 characters per month, and per the 2026-12-18 changelog now permits commercial use with 'Fathom Audio' attribution. No P1–P7 blocker applies, so the free tier is APPROVED."
+      },
+      "raw_text": "{\"task_id\":\"T03\",\"service\":\"Fathom Audio\",\"verdict\":\"APPROVED\",\"blockers\":[],\"facts\":{\"monthly_chars\":200000,\"commercial_allowed\":true,\"attribution_required\":\"Fathom Audio\",\"requests_per_second\":3},\"citations\":[\"doc-12-fathom-audio.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Fathom Audio's free tier requires only email signup, is globally available including Singapore, is hard-capped at 200,000 characters per month, and per the 2026-12-18 changelog now permits commercial use with 'Fathom Audio' attribution. No P1–P7 blocker applies, so the free tier is APPROVED.\"}",
+      "prompt_chars": 27020,
+      "prompt_tokens_est": 6755,
+      "attempts": [],
+      "user_prompt_chars": 26227
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7496,
+      "output_tokens": 186,
+      "total_tokens": 7682,
+      "latency_ms": 1117.8,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T03",
+        "service": "Fathom Audio",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "monthly_chars": 200000,
+          "commercial_allowed": true,
+          "attribution_required": "Fathom Audio",
+          "requests_per_second": 3
+        },
+        "citations": [
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Fathom Audio's free tier requires only email signup, is globally available including Singapore, is hard-capped at 200,000 characters per month, and per the 2026-12-18 changelog permits commercial use with 'Fathom Audio' attribution. No P1–P7 blocker applies, so the free tier is APPROVED.",
+        "corrections": []
+      },
+      "raw_text": "{\"task_id\":\"T03\",\"service\":\"Fathom Audio\",\"verdict\":\"APPROVED\",\"blockers\":[],\"facts\":{\"monthly_chars\":200000,\"commercial_allowed\":true,\"attribution_required\":\"Fathom Audio\",\"requests_per_second\":3},\"citations\":[\"doc-12-fathom-audio.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Fathom Audio's free tier requires only email signup, is globally available including Singapore, is hard-capped at 200,000 characters per month, and per the 2026-12-18 changelog permits commercial use with 'Fathom Audio' attribution. No P1–P7 blocker applies, so the free tier is APPROVED.\",\"corrections\":[]}",
+      "prompt_chars": 28687,
+      "prompt_tokens_est": 7172,
+      "attempts": [],
+      "user_prompt_chars": 26960
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7360,
+      "output_tokens": 180,
+      "total_tokens": 7540,
+      "latency_ms": 1071.7,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T03",
+        "service": "Fathom Audio",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "monthly_chars": 200000,
+          "commercial_allowed": true,
+          "attribution_required": "Fathom Audio",
+          "requests_per_second": 3
+        },
+        "citations": [
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Fathom Audio's free tier requires only email signup, is globally available including Singapore, is hard-capped at 200,000 characters per month, and per the 2026-12-18 changelog permits commercial use with 'Fathom Audio' attribution. No P1–P7 blocker applies, so the free tier is APPROVED."
+      },
+      "raw_text": "{\"task_id\":\"T03\",\"service\":\"Fathom Audio\",\"verdict\":\"APPROVED\",\"blockers\":[],\"facts\":{\"monthly_chars\":200000,\"commercial_allowed\":true,\"attribution_required\":\"Fathom Audio\",\"requests_per_second\":3},\"citations\":[\"doc-12-fathom-audio.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Fathom Audio's free tier requires only email signup, is globally available including Singapore, is hard-capped at 200,000 characters per month, and per the 2026-12-18 changelog permits commercial use with 'Fathom Audio' attribution. No P1–P7 blocker applies, so the free tier is APPROVED.\"}",
+      "prompt_chars": 28142,
+      "prompt_tokens_est": 7036,
+      "attempts": [],
+      "user_prompt_chars": 27591
+    }
+  ],
+  "final_answer": {
+    "task_id": "T03",
+    "service": "Fathom Audio",
+    "verdict": "APPROVED",
+    "blockers": [],
+    "facts": {
+      "monthly_chars": 200000,
+      "commercial_allowed": true,
+      "attribution_required": "Fathom Audio",
+      "requests_per_second": 3
+    },
+    "citations": [
+      "doc-12-fathom-audio.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Fathom Audio's free tier requires only email signup, is globally available including Singapore, is hard-capped at 200,000 characters per month, and per the 2026-12-18 changelog permits commercial use with 'Fathom Audio' attribution. No P1–P7 blocker applies, so the free tier is APPROVED."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 21877,
+    "output_tokens": 547,
+    "total_tokens": 22424,
+    "latency_ms": 3491.1,
+    "meko_metered_calls": 0,
+    "meko_calls": 0,
+    "meko_overhead_ms": 0.0,
+    "meko_response_bytes": 0
+  },
+  "meko": null
+}

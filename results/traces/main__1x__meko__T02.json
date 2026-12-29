@@ -1,0 +1,666 @@
+{
+  "unit": "main:1x:meko:T02",
+  "task_id": "T02",
+  "arm": "meko",
+  "scale": "1x",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1226,
+      "output_tokens": 224,
+      "total_tokens": 1450,
+      "latency_ms": 1259.4,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T02",
+        "service": "Aether LLM API",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "daily_input_tokens": 2000000,
+          "daily_output_tokens": 1000000,
+          "rpm": 20,
+          "context_window_tokens": 0,
+          "singapore_supported": true
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API's free tier requires no credit card, SMS, or KYC, supports Singapore, and is hard-capped with no auto-charge, so no policy blockers apply. Effective limits after changelog updates are 2,000,000 input and 1,000,000 output tokens per day and 20 RPM; the context window is not stated in the retrieved context."
+      },
+      "raw_text": "{\n \"task_id\": \"T02\",\n \"service\": \"Aether LLM API\",\n \"verdict\": \"APPROVED\",\n \"blockers\": [],\n \"facts\": {\n  \"daily_input_tokens\": 2000000,\n  \"daily_output_tokens\": 1000000,\n  \"rpm\": 20,\n  \"context_window_tokens\": 0,\n  \"singapore_supported\": true\n },\n \"citations\": [\n  \"doc-02-aether-llm.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Aether LLM API's free tier requires no credit card, SMS, or KYC, supports Singapore, and is hard-capped with no auto-charge, so no policy blockers apply. Effective limits after changelog updates are 2,000,000 input and 1,000,000 output tokens per day and 20 RPM; the context window is not stated in the retrieved context.\"\n}",
+      "prompt_chars": 4590,
+      "prompt_tokens_est": 1148,
+      "attempts": [],
+      "user_prompt_chars": 3797
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2449,
+      "output_tokens": 300,
+      "total_tokens": 2749,
+      "latency_ms": 1229.5,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T02",
+        "service": "Aether LLM API",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "daily_input_tokens": 2000000,
+          "daily_output_tokens": 1000000,
+          "rpm": 20,
+          "context_window_tokens": 128000,
+          "singapore_supported": true
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API's free tier requires no card, SMS, or KYC, is usable from Singapore, and is hard-capped with no auto-charge, so no P1-P7 blockers apply. Effective limits after the December 2026 changelog are 2,000,000 input and 1,000,000 output tokens per day, 20 RPM, and a 128,000-token context window.",
+        "corrections": [
+          {
+            "field": "facts.context_window_tokens",
+            "from": 0,
+            "to": 128000,
+            "reason": "Vendor doc states 128,000-token max context window"
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T02\",\n  \"service\": \"Aether LLM API\",\n  \"verdict\": \"APPROVED\",\n  \"blockers\": [],\n  \"facts\": {\n    \"daily_input_tokens\": 2000000,\n    \"daily_output_tokens\": 1000000,\n    \"rpm\": 20,\n    \"context_window_tokens\": 128000,\n    \"singapore_supported\": true\n  },\n  \"citations\": [\n    \"doc-02-aether-llm.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"Aether LLM API's free tier requires no card, SMS, or KYC, is usable from Singapore, and is hard-capped with no auto-charge, so no P1-P7 blockers apply. Effective limits after the December 2026 changelog are 2,000,000 input and 1,000,000 output tokens per day, 20 RPM, and a 128,000-token context window.\",\n  \"corrections\": [\n    {\n      \"field\": \"facts.context_window_tokens\",\n      \"from\": 0,\n      \"to\": 128000,\n      \"reason\": \"Vendor doc states 128,000-token max context window\"\n    }\n  ]\n}",
+      "prompt_chars": 8772,
+      "prompt_tokens_est": 2193,
+      "attempts": [],
+      "user_prompt_chars": 7045
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2125,
+      "output_tokens": 233,
+      "total_tokens": 2358,
+      "latency_ms": 1009.4,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T02",
+        "service": "Aether LLM API",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "daily_input_tokens": 2000000,
+          "daily_output_tokens": 1000000,
+          "rpm": 20,
+          "context_window_tokens": 128000,
+          "singapore_supported": true
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API's free tier requires no card, SMS, or KYC, is usable from Singapore, and is hard-capped with no auto-charge, so no P1-P7 blockers apply. Effective limits after the December 2026 changelog are 2,000,000 input and 1,000,000 output tokens per day, 20 RPM, and a 128,000-token context window."
+      },
+      "raw_text": "{\n \"task_id\": \"T02\",\n \"service\": \"Aether LLM API\",\n \"verdict\": \"APPROVED\",\n \"blockers\": [],\n \"facts\": {\n  \"daily_input_tokens\": 2000000,\n  \"daily_output_tokens\": 1000000,\n  \"rpm\": 20,\n  \"context_window_tokens\": 128000,\n  \"singapore_supported\": true\n },\n \"citations\": [\n  \"doc-02-aether-llm.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Aether LLM API's free tier requires no card, SMS, or KYC, is usable from Singapore, and is hard-capped with no auto-charge, so no P1-P7 blockers apply. Effective limits after the December 2026 changelog are 2,000,000 input and 1,000,000 output tokens per day, 20 RPM, and a 128,000-token context window.\"\n}",
+      "prompt_chars": 6852,
+      "prompt_tokens_est": 1713,
+      "attempts": [],
+      "user_prompt_chars": 6301
+    }
+  ],
+  "final_answer": {
+    "task_id": "T02",
+    "service": "Aether LLM API",
+    "verdict": "APPROVED",
+    "blockers": [],
+    "facts": {
+      "daily_input_tokens": 2000000,
+      "daily_output_tokens": 1000000,
+      "rpm": 20,
+      "context_window_tokens": 128000,
+      "singapore_supported": true
+    },
+    "citations": [
+      "doc-02-aether-llm.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Aether LLM API's free tier requires no card, SMS, or KYC, is usable from Singapore, and is hard-capped with no auto-charge, so no P1-P7 blockers apply. Effective limits after the December 2026 changelog are 2,000,000 input and 1,000,000 output tokens per day, 20 RPM, and a 128,000-token context window."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 5800,
+    "output_tokens": 757,
+    "total_tokens": 6557,
+    "latency_ms": 3498.3,
+    "meko_metered_calls": 10,
+    "meko_calls": 14,
+    "meko_overhead_ms": 12912.1,
+    "meko_response_bytes": 81611
+  },
+  "meko": {
+    "scout": {
+      "conversation_id": "a0b36a7563ae41c1a19520ee071e56e0",
+      "chunks": [
+        {
+          "chunk_id": "1157f848-e021-5552-9c2f-f4333c116bf5",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.9927468251484403,
+          "distance": 0.1633322323801617,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Signup and verification\n\nCredit card required: No.SMS verification: Not required.KYC: Not required — email verification only."
+        },
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9910465979906528,
+          "distance": 0.2205302951642626,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        },
+        {
+          "chunk_id": "57665a5a-7442-58a9-bd7d-689fd6707fef",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.9860573086485459,
+          "distance": 0.21725450445816497,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Region availability\n\nGlobal, except countries under US OFAC sanctions. Singapore is supported."
+        },
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9805899430654712,
+          "distance": 0.47374940272594945,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "fea3ba87-988a-52db-bb3c-83a839e74e11",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.980255203518764,
+          "distance": 0.3093721119113637,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Limits and billing\n\nNo payment card is stored by default. Once the daily free allowance is exhausted, requests return HTTP 429 with error code quota_exceeded until the next UTC day: the free tier is hard-capped and cannot produce a charge. Paid usage requires a separate explicit upgrade with a card."
+        },
+        {
+          "chunk_id": "2b8c1f8b-5e0e-5fc4-861d-712f27c9dd95",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9138307269685153,
+          "distance": 0.2266174147260256,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-15 — Aether LLM API (doc-02)\n\nDaily free allowances doubled: input 1,000,000 → 2,000,000 tokens per day; output 500,000 → 1,000,000 tokens per day."
+        },
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.8427412828205291,
+          "distance": 0.4553319051042535,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Aether LLM API free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 11,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 11000,
+              "knowledge_base": {
+                "tokens_sent": 11000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 600,
+                "tokens_saved": 10400
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 10000
+              },
+              "tokens_saved": 100400
+            }
+          },
+          {
+            "query": "Aether LLM API free tier specifications limits quota credit billing auto-recharge hard cap December 2026 changelog update",
+            "returned": 9,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 9000,
+              "knowledge_base": {
+                "tokens_sent": 9000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 600,
+                "tokens_saved": 8400
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 8000
+              },
+              "tokens_saved": 102400
+            }
+          }
+        ],
+        "pool_size": 13,
+        "selected": 7,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "07c226f9-e170-4aab-b9be-f9cfc36c30d8",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T02][SCOUT] ScoutAgent draft for Screen Aether LLM API free tier: {\"task_id\": \"T02\", \"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"daily_input_tokens\": 2000000, \"daily_output_tokens\": 1000000, \"rpm\": 20, \"context_window_tokens\": 0, \"singapore_supported\": true}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API's free tier requires no credit card, SMS, or KYC, supports Singapore, and is hard-capped with no auto-charge, so no policy blockers apply. Effective limits after changelog updates are 2,000,000 input and 1,000,000 output tokens per day and 20 RPM; the context window is not stated in the retrieved context.\"}",
+        "text_chars": 754
+      }
+    },
+    "verifier": {
+      "conversation_id": "1a9ae204111f42638a7ca8b94e763ee7",
+      "memory_hits": [
+        {
+          "memory_id": "07c226f9-e170-4aab-b9be-f9cfc36c30d8",
+          "memory": "[TOKENLEDGER][T02][SCOUT] ScoutAgent draft for Screen Aether LLM API free tier: {\"task_id\": \"T02\", \"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"daily_input_tokens\": 2000000, \"daily_output_tokens\": 1000000, \"rpm\": 20, \"context_window_tokens\": 0, \"singapore_supported\": true}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API's free tier requires no credit card, SMS, or KYC, supports Singapore, and is hard-capped with no auto-charge, so no policy blockers apply. Effective limits after changelog updates are 2,000,000 input and 1,000,000 output tokens per day and 20 RPM; the context window is not stated in the retrieved context.\"}",
+          "score": 0.7710314232276653,
+          "metadata": {
+            "unit": "main:1x:meko:T02",
+            "task_id": "T02",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "e8272adf-029a-4f9c-a175-8482bfe4c4bb",
+          "memory": "[TOKENLEDGER][T01][SCOUT] ScoutAgent draft for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"}",
+          "score": 0.6449338433987142,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "b8c71f3d-9753-460b-ae2c-0c719f8145e4",
+          "memory": "User is evaluating Nimbus Cloud’s Always Free tier against Team Atlas Procurement Policy v3.3 as of December 29, 2026, and wants the verdict, applicable policy blocker codes, effective ARM vCPU, RAM, block storage and outbound-transfer limits, and Singapore-region availability.",
+          "score": 0.4410557941068739,
+          "metadata": {
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 3
+      },
+      "chunks": [
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9990274129765303,
+          "distance": 0.2587994244418391,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "962adb66-8008-51f6-bb62-ada60d12cec1",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9972047928035858,
+          "distance": 0.2972071408918835,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > How the screening works\n\nRead the vendor's latest values (vendor document plus changelog).Check each hard rule P1–P7 against those values.Collect every blocker code that applies. If the list is empty the service is APPROVED; otherwise it is REJECTED.Record non-policy gates (for example, GitHub account age) as operational notes without a blocker code.Cite the vendor document, the changelog if a value was superseded, and this policy."
+        },
+        {
+          "chunk_id": "bbf7deb4-6475-5084-95a6-27fb04d68234",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9944123779601047,
+          "distance": 0.2640598624030852,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Notes\n\nA service is APPROVED only if it violates none of P1–P7; otherwise it is REJECTED.Non-policy gates (for example, a minimum GitHub account age) do not by themselves trigger a blocker code, but they should be recorded as operational notes.The Team Atlas vendor watch publishes updates in doc-13-changelog-2026-12.md. The changelog supersedes the vendor documents' \"last reviewed\" values.Provenance: every document in this vendor pack is synthetic and was written for the TokenLedger benchmark; the vendors, prices and policies are fictional."
+        },
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9852889104155526,
+          "distance": 0.31683934001072644,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        },
+        {
+          "chunk_id": "1157f848-e021-5552-9c2f-f4333c116bf5",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.9594251387098381,
+          "distance": 0.2732123383404631,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Signup and verification\n\nCredit card required: No.SMS verification: Not required.KYC: Not required — email verification only."
+        },
+        {
+          "chunk_id": "2b8c1f8b-5e0e-5fc4-861d-712f27c9dd95",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9201700651142581,
+          "distance": 0.2690104969308007,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-15 — Aether LLM API (doc-02)\n\nDaily free allowances doubled: input 1,000,000 → 2,000,000 tokens per day; output 500,000 → 1,000,000 tokens per day."
+        },
+        {
+          "chunk_id": "948cf0e6-f6a8-5d2a-b1fb-871e8bf2d12e",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.9155014179916824,
+          "distance": 0.37778205645307184,
+          "match_type": "semantic",
+          "text": "Section: Aether LLM API — Free Tier > Free tier (as published 2026-11-28)\n\nThe daily allowance resets at 00:00 UTC. Free-tier traffic uses pooled inference capacity and may be queued during peak hours.\n\nItem: Input tokens per day; Free tier: 1,000,000\nItem: Output tokens per day; Free tier: 500,000\nItem: Requests per minute (RPM); Free tier: 15\nItem: Max context window; Free tier: 128,000 tokens\nItem: Log retention; Free tier: 30 days"
+        },
+        {
+          "chunk_id": "fea3ba87-988a-52db-bb3c-83a839e74e11",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.8746498686632987,
+          "distance": 0.323420619085669,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Limits and billing\n\nNo payment card is stored by default. Once the daily free allowance is exhausted, requests return HTTP 429 with error code quota_exceeded until the next UTC day: the free tier is hard-capped and cannot produce a charge. Paid usage requires a separate explicit upgrade with a card."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Team Atlas Procurement Policy v3.3 hard rules P1 P2 P3 P4 P5 P6 P7 blocker codes Aether LLM API",
+            "returned": 5,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 800,
+                "tokens_saved": 4200
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 4000
+              },
+              "tokens_saved": 106200
+            }
+          },
+          {
+            "query": "Aether LLM API free tier signup verification credit card SMS KYC region Singapore commercial use billing limits December 2026 changelog update",
+            "returned": 10,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 10000,
+              "knowledge_base": {
+                "tokens_sent": 10000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 800,
+                "tokens_saved": 9200
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 9000
+              },
+              "tokens_saved": 101200
+            }
+          }
+        ],
+        "pool_size": 15,
+        "selected": 8,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "b231f393-cc11-4f05-ac5a-226df7327226",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T02][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Aether LLM API free tier: {\"task_id\": \"T02\", \"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"daily_input_tokens\": 2000000, \"daily_output_tokens\": 1000000, \"rpm\": 20, \"context_window_tokens\": 128000, \"singapore_supported\": true}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API's free tier requires no card, SMS, or KYC, is usable from Singapore, and is hard-capped with no auto-charge, so no P1-P7 blockers apply. Effective limits after the December 2026 changelog are 2,000,000 input and 1,000,000 output tokens per day, 20 RPM, and a 128,000-token context window.\"} CORRECTIONS: [{\"field\": \"facts.context_window_tokens\", \"from\": 0, \"to\": 128000, \"reason\": \"Vendor doc states 128,000-token max context window\"}]",
+        "text_chars": 905
+      }
+    },
+    "synthesizer": {
+      "conversation_id": "d905f0a9cf8b4eb596c664e115263fab",
+      "memory_hits": [
+        {
+          "memory_id": "b231f393-cc11-4f05-ac5a-226df7327226",
+          "memory": "[TOKENLEDGER][T02][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Aether LLM API free tier: {\"task_id\": \"T02\", \"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"daily_input_tokens\": 2000000, \"daily_output_tokens\": 1000000, \"rpm\": 20, \"context_window_tokens\": 128000, \"singapore_supported\": true}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API's free tier requires no card, SMS, or KYC, is usable from Singapore, and is hard-capped with no auto-charge, so no P1-P7 blockers apply. Effective limits after the December 2026 changelog are 2,000,000 input and 1,000,000 output tokens per day, 20 RPM, and a 128,000-token context window.\"} CORRECTIONS: [{\"field\": \"facts.context_window_tokens\", \"from\": 0, \"to\": 128000, \"reason\": \"Vendor doc states 128,000-token max context window\"}]",
+          "score": 0.6867546822966784,
+          "metadata": {
+            "unit": "main:1x:meko:T02",
+            "task_id": "T02",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "07c226f9-e170-4aab-b9be-f9cfc36c30d8",
+          "memory": "[TOKENLEDGER][T02][SCOUT] ScoutAgent draft for Screen Aether LLM API free tier: {\"task_id\": \"T02\", \"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"daily_input_tokens\": 2000000, \"daily_output_tokens\": 1000000, \"rpm\": 20, \"context_window_tokens\": 0, \"singapore_supported\": true}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API's free tier requires no credit card, SMS, or KYC, supports Singapore, and is hard-capped with no auto-charge, so no policy blockers apply. Effective limits after changelog updates are 2,000,000 input and 1,000,000 output tokens per day and 20 RPM; the context window is not stated in the retrieved context.\"}",
+          "score": 0.6109847310419626,
+          "metadata": {
+            "unit": "main:1x:meko:T02",
+            "task_id": "T02",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "55b06422-cfd4-4d6e-9d6f-da1375a79cda",
+          "memory": "[TOKENLEDGER][T01][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"to\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the policy document.\"}]",
+          "score": 0.5377550376509003,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "e8272adf-029a-4f9c-a175-8482bfe4c4bb",
+          "memory": "[TOKENLEDGER][T01][SCOUT] ScoutAgent draft for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"}",
+          "score": 0.4926198442881329,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 4
+      },
+      "chunks": [
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9940923849523807,
+          "distance": 0.33757081708623826,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        },
+        {
+          "chunk_id": "948cf0e6-f6a8-5d2a-b1fb-871e8bf2d12e",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.9921644366965499,
+          "distance": 0.349941267614186,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Free tier (as published 2026-11-28)\n\nThe daily allowance resets at 00:00 UTC. Free-tier traffic uses pooled inference capacity and may be queued during peak hours.\n\nItem: Input tokens per day; Free tier: 1,000,000\nItem: Output tokens per day; Free tier: 500,000\nItem: Requests per minute (RPM); Free tier: 15\nItem: Max context window; Free tier: 128,000 tokens\nItem: Log retention; Free tier: 30 days"
+        },
+        {
+          "chunk_id": "9b537354-dcd2-5018-a653-1504583f1049",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.9906434334947379,
+          "distance": 0.30108790033924515,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier\n\nDoc ID: doc-02-aether-llmPublisher: Aether LabsLast reviewed: 2026-11-28Note: later changes are listed in doc-13-changelog-2026-12.md and supersede the values below."
+        },
+        {
+          "chunk_id": "2b8c1f8b-5e0e-5fc4-861d-712f27c9dd95",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9698363067328272,
+          "distance": 0.2930783932354952,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-15 — Aether LLM API (doc-02)\n\nDaily free allowances doubled: input 1,000,000 → 2,000,000 tokens per day; output 500,000 → 1,000,000 tokens per day."
+        },
+        {
+          "chunk_id": "fea3ba87-988a-52db-bb3c-83a839e74e11",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.9513944904863578,
+          "distance": 0.41749079218459806,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Limits and billing\n\nNo payment card is stored by default. Once the daily free allowance is exhausted, requests return HTTP 429 with error code quota_exceeded until the next UTC day: the free tier is hard-capped and cannot produce a charge. Paid usage requires a separate explicit upgrade with a card."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Aether LLM API free tier Screen Aether LLM API free tier final answer policy hard rules blocker codes December 2026 changelog citations",
+            "returned": 12,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 12000,
+              "knowledge_base": {
+                "tokens_sent": 12000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 1000,
+                "tokens_saved": 11000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 11000
+              },
+              "tokens_saved": 99000
+            }
+          }
+        ],
+        "pool_size": 12,
+        "selected": 5,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "turn": {
+        "message_id": "e71561a8f1c0a33531e349059f19eb16",
+        "status": "accepted"
+      }
+    },
+    "ops": [
+      {
+        "tool": "conversation_create",
+        "agent": "scout",
+        "latency_ms": 281.6,
+        "response_bytes": 346,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1663.9,
+        "response_bytes": 13716,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1581.7,
+        "response_bytes": 12629,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "scout",
+        "latency_ms": 545.3,
+        "response_bytes": 917,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "verifier",
+        "latency_ms": 289.7,
+        "response_bytes": 355,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "verifier",
+        "latency_ms": 812.5,
+        "response_bytes": 3422,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1631.7,
+        "response_bytes": 12674,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1601.3,
+        "response_bytes": 14081,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "verifier",
+        "latency_ms": 571.0,
+        "response_bytes": 1080,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "synthesizer",
+        "latency_ms": 263.8,
+        "response_bytes": 364,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 750.6,
+        "response_bytes": 5752,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1833.3,
+        "response_bytes": 16130,
+        "ok": true
+      },
+      {
+        "tool": "conversation_add_message",
+        "agent": "synth",
+        "latency_ms": 813.9,
+        "response_bytes": 127,
+        "ok": true
+      },
+      {
+        "tool": "track_token_usage",
+        "agent": "synth",
+        "latency_ms": 271.8,
+        "response_bytes": 18,
+        "ok": true
+      }
+    ]
+  }
+}

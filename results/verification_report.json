@@ -1,0 +1,2413 @@
+{
+  "ok": true,
+  "checks": 481,
+  "failed": 0,
+  "errors": [],
+  "checks_detail": [
+    {
+      "check": "ground_truth_validation_rerun",
+      "ok": true,
+      "detail": "checks=230 failed=0 quotes=66 ok=True"
+    },
+    {
+      "check": "ground_truth_ok",
+      "ok": true,
+      "detail": "checks=230 failed=0"
+    },
+    {
+      "check": "ten_tasks",
+      "ok": true,
+      "detail": "['T01', 'T02', 'T03', 'T04', 'T05', 'T06', 'T07', 'T08', 'T09', 'T10']"
+    },
+    {
+      "check": "trace_exists[T01:baseline]",
+      "ok": true,
+      "detail": "results/traces/main__1x__baseline__T01.json"
+    },
+    {
+      "check": "det_score[T01:baseline]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T01:baseline]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T01:baseline:input_tokens]",
+      "ok": true,
+      "detail": "21948 vs 21948"
+    },
+    {
+      "check": "total[T01:baseline:output_tokens]",
+      "ok": true,
+      "detail": "551 vs 551"
+    },
+    {
+      "check": "total[T01:baseline:total_tokens]",
+      "ok": true,
+      "detail": "22499 vs 22499"
+    },
+    {
+      "check": "total[T01:baseline:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T01:baseline:latency_ms]",
+      "ok": true,
+      "detail": "3321.8 vs 3321.8"
+    },
+    {
+      "check": "step_tokens_consistent[T01:baseline:scout]",
+      "ok": true,
+      "detail": "7234"
+    },
+    {
+      "check": "step_tokens_consistent[T01:baseline:verifier]",
+      "ok": true,
+      "detail": "7707"
+    },
+    {
+      "check": "step_tokens_consistent[T01:baseline:synth]",
+      "ok": true,
+      "detail": "7558"
+    },
+    {
+      "check": "judge_present[T01:baseline]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T01:baseline]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "trace_exists[T01:meko]",
+      "ok": true,
+      "detail": "results/traces/main__1x__meko__T01.json"
+    },
+    {
+      "check": "det_score[T01:meko]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T01:meko]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T01:meko:input_tokens]",
+      "ok": true,
+      "detail": "4708 vs 4708"
+    },
+    {
+      "check": "total[T01:meko:output_tokens]",
+      "ok": true,
+      "detail": "1521 vs 1521"
+    },
+    {
+      "check": "total[T01:meko:total_tokens]",
+      "ok": true,
+      "detail": "6229 vs 6229"
+    },
+    {
+      "check": "total[T01:meko:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T01:meko:latency_ms]",
+      "ok": true,
+      "detail": "8495.8 vs 8495.8"
+    },
+    {
+      "check": "step_tokens_consistent[T01:meko:scout]",
+      "ok": true,
+      "detail": "1700"
+    },
+    {
+      "check": "step_tokens_consistent[T01:meko:verifier]",
+      "ok": true,
+      "detail": "2800"
+    },
+    {
+      "check": "step_tokens_consistent[T01:meko:synth]",
+      "ok": true,
+      "detail": "1729"
+    },
+    {
+      "check": "judge_present[T01:meko]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T01:meko]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "meko_metered_consistent[T01]",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "check": "meko_metered_min_10[T01]",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "check": "retrieval_version[T01]",
+      "ok": true,
+      "detail": "v1 vs v1"
+    },
+    {
+      "check": "reduction_input[T01]",
+      "ok": true,
+      "detail": "78.55"
+    },
+    {
+      "check": "reduction_total[T01]",
+      "ok": true,
+      "detail": "72.31"
+    },
+    {
+      "check": "trace_exists[T02:baseline]",
+      "ok": true,
+      "detail": "results/traces/main__1x__baseline__T02.json"
+    },
+    {
+      "check": "det_score[T02:baseline]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T02:baseline]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T02:baseline:input_tokens]",
+      "ok": true,
+      "detail": "21911 vs 21911"
+    },
+    {
+      "check": "total[T02:baseline:output_tokens]",
+      "ok": true,
+      "detail": "550 vs 550"
+    },
+    {
+      "check": "total[T02:baseline:total_tokens]",
+      "ok": true,
+      "detail": "22461 vs 22461"
+    },
+    {
+      "check": "total[T02:baseline:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T02:baseline:latency_ms]",
+      "ok": true,
+      "detail": "3653.7 vs 3653.7"
+    },
+    {
+      "check": "step_tokens_consistent[T02:baseline:scout]",
+      "ok": true,
+      "detail": "7213"
+    },
+    {
+      "check": "step_tokens_consistent[T02:baseline:verifier]",
+      "ok": true,
+      "detail": "7694"
+    },
+    {
+      "check": "step_tokens_consistent[T02:baseline:synth]",
+      "ok": true,
+      "detail": "7554"
+    },
+    {
+      "check": "judge_present[T02:baseline]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T02:baseline]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "trace_exists[T02:meko]",
+      "ok": true,
+      "detail": "results/traces/main__1x__meko__T02.json"
+    },
+    {
+      "check": "det_score[T02:meko]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T02:meko]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T02:meko:input_tokens]",
+      "ok": true,
+      "detail": "5800 vs 5800"
+    },
+    {
+      "check": "total[T02:meko:output_tokens]",
+      "ok": true,
+      "detail": "757 vs 757"
+    },
+    {
+      "check": "total[T02:meko:total_tokens]",
+      "ok": true,
+      "detail": "6557 vs 6557"
+    },
+    {
+      "check": "total[T02:meko:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T02:meko:latency_ms]",
+      "ok": true,
+      "detail": "3498.3 vs 3498.3"
+    },
+    {
+      "check": "step_tokens_consistent[T02:meko:scout]",
+      "ok": true,
+      "detail": "1450"
+    },
+    {
+      "check": "step_tokens_consistent[T02:meko:verifier]",
+      "ok": true,
+      "detail": "2749"
+    },
+    {
+      "check": "step_tokens_consistent[T02:meko:synth]",
+      "ok": true,
+      "detail": "2358"
+    },
+    {
+      "check": "judge_present[T02:meko]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T02:meko]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "meko_metered_consistent[T02]",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "check": "meko_metered_min_10[T02]",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "check": "retrieval_version[T02]",
+      "ok": true,
+      "detail": "v1 vs v1"
+    },
+    {
+      "check": "reduction_input[T02]",
+      "ok": true,
+      "detail": "73.53"
+    },
+    {
+      "check": "reduction_total[T02]",
+      "ok": true,
+      "detail": "70.81"
+    },
+    {
+      "check": "trace_exists[T03:baseline]",
+      "ok": true,
+      "detail": "results/traces/main__1x__baseline__T03.json"
+    },
+    {
+      "check": "det_score[T03:baseline]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T03:baseline]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T03:baseline:input_tokens]",
+      "ok": true,
+      "detail": "21877 vs 21877"
+    },
+    {
+      "check": "total[T03:baseline:output_tokens]",
+      "ok": true,
+      "detail": "547 vs 547"
+    },
+    {
+      "check": "total[T03:baseline:total_tokens]",
+      "ok": true,
+      "detail": "22424 vs 22424"
+    },
+    {
+      "check": "total[T03:baseline:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T03:baseline:latency_ms]",
+      "ok": true,
+      "detail": "3491.1 vs 3491.1"
+    },
+    {
+      "check": "step_tokens_consistent[T03:baseline:scout]",
+      "ok": true,
+      "detail": "7202"
+    },
+    {
+      "check": "step_tokens_consistent[T03:baseline:verifier]",
+      "ok": true,
+      "detail": "7682"
+    },
+    {
+      "check": "step_tokens_consistent[T03:baseline:synth]",
+      "ok": true,
+      "detail": "7540"
+    },
+    {
+      "check": "judge_present[T03:baseline]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T03:baseline]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "trace_exists[T03:meko]",
+      "ok": true,
+      "detail": "results/traces/main__1x__meko__T03.json"
+    },
+    {
+      "check": "det_score[T03:meko]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T03:meko]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T03:meko:input_tokens]",
+      "ok": true,
+      "detail": "5030 vs 5030"
+    },
+    {
+      "check": "total[T03:meko:output_tokens]",
+      "ok": true,
+      "detail": "742 vs 742"
+    },
+    {
+      "check": "total[T03:meko:total_tokens]",
+      "ok": true,
+      "detail": "5772 vs 5772"
+    },
+    {
+      "check": "total[T03:meko:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T03:meko:latency_ms]",
+      "ok": true,
+      "detail": "3767.3 vs 3767.3"
+    },
+    {
+      "check": "step_tokens_consistent[T03:meko:scout]",
+      "ok": true,
+      "detail": "1041"
+    },
+    {
+      "check": "step_tokens_consistent[T03:meko:verifier]",
+      "ok": true,
+      "detail": "2773"
+    },
+    {
+      "check": "step_tokens_consistent[T03:meko:synth]",
+      "ok": true,
+      "detail": "1958"
+    },
+    {
+      "check": "judge_present[T03:meko]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T03:meko]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "meko_metered_consistent[T03]",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "check": "meko_metered_min_10[T03]",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "check": "retrieval_version[T03]",
+      "ok": true,
+      "detail": "v1 vs v1"
+    },
+    {
+      "check": "reduction_input[T03]",
+      "ok": true,
+      "detail": "77.01"
+    },
+    {
+      "check": "reduction_total[T03]",
+      "ok": true,
+      "detail": "74.26"
+    },
+    {
+      "check": "trace_exists[T04:baseline]",
+      "ok": true,
+      "detail": "results/traces/main__1x__baseline__T04.json"
+    },
+    {
+      "check": "det_score[T04:baseline]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T04:baseline]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T04:baseline:input_tokens]",
+      "ok": true,
+      "detail": "21878 vs 21878"
+    },
+    {
+      "check": "total[T04:baseline:output_tokens]",
+      "ok": true,
+      "detail": "567 vs 567"
+    },
+    {
+      "check": "total[T04:baseline:total_tokens]",
+      "ok": true,
+      "detail": "22445 vs 22445"
+    },
+    {
+      "check": "total[T04:baseline:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T04:baseline:latency_ms]",
+      "ok": true,
+      "detail": "3540.7 vs 3540.7"
+    },
+    {
+      "check": "step_tokens_consistent[T04:baseline:scout]",
+      "ok": true,
+      "detail": "7202"
+    },
+    {
+      "check": "step_tokens_consistent[T04:baseline:verifier]",
+      "ok": true,
+      "detail": "7689"
+    },
+    {
+      "check": "step_tokens_consistent[T04:baseline:synth]",
+      "ok": true,
+      "detail": "7554"
+    },
+    {
+      "check": "judge_present[T04:baseline]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T04:baseline]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "trace_exists[T04:meko]",
+      "ok": true,
+      "detail": "results/traces/main__1x__meko__T04.json"
+    },
+    {
+      "check": "det_score[T04:meko]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T04:meko]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T04:meko:input_tokens]",
+      "ok": true,
+      "detail": "5109 vs 5109"
+    },
+    {
+      "check": "total[T04:meko:output_tokens]",
+      "ok": true,
+      "detail": "627 vs 627"
+    },
+    {
+      "check": "total[T04:meko:total_tokens]",
+      "ok": true,
+      "detail": "5736 vs 5736"
+    },
+    {
+      "check": "total[T04:meko:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T04:meko:latency_ms]",
+      "ok": true,
+      "detail": "3092.3 vs 3092.3"
+    },
+    {
+      "check": "step_tokens_consistent[T04:meko:scout]",
+      "ok": true,
+      "detail": "1272"
+    },
+    {
+      "check": "step_tokens_consistent[T04:meko:verifier]",
+      "ok": true,
+      "detail": "2394"
+    },
+    {
+      "check": "step_tokens_consistent[T04:meko:synth]",
+      "ok": true,
+      "detail": "2070"
+    },
+    {
+      "check": "judge_present[T04:meko]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T04:meko]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "meko_metered_consistent[T04]",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "check": "meko_metered_min_10[T04]",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "check": "retrieval_version[T04]",
+      "ok": true,
+      "detail": "v1 vs v1"
+    },
+    {
+      "check": "reduction_input[T04]",
+      "ok": true,
+      "detail": "76.65"
+    },
+    {
+      "check": "reduction_total[T04]",
+      "ok": true,
+      "detail": "74.44"
+    },
+    {
+      "check": "trace_exists[T05:baseline]",
+      "ok": true,
+      "detail": "results/traces/main__1x__baseline__T05.json"
+    },
+    {
+      "check": "det_score[T05:baseline]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T05:baseline]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T05:baseline:input_tokens]",
+      "ok": true,
+      "detail": "22328 vs 22328"
+    },
+    {
+      "check": "total[T05:baseline:output_tokens]",
+      "ok": true,
+      "detail": "873 vs 873"
+    },
+    {
+      "check": "total[T05:baseline:total_tokens]",
+      "ok": true,
+      "detail": "23201 vs 23201"
+    },
+    {
+      "check": "total[T05:baseline:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T05:baseline:latency_ms]",
+      "ok": true,
+      "detail": "5555.3 vs 5555.3"
+    },
+    {
+      "check": "step_tokens_consistent[T05:baseline:scout]",
+      "ok": true,
+      "detail": "7352"
+    },
+    {
+      "check": "step_tokens_consistent[T05:baseline:verifier]",
+      "ok": true,
+      "detail": "7936"
+    },
+    {
+      "check": "step_tokens_consistent[T05:baseline:synth]",
+      "ok": true,
+      "detail": "7913"
+    },
+    {
+      "check": "judge_present[T05:baseline]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T05:baseline]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "trace_exists[T05:meko]",
+      "ok": true,
+      "detail": "results/traces/main__1x__meko__T05.json"
+    },
+    {
+      "check": "det_score[T05:meko]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T05:meko]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T05:meko:input_tokens]",
+      "ok": true,
+      "detail": "5646 vs 5646"
+    },
+    {
+      "check": "total[T05:meko:output_tokens]",
+      "ok": true,
+      "detail": "1044 vs 1044"
+    },
+    {
+      "check": "total[T05:meko:total_tokens]",
+      "ok": true,
+      "detail": "6690 vs 6690"
+    },
+    {
+      "check": "total[T05:meko:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T05:meko:latency_ms]",
+      "ok": true,
+      "detail": "4605.6 vs 4605.6"
+    },
+    {
+      "check": "step_tokens_consistent[T05:meko:scout]",
+      "ok": true,
+      "detail": "1189"
+    },
+    {
+      "check": "step_tokens_consistent[T05:meko:verifier]",
+      "ok": true,
+      "detail": "2903"
+    },
+    {
+      "check": "step_tokens_consistent[T05:meko:synth]",
+      "ok": true,
+      "detail": "2598"
+    },
+    {
+      "check": "judge_present[T05:meko]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T05:meko]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "meko_metered_consistent[T05]",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "check": "meko_metered_min_10[T05]",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "check": "retrieval_version[T05]",
+      "ok": true,
+      "detail": "v1 vs v1"
+    },
+    {
+      "check": "reduction_input[T05]",
+      "ok": true,
+      "detail": "74.71"
+    },
+    {
+      "check": "reduction_total[T05]",
+      "ok": true,
+      "detail": "71.17"
+    },
+    {
+      "check": "trace_exists[T06:baseline]",
+      "ok": true,
+      "detail": "results/traces/main__1x__baseline__T06.json"
+    },
+    {
+      "check": "det_score[T06:baseline]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T06:baseline]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T06:baseline:input_tokens]",
+      "ok": true,
+      "detail": "22121 vs 22121"
+    },
+    {
+      "check": "total[T06:baseline:output_tokens]",
+      "ok": true,
+      "detail": "688 vs 688"
+    },
+    {
+      "check": "total[T06:baseline:total_tokens]",
+      "ok": true,
+      "detail": "22809 vs 22809"
+    },
+    {
+      "check": "total[T06:baseline:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T06:baseline:latency_ms]",
+      "ok": true,
+      "detail": "4109.9 vs 4109.9"
+    },
+    {
+      "check": "step_tokens_consistent[T06:baseline:scout]",
+      "ok": true,
+      "detail": "7283"
+    },
+    {
+      "check": "step_tokens_consistent[T06:baseline:verifier]",
+      "ok": true,
+      "detail": "7810"
+    },
+    {
+      "check": "step_tokens_consistent[T06:baseline:synth]",
+      "ok": true,
+      "detail": "7716"
+    },
+    {
+      "check": "judge_present[T06:baseline]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T06:baseline]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "trace_exists[T06:meko]",
+      "ok": true,
+      "detail": "results/traces/main__1x__meko__T06.json"
+    },
+    {
+      "check": "det_score[T06:meko]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T06:meko]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T06:meko:input_tokens]",
+      "ok": true,
+      "detail": "4803 vs 4803"
+    },
+    {
+      "check": "total[T06:meko:output_tokens]",
+      "ok": true,
+      "detail": "721 vs 721"
+    },
+    {
+      "check": "total[T06:meko:total_tokens]",
+      "ok": true,
+      "detail": "5524 vs 5524"
+    },
+    {
+      "check": "total[T06:meko:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T06:meko:latency_ms]",
+      "ok": true,
+      "detail": "3428.7 vs 3428.7"
+    },
+    {
+      "check": "step_tokens_consistent[T06:meko:scout]",
+      "ok": true,
+      "detail": "1235"
+    },
+    {
+      "check": "step_tokens_consistent[T06:meko:verifier]",
+      "ok": true,
+      "detail": "2711"
+    },
+    {
+      "check": "step_tokens_consistent[T06:meko:synth]",
+      "ok": true,
+      "detail": "1578"
+    },
+    {
+      "check": "judge_present[T06:meko]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T06:meko]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "meko_metered_consistent[T06]",
+      "ok": true,
+      "detail": "11 vs 11"
+    },
+    {
+      "check": "meko_metered_min_10[T06]",
+      "ok": true,
+      "detail": "11"
+    },
+    {
+      "check": "retrieval_version[T06]",
+      "ok": true,
+      "detail": "v2 vs v2"
+    },
+    {
+      "check": "reduction_input[T06]",
+      "ok": true,
+      "detail": "78.29"
+    },
+    {
+      "check": "reduction_total[T06]",
+      "ok": true,
+      "detail": "75.78"
+    },
+    {
+      "check": "trace_exists[T07:baseline]",
+      "ok": true,
+      "detail": "results/traces/main__1x__baseline__T07.json"
+    },
+    {
+      "check": "det_score[T07:baseline]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T07:baseline]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T07:baseline:input_tokens]",
+      "ok": true,
+      "detail": "22155 vs 22155"
+    },
+    {
+      "check": "total[T07:baseline:output_tokens]",
+      "ok": true,
+      "detail": "676 vs 676"
+    },
+    {
+      "check": "total[T07:baseline:total_tokens]",
+      "ok": true,
+      "detail": "22831 vs 22831"
+    },
+    {
+      "check": "total[T07:baseline:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T07:baseline:latency_ms]",
+      "ok": true,
+      "detail": "3624.9 vs 3624.9"
+    },
+    {
+      "check": "step_tokens_consistent[T07:baseline:scout]",
+      "ok": true,
+      "detail": "7294"
+    },
+    {
+      "check": "step_tokens_consistent[T07:baseline:verifier]",
+      "ok": true,
+      "detail": "7821"
+    },
+    {
+      "check": "step_tokens_consistent[T07:baseline:synth]",
+      "ok": true,
+      "detail": "7716"
+    },
+    {
+      "check": "judge_present[T07:baseline]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T07:baseline]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "trace_exists[T07:meko]",
+      "ok": true,
+      "detail": "results/traces/main__1x__meko__T07.json"
+    },
+    {
+      "check": "det_score[T07:meko]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T07:meko]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T07:meko:input_tokens]",
+      "ok": true,
+      "detail": "5670 vs 5670"
+    },
+    {
+      "check": "total[T07:meko:output_tokens]",
+      "ok": true,
+      "detail": "991 vs 991"
+    },
+    {
+      "check": "total[T07:meko:total_tokens]",
+      "ok": true,
+      "detail": "6661 vs 6661"
+    },
+    {
+      "check": "total[T07:meko:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T07:meko:latency_ms]",
+      "ok": true,
+      "detail": "4231.9 vs 4231.9"
+    },
+    {
+      "check": "step_tokens_consistent[T07:meko:scout]",
+      "ok": true,
+      "detail": "1193"
+    },
+    {
+      "check": "step_tokens_consistent[T07:meko:verifier]",
+      "ok": true,
+      "detail": "2854"
+    },
+    {
+      "check": "step_tokens_consistent[T07:meko:synth]",
+      "ok": true,
+      "detail": "2614"
+    },
+    {
+      "check": "judge_present[T07:meko]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T07:meko]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "meko_metered_consistent[T07]",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "check": "meko_metered_min_10[T07]",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "check": "retrieval_version[T07]",
+      "ok": true,
+      "detail": "v1 vs v1"
+    },
+    {
+      "check": "reduction_input[T07]",
+      "ok": true,
+      "detail": "74.41"
+    },
+    {
+      "check": "reduction_total[T07]",
+      "ok": true,
+      "detail": "70.82"
+    },
+    {
+      "check": "trace_exists[T08:baseline]",
+      "ok": true,
+      "detail": "results/traces/main__1x__baseline__T08.json"
+    },
+    {
+      "check": "det_score[T08:baseline]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T08:baseline]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T08:baseline:input_tokens]",
+      "ok": true,
+      "detail": "22173 vs 22173"
+    },
+    {
+      "check": "total[T08:baseline:output_tokens]",
+      "ok": true,
+      "detail": "749 vs 749"
+    },
+    {
+      "check": "total[T08:baseline:total_tokens]",
+      "ok": true,
+      "detail": "22922 vs 22922"
+    },
+    {
+      "check": "total[T08:baseline:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T08:baseline:latency_ms]",
+      "ok": true,
+      "detail": "4141.0 vs 4141.0"
+    },
+    {
+      "check": "step_tokens_consistent[T08:baseline:scout]",
+      "ok": true,
+      "detail": "7265"
+    },
+    {
+      "check": "step_tokens_consistent[T08:baseline:verifier]",
+      "ok": true,
+      "detail": "7884"
+    },
+    {
+      "check": "step_tokens_consistent[T08:baseline:synth]",
+      "ok": true,
+      "detail": "7773"
+    },
+    {
+      "check": "judge_present[T08:baseline]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T08:baseline]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "trace_exists[T08:meko]",
+      "ok": true,
+      "detail": "results/traces/main__1x__meko__T08.json"
+    },
+    {
+      "check": "det_score[T08:meko]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T08:meko]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T08:meko:input_tokens]",
+      "ok": true,
+      "detail": "4725 vs 4725"
+    },
+    {
+      "check": "total[T08:meko:output_tokens]",
+      "ok": true,
+      "detail": "570 vs 570"
+    },
+    {
+      "check": "total[T08:meko:total_tokens]",
+      "ok": true,
+      "detail": "5295 vs 5295"
+    },
+    {
+      "check": "total[T08:meko:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T08:meko:latency_ms]",
+      "ok": true,
+      "detail": "2896.2 vs 2896.2"
+    },
+    {
+      "check": "step_tokens_consistent[T08:meko:scout]",
+      "ok": true,
+      "detail": "881"
+    },
+    {
+      "check": "step_tokens_consistent[T08:meko:verifier]",
+      "ok": true,
+      "detail": "2487"
+    },
+    {
+      "check": "step_tokens_consistent[T08:meko:synth]",
+      "ok": true,
+      "detail": "1927"
+    },
+    {
+      "check": "judge_present[T08:meko]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T08:meko]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "meko_metered_consistent[T08]",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "check": "meko_metered_min_10[T08]",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "check": "retrieval_version[T08]",
+      "ok": true,
+      "detail": "v1 vs v1"
+    },
+    {
+      "check": "reduction_input[T08]",
+      "ok": true,
+      "detail": "78.69"
+    },
+    {
+      "check": "reduction_total[T08]",
+      "ok": true,
+      "detail": "76.9"
+    },
+    {
+      "check": "trace_exists[T09:baseline]",
+      "ok": true,
+      "detail": "results/traces/main__1x__baseline__T09.json"
+    },
+    {
+      "check": "det_score[T09:baseline]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T09:baseline]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T09:baseline:input_tokens]",
+      "ok": true,
+      "detail": "22348 vs 22348"
+    },
+    {
+      "check": "total[T09:baseline:output_tokens]",
+      "ok": true,
+      "detail": "914 vs 914"
+    },
+    {
+      "check": "total[T09:baseline:total_tokens]",
+      "ok": true,
+      "detail": "23262 vs 23262"
+    },
+    {
+      "check": "total[T09:baseline:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T09:baseline:latency_ms]",
+      "ok": true,
+      "detail": "3553.8 vs 3553.8"
+    },
+    {
+      "check": "step_tokens_consistent[T09:baseline:scout]",
+      "ok": true,
+      "detail": "7330"
+    },
+    {
+      "check": "step_tokens_consistent[T09:baseline:verifier]",
+      "ok": true,
+      "detail": "7990"
+    },
+    {
+      "check": "step_tokens_consistent[T09:baseline:synth]",
+      "ok": true,
+      "detail": "7942"
+    },
+    {
+      "check": "judge_present[T09:baseline]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T09:baseline]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "trace_exists[T09:meko]",
+      "ok": true,
+      "detail": "results/traces/main__1x__meko__T09.json"
+    },
+    {
+      "check": "det_score[T09:meko]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T09:meko]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T09:meko:input_tokens]",
+      "ok": true,
+      "detail": "5371 vs 5371"
+    },
+    {
+      "check": "total[T09:meko:output_tokens]",
+      "ok": true,
+      "detail": "984 vs 984"
+    },
+    {
+      "check": "total[T09:meko:total_tokens]",
+      "ok": true,
+      "detail": "6355 vs 6355"
+    },
+    {
+      "check": "total[T09:meko:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T09:meko:latency_ms]",
+      "ok": true,
+      "detail": "4731.4 vs 4731.4"
+    },
+    {
+      "check": "step_tokens_consistent[T09:meko:scout]",
+      "ok": true,
+      "detail": "1752"
+    },
+    {
+      "check": "step_tokens_consistent[T09:meko:verifier]",
+      "ok": true,
+      "detail": "2790"
+    },
+    {
+      "check": "step_tokens_consistent[T09:meko:synth]",
+      "ok": true,
+      "detail": "1813"
+    },
+    {
+      "check": "judge_present[T09:meko]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T09:meko]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "meko_metered_consistent[T09]",
+      "ok": true,
+      "detail": "19 vs 19"
+    },
+    {
+      "check": "meko_metered_min_10[T09]",
+      "ok": true,
+      "detail": "19"
+    },
+    {
+      "check": "retrieval_version[T09]",
+      "ok": true,
+      "detail": "v2 vs v2"
+    },
+    {
+      "check": "reduction_input[T09]",
+      "ok": true,
+      "detail": "75.97"
+    },
+    {
+      "check": "reduction_total[T09]",
+      "ok": true,
+      "detail": "72.68"
+    },
+    {
+      "check": "trace_exists[T10:baseline]",
+      "ok": true,
+      "detail": "results/traces/main__1x__baseline__T10.json"
+    },
+    {
+      "check": "det_score[T10:baseline]",
+      "ok": true,
+      "detail": "stored=100.0 recomputed=100.0"
+    },
+    {
+      "check": "step_count[T10:baseline]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T10:baseline:input_tokens]",
+      "ok": true,
+      "detail": "22927 vs 22927"
+    },
+    {
+      "check": "total[T10:baseline:output_tokens]",
+      "ok": true,
+      "detail": "1047 vs 1047"
+    },
+    {
+      "check": "total[T10:baseline:total_tokens]",
+      "ok": true,
+      "detail": "23974 vs 23974"
+    },
+    {
+      "check": "total[T10:baseline:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T10:baseline:latency_ms]",
+      "ok": true,
+      "detail": "4554.9 vs 4554.9"
+    },
+    {
+      "check": "step_tokens_consistent[T10:baseline:scout]",
+      "ok": true,
+      "detail": "7560"
+    },
+    {
+      "check": "step_tokens_consistent[T10:baseline:verifier]",
+      "ok": true,
+      "detail": "8199"
+    },
+    {
+      "check": "step_tokens_consistent[T10:baseline:synth]",
+      "ok": true,
+      "detail": "8215"
+    },
+    {
+      "check": "judge_present[T10:baseline]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_matches[T10:baseline]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "trace_exists[T10:meko]",
+      "ok": true,
+      "detail": "results/traces/main__1x__meko__T10.json"
+    },
+    {
+      "check": "det_score[T10:meko]",
+      "ok": true,
+      "detail": "stored=90.0 recomputed=90.0"
+    },
+    {
+      "check": "step_count[T10:meko]",
+      "ok": true,
+      "detail": "['scout', 'verifier', 'synth']"
+    },
+    {
+      "check": "total[T10:meko:input_tokens]",
+      "ok": true,
+      "detail": "5948 vs 5948"
+    },
+    {
+      "check": "total[T10:meko:output_tokens]",
+      "ok": true,
+      "detail": "1041 vs 1041"
+    },
+    {
+      "check": "total[T10:meko:total_tokens]",
+      "ok": true,
+      "detail": "6989 vs 6989"
+    },
+    {
+      "check": "total[T10:meko:llm_calls]",
+      "ok": true,
+      "detail": "3 vs 3"
+    },
+    {
+      "check": "total[T10:meko:latency_ms]",
+      "ok": true,
+      "detail": "4208.2 vs 4208.2"
+    },
+    {
+      "check": "step_tokens_consistent[T10:meko:scout]",
+      "ok": true,
+      "detail": "2155"
+    },
+    {
+      "check": "step_tokens_consistent[T10:meko:verifier]",
+      "ok": true,
+      "detail": "2894"
+    },
+    {
+      "check": "step_tokens_consistent[T10:meko:synth]",
+      "ok": true,
+      "detail": "1940"
+    },
+    {
+      "check": "judge_present[T10:meko]",
+      "ok": true,
+      "detail": "88"
+    },
+    {
+      "check": "judge_matches[T10:meko]",
+      "ok": true,
+      "detail": "88 vs 88"
+    },
+    {
+      "check": "meko_metered_consistent[T10]",
+      "ok": true,
+      "detail": "19 vs 19"
+    },
+    {
+      "check": "meko_metered_min_10[T10]",
+      "ok": true,
+      "detail": "19"
+    },
+    {
+      "check": "retrieval_version[T10]",
+      "ok": true,
+      "detail": "v2 vs v2"
+    },
+    {
+      "check": "reduction_input[T10]",
+      "ok": true,
+      "detail": "74.06"
+    },
+    {
+      "check": "reduction_total[T10]",
+      "ok": true,
+      "detail": "70.85"
+    },
+    {
+      "check": "agg_mean[score_deterministic:baseline]",
+      "ok": true,
+      "detail": "100.0 vs 100.00"
+    },
+    {
+      "check": "agg_median[score_deterministic:baseline]",
+      "ok": true,
+      "detail": "100.0 vs 100.00"
+    },
+    {
+      "check": "agg_min[score_deterministic:baseline]",
+      "ok": true,
+      "detail": "100.0 vs 100.0"
+    },
+    {
+      "check": "agg_max[score_deterministic:baseline]",
+      "ok": true,
+      "detail": "100.0 vs 100.0"
+    },
+    {
+      "check": "agg_mean[score_judge:baseline]",
+      "ok": true,
+      "detail": "100.0 vs 100.00"
+    },
+    {
+      "check": "agg_median[score_judge:baseline]",
+      "ok": true,
+      "detail": "100.0 vs 100.00"
+    },
+    {
+      "check": "agg_min[score_judge:baseline]",
+      "ok": true,
+      "detail": "100.0 vs 100"
+    },
+    {
+      "check": "agg_max[score_judge:baseline]",
+      "ok": true,
+      "detail": "100.0 vs 100"
+    },
+    {
+      "check": "agg_mean[input_tokens:baseline]",
+      "ok": true,
+      "detail": "22166.6 vs 22166.60"
+    },
+    {
+      "check": "agg_median[input_tokens:baseline]",
+      "ok": true,
+      "detail": "22138.0 vs 22138.00"
+    },
+    {
+      "check": "agg_min[input_tokens:baseline]",
+      "ok": true,
+      "detail": "21877.0 vs 21877"
+    },
+    {
+      "check": "agg_max[input_tokens:baseline]",
+      "ok": true,
+      "detail": "22927.0 vs 22927"
+    },
+    {
+      "check": "agg_mean[output_tokens:baseline]",
+      "ok": true,
+      "detail": "716.2 vs 716.20"
+    },
+    {
+      "check": "agg_median[output_tokens:baseline]",
+      "ok": true,
+      "detail": "682.0 vs 682.00"
+    },
+    {
+      "check": "agg_min[output_tokens:baseline]",
+      "ok": true,
+      "detail": "547.0 vs 547"
+    },
+    {
+      "check": "agg_max[output_tokens:baseline]",
+      "ok": true,
+      "detail": "1047.0 vs 1047"
+    },
+    {
+      "check": "agg_mean[total_tokens:baseline]",
+      "ok": true,
+      "detail": "22882.8 vs 22882.80"
+    },
+    {
+      "check": "agg_median[total_tokens:baseline]",
+      "ok": true,
+      "detail": "22820.0 vs 22820.00"
+    },
+    {
+      "check": "agg_min[total_tokens:baseline]",
+      "ok": true,
+      "detail": "22424.0 vs 22424"
+    },
+    {
+      "check": "agg_max[total_tokens:baseline]",
+      "ok": true,
+      "detail": "23974.0 vs 23974"
+    },
+    {
+      "check": "agg_mean[latency_ms:baseline]",
+      "ok": true,
+      "detail": "3954.71 vs 3954.71"
+    },
+    {
+      "check": "agg_median[latency_ms:baseline]",
+      "ok": true,
+      "detail": "3639.3 vs 3639.30"
+    },
+    {
+      "check": "agg_min[latency_ms:baseline]",
+      "ok": true,
+      "detail": "3321.8 vs 3321.8"
+    },
+    {
+      "check": "agg_max[latency_ms:baseline]",
+      "ok": true,
+      "detail": "5555.3 vs 5555.3"
+    },
+    {
+      "check": "agg_mean[llm_calls:baseline]",
+      "ok": true,
+      "detail": "3.0 vs 3.00"
+    },
+    {
+      "check": "agg_median[llm_calls:baseline]",
+      "ok": true,
+      "detail": "3.0 vs 3.00"
+    },
+    {
+      "check": "agg_min[llm_calls:baseline]",
+      "ok": true,
+      "detail": "3.0 vs 3"
+    },
+    {
+      "check": "agg_max[llm_calls:baseline]",
+      "ok": true,
+      "detail": "3.0 vs 3"
+    },
+    {
+      "check": "agg_mean[score_deterministic:meko]",
+      "ok": true,
+      "detail": "99.0 vs 99.00"
+    },
+    {
+      "check": "agg_median[score_deterministic:meko]",
+      "ok": true,
+      "detail": "100.0 vs 100.00"
+    },
+    {
+      "check": "agg_min[score_deterministic:meko]",
+      "ok": true,
+      "detail": "90.0 vs 90.0"
+    },
+    {
+      "check": "agg_max[score_deterministic:meko]",
+      "ok": true,
+      "detail": "100.0 vs 100.0"
+    },
+    {
+      "check": "agg_mean[score_judge:meko]",
+      "ok": true,
+      "detail": "98.8 vs 98.80"
+    },
+    {
+      "check": "agg_median[score_judge:meko]",
+      "ok": true,
+      "detail": "100.0 vs 100.00"
+    },
+    {
+      "check": "agg_min[score_judge:meko]",
+      "ok": true,
+      "detail": "88.0 vs 88"
+    },
+    {
+      "check": "agg_max[score_judge:meko]",
+      "ok": true,
+      "detail": "100.0 vs 100"
+    },
+    {
+      "check": "agg_mean[input_tokens:meko]",
+      "ok": true,
+      "detail": "5281.0 vs 5281.00"
+    },
+    {
+      "check": "agg_median[input_tokens:meko]",
+      "ok": true,
+      "detail": "5240.0 vs 5240.00"
+    },
+    {
+      "check": "agg_min[input_tokens:meko]",
+      "ok": true,
+      "detail": "4708.0 vs 4708"
+    },
+    {
+      "check": "agg_max[input_tokens:meko]",
+      "ok": true,
+      "detail": "5948.0 vs 5948"
+    },
+    {
+      "check": "agg_mean[output_tokens:meko]",
+      "ok": true,
+      "detail": "899.8 vs 899.80"
+    },
+    {
+      "check": "agg_median[output_tokens:meko]",
+      "ok": true,
+      "detail": "870.5 vs 870.50"
+    },
+    {
+      "check": "agg_min[output_tokens:meko]",
+      "ok": true,
+      "detail": "570.0 vs 570"
+    },
+    {
+      "check": "agg_max[output_tokens:meko]",
+      "ok": true,
+      "detail": "1521.0 vs 1521"
+    },
+    {
+      "check": "agg_mean[total_tokens:meko]",
+      "ok": true,
+      "detail": "6180.8 vs 6180.80"
+    },
+    {
+      "check": "agg_median[total_tokens:meko]",
+      "ok": true,
+      "detail": "6292.0 vs 6292.00"
+    },
+    {
+      "check": "agg_min[total_tokens:meko]",
+      "ok": true,
+      "detail": "5295.0 vs 5295"
+    },
+    {
+      "check": "agg_max[total_tokens:meko]",
+      "ok": true,
+      "detail": "6989.0 vs 6989"
+    },
+    {
+      "check": "agg_mean[latency_ms:meko]",
+      "ok": true,
+      "detail": "4295.57 vs 4295.57"
+    },
+    {
+      "check": "agg_median[latency_ms:meko]",
+      "ok": true,
+      "detail": "3987.75 vs 3987.75"
+    },
+    {
+      "check": "agg_min[latency_ms:meko]",
+      "ok": true,
+      "detail": "2896.2 vs 2896.2"
+    },
+    {
+      "check": "agg_max[latency_ms:meko]",
+      "ok": true,
+      "detail": "8495.8 vs 8495.8"
+    },
+    {
+      "check": "agg_mean[llm_calls:meko]",
+      "ok": true,
+      "detail": "3.0 vs 3.00"
+    },
+    {
+      "check": "agg_median[llm_calls:meko]",
+      "ok": true,
+      "detail": "3.0 vs 3.00"
+    },
+    {
+      "check": "agg_min[llm_calls:meko]",
+      "ok": true,
+      "detail": "3.0 vs 3"
+    },
+    {
+      "check": "agg_max[llm_calls:meko]",
+      "ok": true,
+      "detail": "3.0 vs 3"
+    },
+    {
+      "check": "agg_input_reduction_means",
+      "ok": true,
+      "detail": "76.18"
+    },
+    {
+      "check": "agg_input_reduction_totals",
+      "ok": true,
+      "detail": "76.18"
+    },
+    {
+      "check": "agg_total_reduction_means",
+      "ok": true,
+      "detail": "72.99"
+    },
+    {
+      "check": "meko_lower_list",
+      "ok": true,
+      "detail": "['T10']"
+    },
+    {
+      "check": "scale_baseline_tokens[T07:1x]",
+      "ok": true,
+      "detail": "22155"
+    },
+    {
+      "check": "scale_meko_tokens[T07:1x]",
+      "ok": true,
+      "detail": "5670"
+    },
+    {
+      "check": "scale_reduction[T07:1x]",
+      "ok": true,
+      "detail": "74.41"
+    },
+    {
+      "check": "scale_docs[T07:1x]",
+      "ok": true,
+      "detail": "14"
+    },
+    {
+      "check": "scale_scores[T07:1x]",
+      "ok": true,
+      "detail": "100.0/100.0 vs 100.0/100.0"
+    },
+    {
+      "check": "scale_baseline_tokens[T07:3x]",
+      "ok": true,
+      "detail": "61631"
+    },
+    {
+      "check": "scale_meko_tokens[T07:3x]",
+      "ok": true,
+      "detail": "5351"
+    },
+    {
+      "check": "scale_reduction[T07:3x]",
+      "ok": true,
+      "detail": "91.32"
+    },
+    {
+      "check": "scale_docs[T07:3x]",
+      "ok": true,
+      "detail": "42"
+    },
+    {
+      "check": "scale_scores[T07:3x]",
+      "ok": true,
+      "detail": "100.0/100.0 vs 100.0/100.0"
+    },
+    {
+      "check": "scale_baseline_tokens[T08:1x]",
+      "ok": true,
+      "detail": "22173"
+    },
+    {
+      "check": "scale_meko_tokens[T08:1x]",
+      "ok": true,
+      "detail": "4725"
+    },
+    {
+      "check": "scale_reduction[T08:1x]",
+      "ok": true,
+      "detail": "78.69"
+    },
+    {
+      "check": "scale_docs[T08:1x]",
+      "ok": true,
+      "detail": "14"
+    },
+    {
+      "check": "scale_scores[T08:1x]",
+      "ok": true,
+      "detail": "100.0/100.0 vs 100.0/100.0"
+    },
+    {
+      "check": "scale_baseline_tokens[T08:3x]",
+      "ok": true,
+      "detail": "61525"
+    },
+    {
+      "check": "scale_meko_tokens[T08:3x]",
+      "ok": true,
+      "detail": "4466"
+    },
+    {
+      "check": "scale_reduction[T08:3x]",
+      "ok": true,
+      "detail": "92.74"
+    },
+    {
+      "check": "scale_docs[T08:3x]",
+      "ok": true,
+      "detail": "42"
+    },
+    {
+      "check": "scale_scores[T08:3x]",
+      "ok": true,
+      "detail": "100.0/100.0 vs 100.0/100.0"
+    },
+    {
+      "check": "judge_entries_24",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "check": "judge_range[main:1x:baseline:T01]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:baseline:T02]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:baseline:T03]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:baseline:T04]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:baseline:T05]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:baseline:T06]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:baseline:T07]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:baseline:T08]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:baseline:T09]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:baseline:T10]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:meko:T01]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:meko:T02]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:meko:T03]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:meko:T04]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:meko:T05]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:meko:T06]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:meko:T07]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:meko:T08]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:meko:T09]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[main:1x:meko:T10]",
+      "ok": true,
+      "detail": "88"
+    },
+    {
+      "check": "judge_range[scale:3x:baseline:T07]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[scale:3x:baseline:T08]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[scale:3x:meko:T07]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "judge_range[scale:3x:meko:T08]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "v1_benchmark_snapshot_exists",
+      "ok": true,
+      "detail": "results/v1_benchmark.json"
+    },
+    {
+      "check": "v1_benchmark_snapshot_identical",
+      "ok": true,
+      "detail": "v1_benchmark.json differs from v1_snapshots/benchmark.json"
+    },
+    {
+      "check": "ablation_present",
+      "ok": true,
+      "detail": "['T06', 'T09', 'T10']"
+    },
+    {
+      "check": "ablation_trace_files[T06]",
+      "ok": true,
+      "detail": "results/v1_snapshots/traces/main__1x__meko__T06.json / results/traces/main__1x__meko__T06.json"
+    },
+    {
+      "check": "ablation_v1_det[T06]",
+      "ok": true,
+      "detail": "84.7 vs 84.7"
+    },
+    {
+      "check": "ablation_v2_det[T06]",
+      "ok": true,
+      "detail": "100.0 vs 100.0"
+    },
+    {
+      "check": "ablation_v1_in[T06]",
+      "ok": true,
+      "detail": "5203"
+    },
+    {
+      "check": "ablation_v2_in[T06]",
+      "ok": true,
+      "detail": "4803"
+    },
+    {
+      "check": "ablation_v1_total[T06]",
+      "ok": true,
+      "detail": "5869"
+    },
+    {
+      "check": "ablation_v2_total[T06]",
+      "ok": true,
+      "detail": "5524"
+    },
+    {
+      "check": "ablation_v1_judge[T06]",
+      "ok": true,
+      "detail": "80 vs 80"
+    },
+    {
+      "check": "ablation_v2_judge[T06]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "ablation_delta_in[T06]",
+      "ok": true,
+      "detail": "-400"
+    },
+    {
+      "check": "ablation_delta_total[T06]",
+      "ok": true,
+      "detail": "-345"
+    },
+    {
+      "check": "ablation_delta_det[T06]",
+      "ok": true,
+      "detail": "15.3"
+    },
+    {
+      "check": "ablation_v2_is_v2[T06]",
+      "ok": true,
+      "detail": "v2"
+    },
+    {
+      "check": "ablation_v1_is_v1[T06]",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "check": "ablation_trace_files[T09]",
+      "ok": true,
+      "detail": "results/v1_snapshots/traces/main__1x__meko__T09.json / results/traces/main__1x__meko__T09.json"
+    },
+    {
+      "check": "ablation_v1_det[T09]",
+      "ok": true,
+      "detail": "73.5 vs 73.5"
+    },
+    {
+      "check": "ablation_v2_det[T09]",
+      "ok": true,
+      "detail": "100.0 vs 100.0"
+    },
+    {
+      "check": "ablation_v1_in[T09]",
+      "ok": true,
+      "detail": "4889"
+    },
+    {
+      "check": "ablation_v2_in[T09]",
+      "ok": true,
+      "detail": "5371"
+    },
+    {
+      "check": "ablation_v1_total[T09]",
+      "ok": true,
+      "detail": "5658"
+    },
+    {
+      "check": "ablation_v2_total[T09]",
+      "ok": true,
+      "detail": "6355"
+    },
+    {
+      "check": "ablation_v1_judge[T09]",
+      "ok": true,
+      "detail": "55 vs 55"
+    },
+    {
+      "check": "ablation_v2_judge[T09]",
+      "ok": true,
+      "detail": "100 vs 100"
+    },
+    {
+      "check": "ablation_delta_in[T09]",
+      "ok": true,
+      "detail": "482"
+    },
+    {
+      "check": "ablation_delta_total[T09]",
+      "ok": true,
+      "detail": "697"
+    },
+    {
+      "check": "ablation_delta_det[T09]",
+      "ok": true,
+      "detail": "26.5"
+    },
+    {
+      "check": "ablation_v2_is_v2[T09]",
+      "ok": true,
+      "detail": "v2"
+    },
+    {
+      "check": "ablation_v1_is_v1[T09]",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "check": "ablation_trace_files[T10]",
+      "ok": true,
+      "detail": "results/v1_snapshots/traces/main__1x__meko__T10.json / results/traces/main__1x__meko__T10.json"
+    },
+    {
+      "check": "ablation_v1_det[T10]",
+      "ok": true,
+      "detail": "67.1 vs 67.1"
+    },
+    {
+      "check": "ablation_v2_det[T10]",
+      "ok": true,
+      "detail": "90.0 vs 90.0"
+    },
+    {
+      "check": "ablation_v1_in[T10]",
+      "ok": true,
+      "detail": "6165"
+    },
+    {
+      "check": "ablation_v2_in[T10]",
+      "ok": true,
+      "detail": "5948"
+    },
+    {
+      "check": "ablation_v1_total[T10]",
+      "ok": true,
+      "detail": "7282"
+    },
+    {
+      "check": "ablation_v2_total[T10]",
+      "ok": true,
+      "detail": "6989"
+    },
+    {
+      "check": "ablation_v1_judge[T10]",
+      "ok": true,
+      "detail": "17 vs 17"
+    },
+    {
+      "check": "ablation_v2_judge[T10]",
+      "ok": true,
+      "detail": "88 vs 88"
+    },
+    {
+      "check": "ablation_delta_in[T10]",
+      "ok": true,
+      "detail": "-217"
+    },
+    {
+      "check": "ablation_delta_total[T10]",
+      "ok": true,
+      "detail": "-293"
+    },
+    {
+      "check": "ablation_delta_det[T10]",
+      "ok": true,
+      "detail": "22.9"
+    },
+    {
+      "check": "ablation_v2_is_v2[T10]",
+      "ok": true,
+      "detail": "v2"
+    },
+    {
+      "check": "ablation_v1_is_v1[T10]",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "check": "ablation_agg_delta[input_tokens_mean]",
+      "ok": true,
+      "detail": "-13.5"
+    },
+    {
+      "check": "ablation_agg_delta[total_tokens_mean]",
+      "ok": true,
+      "detail": "5.9"
+    },
+    {
+      "check": "ablation_agg_delta[score_deterministic_mean]",
+      "ok": true,
+      "detail": "6.47"
+    },
+    {
+      "check": "ablation_agg_v2_matches_aggregate",
+      "ok": true,
+      "detail": "{'input_tokens_mean': 5281, 'input_tokens_sum': 52810, 'output_tokens_mean': 899.8, 'total_tokens_mean': 6180.8, 'score_deterministic_mean': 99.0, 'score_deterministic_min': 90.0, 'score_judge_mean': 98.8, 'score_judge_min': 88, 'meko_metered_calls_sum': 119, 'tasks_meko_lower_det': ['T10']}"
+    },
+    {
+      "check": "ledger_metered_matches_summary",
+      "ok": true,
+      "detail": "230 vs 230"
+    },
+    {
+      "check": "meko_budget_respected",
+      "ok": true,
+      "detail": "metered=230 budget=250"
+    },
+    {
+      "check": "meko_budget_within_plan_ceiling",
+      "ok": true,
+      "detail": "budget=250 plan_ceiling=250"
+    },
+    {
+      "check": "kb_42_docs_completed",
+      "ok": true,
+      "detail": "42/42"
+    },
+    {
+      "check": "kb_sha256_manifest",
+      "ok": true,
+      "detail": "sha256 present for all docs"
+    },
+    {
+      "check": "audit_md_exists",
+      "ok": true,
+      "detail": "results/AUDIT.md missing"
+    },
+    {
+      "check": "artifact_record_exists",
+      "ok": true,
+      "detail": "results/artifact_record.json missing"
+    },
+    {
+      "check": "artifact_hashes_hex64",
+      "ok": true,
+      "detail": "['01747e1383b7546912d0a68c5ffb4703153605a29e1845e8f7f5b253f0d72bd6', '938772a9de62bf15327b2626e1784e66a541c8aac4da4c303887e0ab97ac0249']"
+    },
+    {
+      "check": "artifact_get_verified",
+      "ok": true,
+      "detail": "{'content_hash': '01747e1383b7546912d0a68c5ffb4703153605a29e1845e8f7f5b253f0d72b"
+    },
+    {
+      "check": "secret_scan_clean",
+      "ok": true,
+      "detail": "scanned=200 files; hits=[]"
+    },
+    {
+      "check": "no_env_file_in_repo",
+      "ok": true,
+      "detail": ".env present"
+    },
+    {
+      "check": "gitignore_exists",
+      "ok": true,
+      "detail": ".gitignore missing"
+    },
+    {
+      "check": "gitignore_covers_env",
+      "ok": true,
+      "detail": "# Secrets & local environment — never commit\n.env\n.env.*\n*.pem\n*.key\nsecrets/\n\n# Python caches\n__pycache__/\n*.pyc\n.venv/"
+    },
+    {
+      "check": "workspace_secret_scan",
+      "ok": true,
+      "detail": "secret_scan: scanned 200 files, 0 finding(s)\n"
+    }
+  ]
+}

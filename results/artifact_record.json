@@ -1,0 +1,43 @@
+{
+  "conversation_id": "08d64ecbfe444a75a615d857ae6f2b40",
+  "datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b",
+  "artifacts": [
+    {
+      "filename": "TokenLedger-AUDIT.md",
+      "size": 6487,
+      "put_payload": {
+        "artifact_id": "190e46fa-f86e-4583-baa7-aafd4175e9ef",
+        "content_hash": "01747e1383b7546912d0a68c5ffb4703153605a29e1845e8f7f5b253f0d72bd6",
+        "filename": "TokenLedger-AUDIT.md",
+        "content_type": "text/markdown",
+        "size_bytes": 6487,
+        "stored_in": "db"
+      }
+    },
+    {
+      "filename": "TokenLedger-README.md",
+      "size": 28865,
+      "put_payload": {
+        "artifact_id": "314291f6-d393-4fbf-abf5-6425b0abdb34",
+        "content_hash": "938772a9de62bf15327b2626e1784e66a541c8aac4da4c303887e0ab97ac0249",
+        "filename": "TokenLedger-README.md",
+        "content_type": "text/markdown",
+        "size_bytes": 28865,
+        "stored_in": "db"
+      }
+    }
+  ],
+  "artifact_get_verified": {
+    "content_hash": "01747e1383b7546912d0a68c5ffb4703153605a29e1845e8f7f5b253f0d72bd6",
+    "keys": [
+      "artifact_id",
+      "content_hash",
+      "filename",
+      "content_type",
+      "size_bytes",
+      "stored_in",
+      "content_base64"
+    ],
+    "size_base64": 8652
+  }
+}

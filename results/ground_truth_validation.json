@@ -1,0 +1,1426 @@
+{
+  "ok": true,
+  "checks": 230,
+  "failed": 0,
+  "errors": [],
+  "quotes_checked": 66,
+  "parsed_vendor_facts": {
+    "nimbus": {
+      "card": true,
+      "sms": false,
+      "kyc": "none",
+      "singapore": true,
+      "commercial": true,
+      "p6": false,
+      "p7": false
+    },
+    "aether": {
+      "card": false,
+      "sms": false,
+      "kyc": "none",
+      "singapore": true,
+      "commercial": true,
+      "p6": false,
+      "p7": false
+    },
+    "cloudsprint": {
+      "card": false,
+      "sms": false,
+      "kyc": "none",
+      "singapore": false,
+      "commercial": true,
+      "p6": false,
+      "p7": false
+    },
+    "bountyboard": {
+      "card": false,
+      "sms": false,
+      "kyc": "withdrawal_only",
+      "singapore": true,
+      "commercial": true,
+      "p6": false,
+      "p7": false
+    },
+    "orbital": {
+      "card": true,
+      "sms": true,
+      "kyc": "signup",
+      "singapore": false,
+      "commercial": true,
+      "p6": true,
+      "p7": true
+    },
+    "prisa": {
+      "card": false,
+      "sms": false,
+      "kyc": "none",
+      "singapore": true,
+      "commercial": true,
+      "p6": false,
+      "p7": false
+    },
+    "vanta": {
+      "card": true,
+      "sms": false,
+      "kyc": "none",
+      "singapore": true,
+      "commercial": true,
+      "p6": true,
+      "p7": false
+    },
+    "kite": {
+      "card": false,
+      "sms": true,
+      "kyc": "none",
+      "singapore": false,
+      "commercial": false,
+      "p6": false,
+      "p7": false
+    },
+    "honeydew": {
+      "card": false,
+      "sms": false,
+      "kyc": "none",
+      "singapore": true,
+      "commercial": false,
+      "p6": false,
+      "p7": false
+    },
+    "northstar": {
+      "card": false,
+      "sms": false,
+      "kyc": "none",
+      "singapore": false,
+      "commercial": true,
+      "p6": false,
+      "p7": false
+    },
+    "quartz": {
+      "card": true,
+      "sms": false,
+      "kyc": "none",
+      "singapore": false,
+      "commercial": true,
+      "p6": false,
+      "p7": false
+    },
+    "fathom": {
+      "card": false,
+      "sms": false,
+      "kyc": "none",
+      "singapore": true,
+      "commercial": false,
+      "p6": false,
+      "p7": false
+    }
+  },
+  "derived_verdicts": {
+    "T01": {
+      "service": "Nimbus Cloud",
+      "verdict": "REJECTED",
+      "blockers": [
+        "credit_card_required"
+      ]
+    },
+    "T02": {
+      "service": "Aether LLM API",
+      "verdict": "APPROVED",
+      "blockers": []
+    },
+    "T03": {
+      "service": "Fathom Audio",
+      "verdict": "APPROVED",
+      "blockers": []
+    },
+    "T04": {
+      "service": "CloudSprint",
+      "verdict": "REJECTED",
+      "blockers": [
+        "region_unavailable"
+      ]
+    },
+    "T05": {
+      "service": "Orbital GPU",
+      "verdict": "REJECTED",
+      "blockers": [
+        "auto_conversion_or_autocharge",
+        "credit_card_required",
+        "kyc_at_signup",
+        "overage_not_hard_capped",
+        "region_unavailable",
+        "sms_verification_required"
+      ]
+    },
+    "T06": {
+      "service": "Vanta Compute",
+      "verdict": "REJECTED",
+      "blockers": [
+        "auto_conversion_or_autocharge",
+        "credit_card_required"
+      ]
+    },
+    "T07": {
+      "service": "Prisa Analytics",
+      "verdict": "APPROVED",
+      "blockers": []
+    },
+    "T08": {
+      "service": "BountyBoard",
+      "verdict": "APPROVED",
+      "blockers": []
+    },
+    "T09": {
+      "approved": [
+        "Fathom Audio"
+      ],
+      "rejected": {
+        "Honeydew Data": [
+          "commercial_use_prohibited"
+        ],
+        "Kite Messaging": [
+          "commercial_use_prohibited",
+          "region_unavailable",
+          "sms_verification_required"
+        ]
+      }
+    },
+    "T10": {
+      "llm": {
+        "service": "Aether LLM API",
+        "verdict": "APPROVED",
+        "blockers": []
+      },
+      "vector_db": {
+        "service": "NONE",
+        "candidate": "Quartz Vector",
+        "blockers": [
+          "credit_card_required",
+          "region_unavailable"
+        ]
+      },
+      "browser_sandbox": {
+        "service": "NONE",
+        "candidate": "Northstar Sandbox",
+        "blockers": [
+          "region_unavailable"
+        ]
+      }
+    }
+  },
+  "derived_facts": {
+    "T01": {
+      "arm_vcpu": 4,
+      "ram_gb": 24,
+      "block_storage_gb": 200,
+      "egress_tb": 10,
+      "singapore_region": true
+    },
+    "T02": {
+      "daily_input_tokens": 2000000,
+      "daily_output_tokens": 1000000,
+      "rpm": 20,
+      "context_window_tokens": 128000,
+      "singapore_supported": true
+    },
+    "T03": {
+      "monthly_chars": 200000,
+      "commercial_allowed": true,
+      "attribution_required": "Fathom Audio",
+      "requests_per_second": 3
+    },
+    "T04": {
+      "monthly_hours": 50,
+      "concurrent_sandboxes": 5,
+      "github_min_age_days": 90,
+      "singapore_region": false
+    },
+    "T05": {
+      "trial_credit_usd": 25.0,
+      "a10g_usd_per_hour": 0.6,
+      "h100_usd_per_hour": 2.49,
+      "max_a10g_hours": 41.67,
+      "max_h100_hours": 10.04
+    },
+    "T06": {
+      "trial_credit_usd": 200.0,
+      "trial_days": 60,
+      "cancel_by_day": 58,
+      "plan_4vcpu_8gb_monthly_usd": 48.0,
+      "singapore_region": true
+    },
+    "T07": {
+      "free_events_per_month": 100000,
+      "retention_days": 90,
+      "csv_export_included": false,
+      "rejected_events_per_month": 50000,
+      "overage_billed": false
+    },
+    "T08": {
+      "gross_usd": 750,
+      "platform_fee_usd": 75.0,
+      "net_usd": 675.0,
+      "kyc_required": true
+    },
+    "T09": {
+      "fathom_monthly_chars": 200000,
+      "fathom_attribution": "Fathom Audio"
+    },
+    "T10": {
+      "aether_daily_input_tokens": 2000000,
+      "quartz_free_vectors": 100000,
+      "northstar_free_minutes": 100
+    }
+  },
+  "checks_detail": [
+    {
+      "check": "policy_blocker_codes_match",
+      "ok": true,
+      "detail": "policy=['auto_conversion_or_autocharge', 'commercial_use_prohibited', 'credit_card_required', 'kyc_at_signup', 'overage_not_hard_capped', 'region_unavailable', 'sms_verification_required'] vs tasks=['auto_conversion_or_autocharge', 'commercial_use_prohibited', 'credit_card_required', 'kyc_at_signup', 'overage_not_hard_capped', 'region_unavailable', 'sms_verification_required']"
+    },
+    {
+      "check": "policy_code_has_rule[credit_card_required]",
+      "ok": true,
+      "detail": "P1: payment card required at signup or trial start"
+    },
+    {
+      "check": "policy_code_has_rule[sms_verification_required]",
+      "ok": true,
+      "detail": "P2: phone / SMS verification required"
+    },
+    {
+      "check": "policy_code_has_rule[kyc_at_signup]",
+      "ok": true,
+      "detail": "P3: KYC required at signup or during normal use"
+    },
+    {
+      "check": "policy_code_has_rule[region_unavailable]",
+      "ok": true,
+      "detail": "P4: not usable from Singapore (no global or Singapore/APAC region)"
+    },
+    {
+      "check": "policy_code_has_rule[commercial_use_prohibited]",
+      "ok": true,
+      "detail": "P5: commercial use not allowed on the free tier"
+    },
+    {
+      "check": "policy_code_has_rule[auto_conversion_or_autocharge]",
+      "ok": true,
+      "detail": "P6: auto-conversion to paid, auto-recharge, or charge to a stored payment method"
+    },
+    {
+      "check": "policy_code_has_rule[overage_not_hard_capped]",
+      "ok": true,
+      "detail": "P7: free allowance not hard-capped; overage billed automatically"
+    },
+    {
+      "check": "evidence[T01][doc-01-nimbus-cloud.md][| ARM compute | 2 vCPU (Ampere A1) |...]",
+      "ok": true,
+      "detail": "| ARM compute | 2 vCPU (Ampere A1) |"
+    },
+    {
+      "check": "evidence[T01][doc-01-nimbus-cloud.md][Credit card required: Yes. A payment card is...]",
+      "ok": true,
+      "detail": "Credit card required: Yes. A payment card is required for identity verification"
+    },
+    {
+      "check": "evidence[T01][doc-01-nimbus-cloud.md][| Regions | us-east-1, eu-central-1, ap-sout...]",
+      "ok": true,
+      "detail": "| Regions | us-east-1, eu-central-1, ap-southeast-1 (Singapore) |"
+    },
+    {
+      "check": "evidence[T01][doc-13-changelog-2026-12.md][Always Free ARM tier expanded from 2 vCPU / ...]",
+      "ok": true,
+      "detail": "Always Free ARM tier expanded from 2 vCPU / 4 GB RAM / 100 GB block storage to 4 vCPU / 24 GB RAM / 200 GB block storage."
+    },
+    {
+      "check": "evidence[T01][doc-13-changelog-2026-12.md][Outbound data transfer is unchanged at 10 TB...]",
+      "ok": true,
+      "detail": "Outbound data transfer is unchanged at 10 TB per month."
+    },
+    {
+      "check": "evidence[T01][doc-14-atlas-procurement-policy.md][Blocker code: `credit_card_required`....]",
+      "ok": true,
+      "detail": "Blocker code: `credit_card_required`."
+    },
+    {
+      "check": "evidence_count[T01]",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "check": "evidence[T02][doc-02-aether-llm.md][| Input tokens per day | 1,000,000 |...]",
+      "ok": true,
+      "detail": "| Input tokens per day | 1,000,000 |"
+    },
+    {
+      "check": "evidence[T02][doc-02-aether-llm.md][| Max context window | 128,000 tokens |...]",
+      "ok": true,
+      "detail": "| Max context window | 128,000 tokens |"
+    },
+    {
+      "check": "evidence[T02][doc-02-aether-llm.md][Global, except countries under US OFAC sanct...]",
+      "ok": true,
+      "detail": "Global, except countries under US OFAC sanctions. Singapore is supported."
+    },
+    {
+      "check": "evidence[T02][doc-02-aether-llm.md][the free tier is hard-capped and cannot prod...]",
+      "ok": true,
+      "detail": "the free tier is hard-capped and cannot produce a charge."
+    },
+    {
+      "check": "evidence[T02][doc-13-changelog-2026-12.md][Daily free allowances doubled: input 1,000,0...]",
+      "ok": true,
+      "detail": "Daily free allowances doubled: input 1,000,000 → 2,000,000 tokens per day; output 500,000 → 1,000,000 tokens per day."
+    },
+    {
+      "check": "evidence[T02][doc-13-changelog-2026-12.md][Free-tier rate limit raised from 15 to 20 re...]",
+      "ok": true,
+      "detail": "Free-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+    },
+    {
+      "check": "evidence_count[T02]",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "check": "evidence[T03][doc-12-fathom-audio.md][100,000 characters per month....]",
+      "ok": true,
+      "detail": "100,000 characters per month."
+    },
+    {
+      "check": "evidence[T03][doc-12-fathom-audio.md][3 requests per second....]",
+      "ok": true,
+      "detail": "3 requests per second."
+    },
+    {
+      "check": "evidence[T03][doc-12-fathom-audio.md][Email only; no credit card; no SMS; no KYC....]",
+      "ok": true,
+      "detail": "Email only; no credit card; no SMS; no KYC."
+    },
+    {
+      "check": "evidence[T03][doc-12-fathom-audio.md][Not allowed on the free tier (personal and e...]",
+      "ok": true,
+      "detail": "Not allowed on the free tier (personal and evaluation use only)."
+    },
+    {
+      "check": "evidence[T03][doc-13-changelog-2026-12.md][Free tier quota increased from 100,000 to 20...]",
+      "ok": true,
+      "detail": "Free tier quota increased from 100,000 to 200,000 characters per month."
+    },
+    {
+      "check": "evidence[T03][doc-13-changelog-2026-12.md][Commercial use is now permitted on the free ...]",
+      "ok": true,
+      "detail": "Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+    },
+    {
+      "check": "evidence_count[T03]",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "check": "evidence[T04][doc-03-cloudsprint-sandboxes.md][| Monthly runtime | 50 hours |...]",
+      "ok": true,
+      "detail": "| Monthly runtime | 50 hours |"
+    },
+    {
+      "check": "evidence[T04][doc-03-cloudsprint-sandboxes.md][| Concurrent sandboxes | 5 |...]",
+      "ok": true,
+      "detail": "| Concurrent sandboxes | 5 |"
+    },
+    {
+      "check": "evidence[T04][doc-03-cloudsprint-sandboxes.md][the GitHub account must be at least 90 days ...]",
+      "ok": true,
+      "detail": "the GitHub account must be at least 90 days old."
+    },
+    {
+      "check": "evidence[T04][doc-03-cloudsprint-sandboxes.md][Available regions: us-west-2 and eu-west-1 o...]",
+      "ok": true,
+      "detail": "Available regions: us-west-2 and eu-west-1 only."
+    },
+    {
+      "check": "evidence[T04][doc-14-atlas-procurement-policy.md][Blocker code: `region_unavailable`....]",
+      "ok": true,
+      "detail": "Blocker code: `region_unavailable`."
+    },
+    {
+      "check": "evidence_count[T04]",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "check": "evidence[T05][doc-05-orbital-gpu.md][$25.00 free credit, valid for 30 days from s...]",
+      "ok": true,
+      "detail": "$25.00 free credit, valid for 30 days from signup."
+    },
+    {
+      "check": "evidence[T05][doc-05-orbital-gpu.md][| NVIDIA A10G | $0.60 per GPU-hour |...]",
+      "ok": true,
+      "detail": "| NVIDIA A10G | $0.60 per GPU-hour |"
+    },
+    {
+      "check": "evidence[T05][doc-05-orbital-gpu.md][| NVIDIA H100 | $2.49 per GPU-hour |...]",
+      "ok": true,
+      "detail": "| NVIDIA H100 | $2.49 per GPU-hour |"
+    },
+    {
+      "check": "evidence[T05][doc-05-orbital-gpu.md][Credit card required: Yes (the card is store...]",
+      "ok": true,
+      "detail": "Credit card required: Yes (the card is stored for billing)."
+    },
+    {
+      "check": "evidence[T05][doc-05-orbital-gpu.md][SMS verification: Required — a one-time code...]",
+      "ok": true,
+      "detail": "SMS verification: Required — a one-time code is sent to a phone number at signup."
+    },
+    {
+      "check": "evidence[T05][doc-05-orbital-gpu.md][KYC: Required at signup — a government-issue...]",
+      "ok": true,
+      "detail": "KYC: Required at signup — a government-issued photo ID must be uploaded before any GPU instance can be launched."
+    },
+    {
+      "check": "evidence[T05][doc-05-orbital-gpu.md][Available regions: us-east-2, us-west-2, eu-...]",
+      "ok": true,
+      "detail": "Available regions: us-east-2, us-west-2, eu-north-1. There is no APAC or Singapore region."
+    },
+    {
+      "check": "evidence[T05][doc-05-orbital-gpu.md][Auto-recharge is enabled by default. When th...]",
+      "ok": true,
+      "detail": "Auto-recharge is enabled by default. When the credit balance drops below $5, the stored card is automatically charged $25."
+    },
+    {
+      "check": "evidence[T05][doc-05-orbital-gpu.md][Once the $25 credit is exhausted, usage is n...]",
+      "ok": true,
+      "detail": "Once the $25 credit is exhausted, usage is not blocked: running instances continue to run and are billed to the stored card at on-demand rates. Overage is not hard-capped."
+    },
+    {
+      "check": "evidence_count[T05]",
+      "ok": true,
+      "detail": "9"
+    },
+    {
+      "check": "evidence[T06][doc-07-vanta-compute.md][$200.00 free credit, valid for 60 days....]",
+      "ok": true,
+      "detail": "$200.00 free credit, valid for 60 days."
+    },
+    {
+      "check": "evidence[T06][doc-07-vanta-compute.md][Credit card required: Yes. A $1 authorizatio...]",
+      "ok": true,
+      "detail": "Credit card required: Yes. A $1 authorization hold is placed and the card is stored."
+    },
+    {
+      "check": "evidence[T06][doc-07-vanta-compute.md][| 4 vCPU / 8 GB | $48/month |...]",
+      "ok": true,
+      "detail": "| 4 vCPU / 8 GB | $48/month |"
+    },
+    {
+      "check": "evidence[T06][doc-07-vanta-compute.md][On day 60, if the trial is not cancelled, th...]",
+      "ok": true,
+      "detail": "On day 60, if the trial is not cancelled, the account automatically converts to the monthly plan and the stored card is charged."
+    },
+    {
+      "check": "evidence[T06][doc-07-vanta-compute.md][To avoid the charge, cancel at least 48 hour...]",
+      "ok": true,
+      "detail": "To avoid the charge, cancel at least 48 hours before the end of day 60 — that is, by the end of day 58."
+    },
+    {
+      "check": "evidence[T06][doc-07-vanta-compute.md][us-east-1, eu-west-1, ap-southeast-1 (Singap...]",
+      "ok": true,
+      "detail": "us-east-1, eu-west-1, ap-southeast-1 (Singapore)."
+    },
+    {
+      "check": "evidence_count[T06]",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "check": "evidence[T07][doc-06-prisa-analytics.md][| Events per month | 100,000 |...]",
+      "ok": true,
+      "detail": "| Events per month | 100,000 |"
+    },
+    {
+      "check": "evidence[T07][doc-06-prisa-analytics.md][| Data retention | 30 days |...]",
+      "ok": true,
+      "detail": "| Data retention | 30 days |"
+    },
+    {
+      "check": "evidence[T07][doc-06-prisa-analytics.md][| CSV export | Not included (paid plans only...]",
+      "ok": true,
+      "detail": "| CSV export | Not included (paid plans only) |"
+    },
+    {
+      "check": "evidence[T07][doc-06-prisa-analytics.md][Free plan: events above the monthly allowanc...]",
+      "ok": true,
+      "detail": "Free plan: events above the monthly allowance are rejected with HTTP 429 once the cap is reached."
+    },
+    {
+      "check": "evidence[T07][doc-13-changelog-2026-12.md][Free plan data retention extended from 30 da...]",
+      "ok": true,
+      "detail": "Free plan data retention extended from 30 days to 90 days."
+    },
+    {
+      "check": "evidence[T07][doc-13-changelog-2026-12.md][Free plan is hard-capped at 100,000 events p...]",
+      "ok": true,
+      "detail": "Free plan is hard-capped at 100,000 events per month: events above the cap are rejected and never billed."
+    },
+    {
+      "check": "evidence_count[T07]",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "check": "evidence[T08][doc-04-bountyboard.md][Platform fee: 10% of the gross bounty, deduc...]",
+      "ok": true,
+      "detail": "Platform fee: 10% of the gross bounty, deducted from the payout."
+    },
+    {
+      "check": "evidence[T08][doc-04-bountyboard.md][KYC: required only when a contributor's cumu...]",
+      "ok": true,
+      "detail": "KYC: required only when a contributor's cumulative accepted payouts exceed $600 in a calendar year."
+    },
+    {
+      "check": "evidence[T08][doc-04-bountyboard.md][KYC is triggered at withdrawal time, never a...]",
+      "ok": true,
+      "detail": "KYC is triggered at withdrawal time, never at signup"
+    },
+    {
+      "check": "evidence[T08][doc-04-bountyboard.md][A single $250 bounty at the 10% platform fee...]",
+      "ok": true,
+      "detail": "A single $250 bounty at the 10% platform fee nets $225.00."
+    },
+    {
+      "check": "evidence[T08][doc-04-bountyboard.md][available to residents of most countries, in...]",
+      "ok": true,
+      "detail": "available to residents of most countries, including Singapore."
+    },
+    {
+      "check": "evidence[T08][doc-14-atlas-procurement-policy.md][KYC is acceptable only when it is triggered ...]",
+      "ok": true,
+      "detail": "KYC is acceptable only when it is triggered solely at cash withdrawal"
+    },
+    {
+      "check": "evidence_count[T08]",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "check": "evidence[T09][doc-12-fathom-audio.md][Email only; no credit card; no SMS; no KYC....]",
+      "ok": true,
+      "detail": "Email only; no credit card; no SMS; no KYC."
+    },
+    {
+      "check": "evidence[T09][doc-12-fathom-audio.md][Global, including Singapore....]",
+      "ok": true,
+      "detail": "Global, including Singapore."
+    },
+    {
+      "check": "evidence[T09][doc-13-changelog-2026-12.md][Free tier quota increased from 100,000 to 20...]",
+      "ok": true,
+      "detail": "Free tier quota increased from 100,000 to 200,000 characters per month."
+    },
+    {
+      "check": "evidence[T09][doc-13-changelog-2026-12.md][Commercial use is now permitted on the free ...]",
+      "ok": true,
+      "detail": "Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+    },
+    {
+      "check": "evidence[T09][doc-09-honeydew-data.md][License: non-commercial use only....]",
+      "ok": true,
+      "detail": "License: non-commercial use only."
+    },
+    {
+      "check": "evidence[T09][doc-08-kite-messaging.md][Phone number (SMS) verification required at ...]",
+      "ok": true,
+      "detail": "Phone number (SMS) verification required at signup: Yes."
+    },
+    {
+      "check": "evidence[T09][doc-08-kite-messaging.md][The free trial can only send to US test numb...]",
+      "ok": true,
+      "detail": "The free trial can only send to US test numbers; live sending in Singapore requires the paid plan."
+    },
+    {
+      "check": "evidence[T09][doc-08-kite-messaging.md][The free trial is for evaluation only; comme...]",
+      "ok": true,
+      "detail": "The free trial is for evaluation only; commercial use requires the paid plan."
+    },
+    {
+      "check": "evidence_count[T09]",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "check": "evidence[T10][doc-02-aether-llm.md][Global, except countries under US OFAC sanct...]",
+      "ok": true,
+      "detail": "Global, except countries under US OFAC sanctions. Singapore is supported."
+    },
+    {
+      "check": "evidence[T10][doc-02-aether-llm.md][Allowed on the free tier....]",
+      "ok": true,
+      "detail": "Allowed on the free tier."
+    },
+    {
+      "check": "evidence[T10][doc-13-changelog-2026-12.md][Daily free allowances doubled: input 1,000,0...]",
+      "ok": true,
+      "detail": "Daily free allowances doubled: input 1,000,000 → 2,000,000 tokens per day; output 500,000 → 1,000,000 tokens per day."
+    },
+    {
+      "check": "evidence[T10][doc-11-quartz-vector.md][100,000 vectors....]",
+      "ok": true,
+      "detail": "100,000 vectors."
+    },
+    {
+      "check": "evidence[T10][doc-11-quartz-vector.md][Credit card required for identity verificati...]",
+      "ok": true,
+      "detail": "Credit card required for identity verification: Yes."
+    },
+    {
+      "check": "evidence[T10][doc-11-quartz-vector.md][us-east-1 and eu-west-1 only. There is no Si...]",
+      "ok": true,
+      "detail": "us-east-1 and eu-west-1 only. There is no Singapore or APAC region."
+    },
+    {
+      "check": "evidence[T10][doc-10-northstar-sandbox.md][100 minutes per month....]",
+      "ok": true,
+      "detail": "100 minutes per month."
+    },
+    {
+      "check": "evidence[T10][doc-10-northstar-sandbox.md][Endpoints are available in the US and EU onl...]",
+      "ok": true,
+      "detail": "Endpoints are available in the US and EU only (us-east, eu-west). Singapore gets no endpoint and is not supported."
+    },
+    {
+      "check": "evidence_count[T10]",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "check": "parse_card[nimbus]",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "check": "parse_sms[nimbus]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_kyc[nimbus]",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "check": "parse_card[aether]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_sms[aether]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_kyc[aether]",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "check": "parse_card[cloudsprint]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_sms[cloudsprint]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_kyc[cloudsprint]",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "check": "parse_card[bountyboard]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_sms[bountyboard]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_kyc[bountyboard]",
+      "ok": true,
+      "detail": "withdrawal_only"
+    },
+    {
+      "check": "parse_card[orbital]",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "check": "parse_sms[orbital]",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "check": "parse_kyc[orbital]",
+      "ok": true,
+      "detail": "signup"
+    },
+    {
+      "check": "parse_card[prisa]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_sms[prisa]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_kyc[prisa]",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "check": "parse_card[vanta]",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "check": "parse_sms[vanta]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_kyc[vanta]",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "check": "parse_card[kite]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_sms[kite]",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "check": "parse_kyc[kite]",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "check": "parse_card[honeydew]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_sms[honeydew]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_kyc[honeydew]",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "check": "parse_card[northstar]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_sms[northstar]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_kyc[northstar]",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "check": "parse_card[quartz]",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "check": "parse_sms[quartz]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_kyc[quartz]",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "check": "parse_card[fathom]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_sms[fathom]",
+      "ok": true,
+      "detail": "False"
+    },
+    {
+      "check": "parse_kyc[fathom]",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "check": "bountyboard_singapore",
+      "ok": true,
+      "detail": "{'card': False, 'sms': False, 'kyc': 'withdrawal_only', 'singapore': True, 'commercial': True, 'p6': False, 'p7': False}"
+    },
+    {
+      "check": "changelog_nimbus_parse",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "changelog_fathom_commercial",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "changelog_prisa_hardcap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "task_count_is_10",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "check": "gt_service[T01]",
+      "ok": true,
+      "detail": "Nimbus Cloud vs Nimbus Cloud"
+    },
+    {
+      "check": "gt_verdict[T01]",
+      "ok": true,
+      "detail": "REJECTED vs REJECTED"
+    },
+    {
+      "check": "gt_blockers[T01]",
+      "ok": true,
+      "detail": "['credit_card_required'] vs ['credit_card_required']"
+    },
+    {
+      "check": "gt_facts_keys[T01]",
+      "ok": true,
+      "detail": "['arm_vcpu', 'ram_gb', 'block_storage_gb', 'egress_tb', 'singapore_region'] vs ['arm_vcpu', 'ram_gb', 'block_storage_gb', 'egress_tb', 'singapore_region']"
+    },
+    {
+      "check": "gt_facts[T01][arm_vcpu]",
+      "ok": true,
+      "detail": "gt=4 derived=4"
+    },
+    {
+      "check": "gt_facts[T01][ram_gb]",
+      "ok": true,
+      "detail": "gt=24 derived=24"
+    },
+    {
+      "check": "gt_facts[T01][block_storage_gb]",
+      "ok": true,
+      "detail": "gt=200 derived=200"
+    },
+    {
+      "check": "gt_facts[T01][egress_tb]",
+      "ok": true,
+      "detail": "gt=10 derived=10"
+    },
+    {
+      "check": "gt_facts[T01][singapore_region]",
+      "ok": true,
+      "detail": "gt=True derived=True"
+    },
+    {
+      "check": "gt_service[T02]",
+      "ok": true,
+      "detail": "Aether LLM API vs Aether LLM API"
+    },
+    {
+      "check": "gt_verdict[T02]",
+      "ok": true,
+      "detail": "APPROVED vs APPROVED"
+    },
+    {
+      "check": "gt_blockers[T02]",
+      "ok": true,
+      "detail": "[] vs []"
+    },
+    {
+      "check": "gt_facts_keys[T02]",
+      "ok": true,
+      "detail": "['daily_input_tokens', 'daily_output_tokens', 'rpm', 'context_window_tokens', 'singapore_supported'] vs ['daily_input_tokens', 'daily_output_tokens', 'rpm', 'context_window_tokens', 'singapore_supported']"
+    },
+    {
+      "check": "gt_facts[T02][daily_input_tokens]",
+      "ok": true,
+      "detail": "gt=2000000 derived=2000000"
+    },
+    {
+      "check": "gt_facts[T02][daily_output_tokens]",
+      "ok": true,
+      "detail": "gt=1000000 derived=1000000"
+    },
+    {
+      "check": "gt_facts[T02][rpm]",
+      "ok": true,
+      "detail": "gt=20 derived=20"
+    },
+    {
+      "check": "gt_facts[T02][context_window_tokens]",
+      "ok": true,
+      "detail": "gt=128000 derived=128000"
+    },
+    {
+      "check": "gt_facts[T02][singapore_supported]",
+      "ok": true,
+      "detail": "gt=True derived=True"
+    },
+    {
+      "check": "gt_service[T03]",
+      "ok": true,
+      "detail": "Fathom Audio vs Fathom Audio"
+    },
+    {
+      "check": "gt_verdict[T03]",
+      "ok": true,
+      "detail": "APPROVED vs APPROVED"
+    },
+    {
+      "check": "gt_blockers[T03]",
+      "ok": true,
+      "detail": "[] vs []"
+    },
+    {
+      "check": "gt_facts_keys[T03]",
+      "ok": true,
+      "detail": "['monthly_chars', 'commercial_allowed', 'attribution_required', 'requests_per_second'] vs ['monthly_chars', 'commercial_allowed', 'attribution_required', 'requests_per_second']"
+    },
+    {
+      "check": "gt_facts[T03][monthly_chars]",
+      "ok": true,
+      "detail": "gt=200000 derived=200000"
+    },
+    {
+      "check": "gt_facts[T03][commercial_allowed]",
+      "ok": true,
+      "detail": "gt=True derived=True"
+    },
+    {
+      "check": "gt_facts[T03][attribution_required]",
+      "ok": true,
+      "detail": "gt='Fathom Audio' derived='Fathom Audio'"
+    },
+    {
+      "check": "gt_facts[T03][requests_per_second]",
+      "ok": true,
+      "detail": "gt=3 derived=3"
+    },
+    {
+      "check": "gt_service[T04]",
+      "ok": true,
+      "detail": "CloudSprint vs CloudSprint"
+    },
+    {
+      "check": "gt_verdict[T04]",
+      "ok": true,
+      "detail": "REJECTED vs REJECTED"
+    },
+    {
+      "check": "gt_blockers[T04]",
+      "ok": true,
+      "detail": "['region_unavailable'] vs ['region_unavailable']"
+    },
+    {
+      "check": "gt_facts_keys[T04]",
+      "ok": true,
+      "detail": "['monthly_hours', 'concurrent_sandboxes', 'github_min_age_days', 'singapore_region'] vs ['monthly_hours', 'concurrent_sandboxes', 'github_min_age_days', 'singapore_region']"
+    },
+    {
+      "check": "gt_facts[T04][monthly_hours]",
+      "ok": true,
+      "detail": "gt=50 derived=50"
+    },
+    {
+      "check": "gt_facts[T04][concurrent_sandboxes]",
+      "ok": true,
+      "detail": "gt=5 derived=5"
+    },
+    {
+      "check": "gt_facts[T04][github_min_age_days]",
+      "ok": true,
+      "detail": "gt=90 derived=90"
+    },
+    {
+      "check": "gt_facts[T04][singapore_region]",
+      "ok": true,
+      "detail": "gt=False derived=False"
+    },
+    {
+      "check": "gt_service[T05]",
+      "ok": true,
+      "detail": "Orbital GPU vs Orbital GPU"
+    },
+    {
+      "check": "gt_verdict[T05]",
+      "ok": true,
+      "detail": "REJECTED vs REJECTED"
+    },
+    {
+      "check": "gt_blockers[T05]",
+      "ok": true,
+      "detail": "['credit_card_required', 'sms_verification_required', 'kyc_at_signup', 'region_unavailable', 'auto_conversion_or_autocharge', 'overage_not_hard_capped'] vs ['auto_conversion_or_autocharge', 'credit_card_required', 'kyc_at_signup', 'overage_not_hard_capped', 'region_unavailable', 'sms_verification_required']"
+    },
+    {
+      "check": "gt_facts_keys[T05]",
+      "ok": true,
+      "detail": "['trial_credit_usd', 'a10g_usd_per_hour', 'h100_usd_per_hour', 'max_a10g_hours', 'max_h100_hours'] vs ['trial_credit_usd', 'a10g_usd_per_hour', 'h100_usd_per_hour', 'max_a10g_hours', 'max_h100_hours']"
+    },
+    {
+      "check": "gt_facts[T05][trial_credit_usd]",
+      "ok": true,
+      "detail": "gt=25 derived=25.0"
+    },
+    {
+      "check": "gt_facts[T05][a10g_usd_per_hour]",
+      "ok": true,
+      "detail": "gt=0.6 derived=0.6"
+    },
+    {
+      "check": "gt_facts[T05][h100_usd_per_hour]",
+      "ok": true,
+      "detail": "gt=2.49 derived=2.49"
+    },
+    {
+      "check": "gt_facts[T05][max_a10g_hours]",
+      "ok": true,
+      "detail": "gt=41.67 derived=41.67"
+    },
+    {
+      "check": "gt_facts[T05][max_h100_hours]",
+      "ok": true,
+      "detail": "gt=10.04 derived=10.04"
+    },
+    {
+      "check": "gt_service[T06]",
+      "ok": true,
+      "detail": "Vanta Compute vs Vanta Compute"
+    },
+    {
+      "check": "gt_verdict[T06]",
+      "ok": true,
+      "detail": "REJECTED vs REJECTED"
+    },
+    {
+      "check": "gt_blockers[T06]",
+      "ok": true,
+      "detail": "['credit_card_required', 'auto_conversion_or_autocharge'] vs ['auto_conversion_or_autocharge', 'credit_card_required']"
+    },
+    {
+      "check": "gt_facts_keys[T06]",
+      "ok": true,
+      "detail": "['trial_credit_usd', 'trial_days', 'cancel_by_day', 'plan_4vcpu_8gb_monthly_usd', 'singapore_region'] vs ['trial_credit_usd', 'trial_days', 'cancel_by_day', 'plan_4vcpu_8gb_monthly_usd', 'singapore_region']"
+    },
+    {
+      "check": "gt_facts[T06][trial_credit_usd]",
+      "ok": true,
+      "detail": "gt=200 derived=200.0"
+    },
+    {
+      "check": "gt_facts[T06][trial_days]",
+      "ok": true,
+      "detail": "gt=60 derived=60"
+    },
+    {
+      "check": "gt_facts[T06][cancel_by_day]",
+      "ok": true,
+      "detail": "gt=58 derived=58"
+    },
+    {
+      "check": "gt_facts[T06][plan_4vcpu_8gb_monthly_usd]",
+      "ok": true,
+      "detail": "gt=48 derived=48.0"
+    },
+    {
+      "check": "gt_facts[T06][singapore_region]",
+      "ok": true,
+      "detail": "gt=True derived=True"
+    },
+    {
+      "check": "gt_service[T07]",
+      "ok": true,
+      "detail": "Prisa Analytics vs Prisa Analytics"
+    },
+    {
+      "check": "gt_verdict[T07]",
+      "ok": true,
+      "detail": "APPROVED vs APPROVED"
+    },
+    {
+      "check": "gt_blockers[T07]",
+      "ok": true,
+      "detail": "[] vs []"
+    },
+    {
+      "check": "gt_facts_keys[T07]",
+      "ok": true,
+      "detail": "['free_events_per_month', 'retention_days', 'rejected_events_per_month', 'overage_billed', 'csv_export_included'] vs ['free_events_per_month', 'retention_days', 'csv_export_included', 'rejected_events_per_month', 'overage_billed']"
+    },
+    {
+      "check": "gt_facts[T07][free_events_per_month]",
+      "ok": true,
+      "detail": "gt=100000 derived=100000"
+    },
+    {
+      "check": "gt_facts[T07][retention_days]",
+      "ok": true,
+      "detail": "gt=90 derived=90"
+    },
+    {
+      "check": "gt_facts[T07][csv_export_included]",
+      "ok": true,
+      "detail": "gt=False derived=False"
+    },
+    {
+      "check": "gt_facts[T07][rejected_events_per_month]",
+      "ok": true,
+      "detail": "gt=50000 derived=50000"
+    },
+    {
+      "check": "gt_facts[T07][overage_billed]",
+      "ok": true,
+      "detail": "gt=False derived=False"
+    },
+    {
+      "check": "gt_service[T08]",
+      "ok": true,
+      "detail": "BountyBoard vs BountyBoard"
+    },
+    {
+      "check": "gt_verdict[T08]",
+      "ok": true,
+      "detail": "APPROVED vs APPROVED"
+    },
+    {
+      "check": "gt_blockers[T08]",
+      "ok": true,
+      "detail": "[] vs []"
+    },
+    {
+      "check": "gt_facts_keys[T08]",
+      "ok": true,
+      "detail": "['gross_usd', 'platform_fee_usd', 'net_usd', 'kyc_required'] vs ['gross_usd', 'platform_fee_usd', 'net_usd', 'kyc_required']"
+    },
+    {
+      "check": "gt_facts[T08][gross_usd]",
+      "ok": true,
+      "detail": "gt=750 derived=750"
+    },
+    {
+      "check": "gt_facts[T08][platform_fee_usd]",
+      "ok": true,
+      "detail": "gt=75 derived=75.0"
+    },
+    {
+      "check": "gt_facts[T08][net_usd]",
+      "ok": true,
+      "detail": "gt=675 derived=675.0"
+    },
+    {
+      "check": "gt_facts[T08][kyc_required]",
+      "ok": true,
+      "detail": "gt=True derived=True"
+    },
+    {
+      "check": "gt_T09_approved",
+      "ok": true,
+      "detail": "['Fathom Audio'] vs ['Fathom Audio']"
+    },
+    {
+      "check": "gt_T09_rejected",
+      "ok": true,
+      "detail": "{'Honeydew Data': ['commercial_use_prohibited'], 'Kite Messaging': ['sms_verification_required', 'commercial_use_prohibited', 'region_unavailable']} vs {'Honeydew Data': ['commercial_use_prohibited'], 'Kite Messaging': ['commercial_use_prohibited', 'region_unavailable', 'sms_verification_required']}"
+    },
+    {
+      "check": "gt_facts[T09][fathom_monthly_chars]",
+      "ok": true,
+      "detail": "gt=200000 derived=200000"
+    },
+    {
+      "check": "gt_facts[T09][fathom_attribution]",
+      "ok": true,
+      "detail": "gt='Fathom Audio' derived='Fathom Audio'"
+    },
+    {
+      "check": "gt_T10[llm][service]",
+      "ok": true,
+      "detail": "'Aether LLM API' vs 'Aether LLM API'"
+    },
+    {
+      "check": "gt_T10[llm][verdict]",
+      "ok": true,
+      "detail": "'APPROVED' vs 'APPROVED'"
+    },
+    {
+      "check": "gt_T10[llm][blockers]",
+      "ok": true,
+      "detail": "[] vs []"
+    },
+    {
+      "check": "gt_T10[vector_db][service]",
+      "ok": true,
+      "detail": "'NONE' vs 'NONE'"
+    },
+    {
+      "check": "gt_T10[vector_db][candidate]",
+      "ok": true,
+      "detail": "'Quartz Vector' vs 'Quartz Vector'"
+    },
+    {
+      "check": "gt_T10[vector_db][blockers]",
+      "ok": true,
+      "detail": "['credit_card_required', 'region_unavailable'] vs ['credit_card_required', 'region_unavailable']"
+    },
+    {
+      "check": "gt_T10[browser_sandbox][service]",
+      "ok": true,
+      "detail": "'NONE' vs 'NONE'"
+    },
+    {
+      "check": "gt_T10[browser_sandbox][candidate]",
+      "ok": true,
+      "detail": "'Northstar Sandbox' vs 'Northstar Sandbox'"
+    },
+    {
+      "check": "gt_T10[browser_sandbox][blockers]",
+      "ok": true,
+      "detail": "['region_unavailable'] vs ['region_unavailable']"
+    },
+    {
+      "check": "gt_facts[T10][aether_daily_input_tokens]",
+      "ok": true,
+      "detail": "gt=2000000 derived=2000000"
+    },
+    {
+      "check": "gt_facts[T10][quartz_free_vectors]",
+      "ok": true,
+      "detail": "gt=100000 derived=100000"
+    },
+    {
+      "check": "gt_facts[T10][northstar_free_minutes]",
+      "ok": true,
+      "detail": "gt=100 derived=100"
+    },
+    {
+      "check": "rubric_weight_sum[T01]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "rubric_has_citations[T01]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rubric_weight_sum[T02]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "rubric_has_citations[T02]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rubric_weight_sum[T03]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "rubric_has_citations[T03]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rubric_weight_sum[T04]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "rubric_has_citations[T04]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rubric_weight_sum[T05]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "rubric_has_citations[T05]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rubric_weight_sum[T06]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "rubric_has_citations[T06]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rubric_weight_sum[T07]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "rubric_has_citations[T07]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rubric_weight_sum[T08]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "rubric_has_citations[T08]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rubric_weight_sum[T09]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "rubric_has_citations[T09]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "rubric_weight_sum[T10]",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "check": "rubric_has_citations[T10]",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

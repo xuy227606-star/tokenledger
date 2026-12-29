@@ -1,0 +1,593 @@
+{
+  "unit": "scale:3x:meko:T08",
+  "task_id": "T08",
+  "arm": "meko",
+  "scale": "3x",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 997,
+      "output_tokens": 147,
+      "total_tokens": 1144,
+      "latency_ms": 666.6,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T08",
+        "service": "BountyBoard",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "gross_usd": 750,
+          "platform_fee_usd": 75,
+          "net_usd": 675,
+          "kyc_required": true
+        },
+        "citations": [
+          "doc-04-bountyboard.md"
+        ],
+        "rationale": "BountyBoard requires no credit card or SMS verification and is available in most countries including Singapore, with no listed policy blockers. Cumulative accepted payouts of $750 exceed the $600 calendar-year threshold, so KYC is triggered at withdrawal time."
+      },
+      "raw_text": "{\n \"task_id\": \"T08\",\n \"service\": \"BountyBoard\",\n \"verdict\": \"APPROVED\",\n \"blockers\": [],\n \"facts\": {\n  \"gross_usd\": 750,\n  \"platform_fee_usd\": 75,\n  \"net_usd\": 675,\n  \"kyc_required\": true\n },\n \"citations\": [\n  \"doc-04-bountyboard.md\"\n ],\n \"rationale\": \"BountyBoard requires no credit card or SMS verification and is available in most countries including Singapore, with no listed policy blockers. Cumulative accepted payouts of $750 exceed the $600 calendar-year threshold, so KYC is triggered at withdrawal time.\"\n}",
+      "prompt_chars": 3679,
+      "prompt_tokens_est": 920,
+      "attempts": [],
+      "user_prompt_chars": 2886
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2039,
+      "output_tokens": 293,
+      "total_tokens": 2332,
+      "latency_ms": 2675.1,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T08",
+        "service": "BountyBoard",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "gross_usd": 750,
+          "platform_fee_usd": 75,
+          "net_usd": 675,
+          "kyc_required": true
+        },
+        "citations": [
+          "doc-04-bountyboard.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "BountyBoard violates none of P1-P7: no card or SMS, Singapore available, and KYC is triggered only at withdrawal above $600, which P3 permits. Cumulative payouts of $750 exceed the $600 threshold, so KYC applies at withdrawal.",
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-04-bountyboard.md"
+            ],
+            "to": [
+              "doc-04-bountyboard.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing vendor doc, changelog, and policy"
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T08\",\n  \"service\": \"BountyBoard\",\n  \"verdict\": \"APPROVED\",\n  \"blockers\": [],\n  \"facts\": {\n    \"gross_usd\": 750,\n    \"platform_fee_usd\": 75,\n    \"net_usd\": 675,\n    \"kyc_required\": true\n  },\n  \"citations\": [\n    \"doc-04-bountyboard.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"BountyBoard violates none of P1-P7: no card or SMS, Singapore available, and KYC is triggered only at withdrawal above $600, which P3 permits. Cumulative payouts of $750 exceed the $600 threshold, so KYC applies at withdrawal.\",\n  \"corrections\": [\n    {\n      \"field\": \"citations\",\n      \"from\": [\n        \"doc-04-bountyboard.md\"\n      ],\n      \"to\": [\n        \"doc-04-bountyboard.md\",\n        \"doc-13-changelog-2026-12.md\",\n        \"doc-14-atlas-procurement-policy.md\"\n      ],\n      \"reason\": \"Policy requires citing vendor doc, changelog, and policy\"\n    }\n  ]\n}",
+      "prompt_chars": 7616,
+      "prompt_tokens_est": 1904,
+      "attempts": [],
+      "user_prompt_chars": 5889
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1430,
+      "output_tokens": 182,
+      "total_tokens": 1612,
+      "latency_ms": 1002.8,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T08",
+        "service": "BountyBoard",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "gross_usd": 750,
+          "platform_fee_usd": 75,
+          "net_usd": 675,
+          "kyc_required": true
+        },
+        "citations": [
+          "doc-04-bountyboard.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "BountyBoard violates none of P1-P7: no card or SMS, Singapore available, and KYC is triggered only at withdrawal above $600, which P3 permits. Cumulative payouts of $750 exceed the $600 threshold, so KYC applies at withdrawal."
+      },
+      "raw_text": "{\n \"task_id\": \"T08\",\n \"service\": \"BountyBoard\",\n \"verdict\": \"APPROVED\",\n \"blockers\": [],\n \"facts\": {\n  \"gross_usd\": 750,\n  \"platform_fee_usd\": 75,\n  \"net_usd\": 675,\n  \"kyc_required\": true\n },\n \"citations\": [\n  \"doc-04-bountyboard.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"BountyBoard violates none of P1-P7: no card or SMS, Singapore available, and KYC is triggered only at withdrawal above $600, which P3 permits. Cumulative payouts of $750 exceed the $600 threshold, so KYC applies at withdrawal.\"\n}",
+      "prompt_chars": 4768,
+      "prompt_tokens_est": 1192,
+      "attempts": [],
+      "user_prompt_chars": 4217
+    }
+  ],
+  "final_answer": {
+    "task_id": "T08",
+    "service": "BountyBoard",
+    "verdict": "APPROVED",
+    "blockers": [],
+    "facts": {
+      "gross_usd": 750,
+      "platform_fee_usd": 75,
+      "net_usd": 675,
+      "kyc_required": true
+    },
+    "citations": [
+      "doc-04-bountyboard.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "BountyBoard violates none of P1-P7: no card or SMS, Singapore available, and KYC is triggered only at withdrawal above $600, which P3 permits. Cumulative payouts of $750 exceed the $600 threshold, so KYC applies at withdrawal."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 4466,
+    "output_tokens": 622,
+    "total_tokens": 5088,
+    "latency_ms": 4344.5,
+    "meko_metered_calls": 10,
+    "meko_calls": 14,
+    "meko_overhead_ms": 12104.8,
+    "meko_response_bytes": 88386
+  },
+  "meko": {
+    "scout": {
+      "conversation_id": "9cf15430c8684843844293a887330104",
+      "chunks": [
+        {
+          "chunk_id": "513732e4-ea30-5d9b-8c6f-7a4e386b077d",
+          "doc": "doc-04-bountyboard.md",
+          "score": 0.9777620563102187,
+          "distance": 0.25228508945691563,
+          "match_type": "hybrid",
+          "text": "Section: BountyBoard — Marketplace Terms & Payout Rules > Verification and KYC\n\nCredit card: not required.SMS verification: not required.KYC: required only when a contributor's cumulative accepted payouts exceed $600 in a calendar year. KYC is triggered at withdrawal time, never at signup; it requires a government ID and a tax form (W-8 or W-9).Regions: available to residents of most countries, including Singapore. Excluded jurisdictions: Cuba, Iran, North Korea, Syria, and the Crimea, Donetsk and Luhansk regions."
+        },
+        {
+          "chunk_id": "1157f848-e021-5552-9c2f-f4333c116bf5",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.8653527831955964,
+          "distance": 0.4610470103371853,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Signup and verification\n\nCredit card required: No.SMS verification: Not required.KYC: Not required — email verification only."
+        },
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.8009829846658338,
+          "distance": 0.49654751543025255,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        },
+        {
+          "chunk_id": "51531185-b089-5213-b7ce-e184f8babaa3",
+          "doc": "doc-31-scanwise.md",
+          "score": 0.777925279103564,
+          "distance": 0.48052768977312377,
+          "match_type": "keyword",
+          "text": "Section: ScanWise — OCR API Free Tier > Signup and verification\n\nCredit card required; no SMS; no KYC."
+        },
+        {
+          "chunk_id": "7673567f-d38b-5a1a-a73c-908f7fe5ba29",
+          "doc": "doc-24-edgeglide.md",
+          "score": 0.7218704816157625,
+          "distance": 0.490060859343173,
+          "match_type": "keyword",
+          "text": "Section: EdgeGlide — Global CDN Free Tier > Signup and verification\n\nEmail only; no credit card; no SMS; no KYC."
+        },
+        {
+          "chunk_id": "1be9ba99-6eba-5be6-8453-8d1d22b341f8",
+          "doc": "doc-21-lumenfind.md",
+          "score": 0.6979475311624294,
+          "distance": 0.4826902563754102,
+          "match_type": "keyword",
+          "text": "Section: LumenFind — Full-Text Search API Free Tier > Signup and verification\n\nCredit card required; no SMS; no KYC."
+        },
+        {
+          "chunk_id": "184eff9c-8bbf-560b-b643-cf10639bac3e",
+          "doc": "doc-38-brickhouse.md",
+          "score": 0.6864236289876215,
+          "distance": 0.45678471323463743,
+          "match_type": "hybrid",
+          "text": "Section: Brickhouse — Serverless Data Warehouse Free Tier > Signup and verification\n\nCredit card required; no SMS; no KYC."
+        },
+        {
+          "chunk_id": "8017f55a-0b13-5a51-b188-35483a323d44",
+          "doc": "doc-18-binbucket.md",
+          "score": 0.6809046725587794,
+          "distance": 0.46921966782509417,
+          "match_type": "keyword",
+          "text": "Section: BinBucket — S3-Compatible Object Storage Free Tier > Signup and verification\n\nCredit card required for identity verification; no SMS; no KYC."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "BountyBoard free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 19,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 19000,
+              "knowledge_base": {
+                "tokens_sent": 19000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 17000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 18000
+              },
+              "tokens_saved": 91000
+            }
+          },
+          {
+            "query": "BountyBoard free tier specifications limits quota credit billing auto-recharge hard cap December 2026 changelog update",
+            "returned": 1,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 110000
+            }
+          }
+        ],
+        "pool_size": 20,
+        "selected": 8,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "492d0b97-6de5-4bbe-8a6f-84fe66434242",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T08][SCOUT] ScoutAgent draft for Screen BountyBoard and compute $750 payout math: {\"task_id\": \"T08\", \"service\": \"BountyBoard\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"gross_usd\": 750, \"platform_fee_usd\": 75, \"net_usd\": 675, \"kyc_required\": true}, \"citations\": [\"doc-04-bountyboard.md\"], \"rationale\": \"BountyBoard requires no credit card or SMS verification and is available in most countries including Singapore, with no listed policy blockers. Cumulative accepted payouts of $750 exceed the $600 calendar-year threshold, so KYC is triggered at withdrawal time.\"}",
+        "text_chars": 587
+      }
+    },
+    "verifier": {
+      "conversation_id": "6cc47bb2b46644fe80e56316f86ba5cb",
+      "memory_hits": [
+        {
+          "memory_id": "492d0b97-6de5-4bbe-8a6f-84fe66434242",
+          "memory": "[TOKENLEDGER][T08][SCOUT] ScoutAgent draft for Screen BountyBoard and compute $750 payout math: {\"task_id\": \"T08\", \"service\": \"BountyBoard\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"gross_usd\": 750, \"platform_fee_usd\": 75, \"net_usd\": 675, \"kyc_required\": true}, \"citations\": [\"doc-04-bountyboard.md\"], \"rationale\": \"BountyBoard requires no credit card or SMS verification and is available in most countries including Singapore, with no listed policy blockers. Cumulative accepted payouts of $750 exceed the $600 calendar-year threshold, so KYC is triggered at withdrawal time.\"}",
+          "score": 0.7735661739430345,
+          "metadata": {
+            "unit": "scale:3x:meko:T08",
+            "task_id": "T08",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "7cd98786-3201-4afe-9b29-b7f10c1c1a5c",
+          "memory": "[TOKENLEDGER][T08][SCOUT] ScoutAgent draft for Screen BountyBoard and compute $750 payout math: {\"task_id\": \"T08\", \"service\": \"BountyBoard\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"gross_usd\": 750, \"platform_fee_usd\": 75, \"net_usd\": 675, \"kyc_required\": true}, \"citations\": [\"doc-04-bountyboard.md\"], \"rationale\": \"BountyBoard requires no credit card or SMS verification and is available in most countries including Singapore, with no listed policy blockers. Cumulative accepted payouts of $750 exceed the $600 calendar-year threshold, so KYC is triggered at withdrawal time.\"}",
+          "score": 0.7735661739430345,
+          "metadata": {
+            "unit": "main:1x:meko:T08",
+            "task_id": "T08",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "3eb944ae-181e-4f94-a6bd-0f1df6741fef",
+          "memory": "As of December 29, 2026, User wants BountyBoard screened against Team Atlas Procurement Policy v3.3 for a member completing two bounties this calendar year, worth $250 and $500, who has never received a BountyBoard payout. User wants an APPROVED or REJECTED verdict, exact applicable blocker codes, total gross USD, the 10% platform fee, net USDC payout in USD, and whether KYC will be triggered.",
+          "score": 0.5843477607318844,
+          "metadata": {
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 3
+      },
+      "chunks": [
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9986445583244817,
+          "distance": 0.27988183642771525,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "962adb66-8008-51f6-bb62-ada60d12cec1",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9964495631647293,
+          "distance": 0.3695356153119316,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > How the screening works\n\nRead the vendor's latest values (vendor document plus changelog).Check each hard rule P1–P7 against those values.Collect every blocker code that applies. If the list is empty the service is APPROVED; otherwise it is REJECTED.Record non-policy gates (for example, GitHub account age) as operational notes without a blocker code.Cite the vendor document, the changelog if a value was superseded, and this policy."
+        },
+        {
+          "chunk_id": "bbf7deb4-6475-5084-95a6-27fb04d68234",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9923186100764981,
+          "distance": 0.33538376395206526,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Notes\n\nA service is APPROVED only if it violates none of P1–P7; otherwise it is REJECTED.Non-policy gates (for example, a minimum GitHub account age) do not by themselves trigger a blocker code, but they should be recorded as operational notes.The Team Atlas vendor watch publishes updates in doc-13-changelog-2026-12.md. The changelog supersedes the vendor documents' \"last reviewed\" values.Provenance: every document in this vendor pack is synthetic and was written for the TokenLedger benchmark; the vendors, prices and policies are fictional."
+        },
+        {
+          "chunk_id": "513732e4-ea30-5d9b-8c6f-7a4e386b077d",
+          "doc": "doc-04-bountyboard.md",
+          "score": 0.8429169625653555,
+          "distance": 0.3561788099726362,
+          "match_type": "hybrid",
+          "text": "Section: BountyBoard — Marketplace Terms & Payout Rules > Verification and KYC\n\nCredit card: not required.SMS verification: not required.KYC: required only when a contributor's cumulative accepted payouts exceed $600 in a calendar year. KYC is triggered at withdrawal time, never at signup; it requires a government ID and a tax form (W-8 or W-9).Regions: available to residents of most countries, including Singapore. Excluded jurisdictions: Cuba, Iran, North Korea, Syria, and the Crimea, Donetsk and Luhansk regions."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Team Atlas Procurement Policy v3.3 hard rules P1 P2 P3 P4 P5 P6 P7 blocker codes BountyBoard",
+            "returned": 5,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 3000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 4000
+              },
+              "tokens_saved": 105000
+            }
+          },
+          {
+            "query": "BountyBoard free tier signup verification credit card SMS KYC region Singapore commercial use billing limits December 2026 changelog update",
+            "returned": 1,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 109000
+            }
+          }
+        ],
+        "pool_size": 6,
+        "selected": 4,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "446d64dd-ffdb-4a79-9fae-9beaff1af7a9",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T08][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen BountyBoard and compute $750 payout math: {\"task_id\": \"T08\", \"service\": \"BountyBoard\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"gross_usd\": 750, \"platform_fee_usd\": 75, \"net_usd\": 675, \"kyc_required\": true}, \"citations\": [\"doc-04-bountyboard.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"BountyBoard violates none of P1-P7: no card or SMS, Singapore available, and KYC is triggered only at withdrawal above $600, which P3 permits. Cumulative payouts of $750 exceed the $600 threshold, so KYC applies at withdrawal.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-04-bountyboard.md\"], \"to\": [\"doc-04-bountyboard.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing vendor doc, changelog, and policy\"}]",
+        "text_chars": 886
+      }
+    },
+    "synthesizer": {
+      "conversation_id": "82d1022715bc4c4fabf396fbd6a13915",
+      "memory_hits": [
+        {
+          "memory_id": "446d64dd-ffdb-4a79-9fae-9beaff1af7a9",
+          "memory": "[TOKENLEDGER][T08][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen BountyBoard and compute $750 payout math: {\"task_id\": \"T08\", \"service\": \"BountyBoard\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"gross_usd\": 750, \"platform_fee_usd\": 75, \"net_usd\": 675, \"kyc_required\": true}, \"citations\": [\"doc-04-bountyboard.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"BountyBoard violates none of P1-P7: no card or SMS, Singapore available, and KYC is triggered only at withdrawal above $600, which P3 permits. Cumulative payouts of $750 exceed the $600 threshold, so KYC applies at withdrawal.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-04-bountyboard.md\"], \"to\": [\"doc-04-bountyboard.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing vendor doc, changelog, and policy\"}]",
+          "score": 0.730447542129627,
+          "metadata": {
+            "unit": "scale:3x:meko:T08",
+            "task_id": "T08",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "274dcd99-24b5-4aea-976d-df84b4e54bea",
+          "memory": "[TOKENLEDGER][T08][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen BountyBoard and compute $750 payout math: {\"task_id\": \"T08\", \"service\": \"BountyBoard\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"gross_usd\": 750, \"platform_fee_usd\": 75, \"net_usd\": 675, \"kyc_required\": true}, \"citations\": [\"doc-04-bountyboard.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"BountyBoard requires no credit card or SMS verification, is available in Singapore, and triggers KYC only at withdrawal above $600, which is permitted under P3. Cumulative payouts of $750 exceed the $600 threshold, so KYC is required at withdrawal.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-04-bountyboard.md\"], \"to\": [\"doc-04-bountyboard.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the procurement policy document\"}]",
+          "score": 0.7173968795798875,
+          "metadata": {
+            "unit": "main:1x:meko:T08",
+            "task_id": "T08",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "7cd98786-3201-4afe-9b29-b7f10c1c1a5c",
+          "memory": "[TOKENLEDGER][T08][SCOUT] ScoutAgent draft for Screen BountyBoard and compute $750 payout math: {\"task_id\": \"T08\", \"service\": \"BountyBoard\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"gross_usd\": 750, \"platform_fee_usd\": 75, \"net_usd\": 675, \"kyc_required\": true}, \"citations\": [\"doc-04-bountyboard.md\"], \"rationale\": \"BountyBoard requires no credit card or SMS verification and is available in most countries including Singapore, with no listed policy blockers. Cumulative accepted payouts of $750 exceed the $600 calendar-year threshold, so KYC is triggered at withdrawal time.\"}",
+          "score": 0.6409892814562028,
+          "metadata": {
+            "unit": "main:1x:meko:T08",
+            "task_id": "T08",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "492d0b97-6de5-4bbe-8a6f-84fe66434242",
+          "memory": "[TOKENLEDGER][T08][SCOUT] ScoutAgent draft for Screen BountyBoard and compute $750 payout math: {\"task_id\": \"T08\", \"service\": \"BountyBoard\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"gross_usd\": 750, \"platform_fee_usd\": 75, \"net_usd\": 675, \"kyc_required\": true}, \"citations\": [\"doc-04-bountyboard.md\"], \"rationale\": \"BountyBoard requires no credit card or SMS verification and is available in most countries including Singapore, with no listed policy blockers. Cumulative accepted payouts of $750 exceed the $600 calendar-year threshold, so KYC is triggered at withdrawal time.\"}",
+          "score": 0.6409892814562028,
+          "metadata": {
+            "unit": "scale:3x:meko:T08",
+            "task_id": "T08",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 4
+      },
+      "chunks": [],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "BountyBoard free tier Screen BountyBoard and compute $750 payout math final answer policy hard rules blocker codes December 2026 changelog citations",
+            "returned": 0,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 421000,
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 419000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 420000
+              },
+              "tokens_saved": 418000
+            }
+          }
+        ],
+        "pool_size": 0,
+        "selected": 0,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "turn": {
+        "message_id": "17d9d7e24adbada5d71e63d514334cbb",
+        "status": "accepted"
+      }
+    },
+    "ops": [
+      {
+        "tool": "conversation_create",
+        "agent": "scout",
+        "latency_ms": 315.4,
+        "response_bytes": 346,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1454.9,
+        "response_bytes": 23342,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1516.3,
+        "response_bytes": 9626,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "scout",
+        "latency_ms": 461.1,
+        "response_bytes": 744,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "verifier",
+        "latency_ms": 248.3,
+        "response_bytes": 355,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "verifier",
+        "latency_ms": 790.8,
+        "response_bytes": 3250,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1671.1,
+        "response_bytes": 16477,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1584.0,
+        "response_bytes": 13228,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "verifier",
+        "latency_ms": 461.3,
+        "response_bytes": 1067,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "synthesizer",
+        "latency_ms": 273.4,
+        "response_bytes": 364,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 813.1,
+        "response_bytes": 5265,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1792.5,
+        "response_bytes": 14177,
+        "ok": true
+      },
+      {
+        "tool": "conversation_add_message",
+        "agent": "synth",
+        "latency_ms": 400.5,
+        "response_bytes": 127,
+        "ok": true
+      },
+      {
+        "tool": "track_token_usage",
+        "agent": "synth",
+        "latency_ms": 322.1,
+        "response_bytes": 18,
+        "ok": true
+      }
+    ]
+  }
+}

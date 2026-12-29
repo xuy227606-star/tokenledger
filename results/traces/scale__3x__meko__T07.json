@@ -1,0 +1,650 @@
+{
+  "unit": "scale:3x:meko:T07",
+  "task_id": "T07",
+  "arm": "meko",
+  "scale": "3x",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1045,
+      "output_tokens": 197,
+      "total_tokens": 1242,
+      "latency_ms": 931.7,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T07",
+        "service": "Prisa Analytics",
+        "verdict": "REJECTED",
+        "blockers": [
+          "overage_not_hard_capped"
+        ],
+        "facts": {
+          "free_events_per_month": 100000,
+          "retention_days": 90,
+          "rejected_events_per_month": 50000,
+          "overage_billed": false,
+          "csv_export_included": false
+        },
+        "citations": [
+          "doc-13-changelog-2026-12.md",
+          "doc-06-prisa-analytics.md"
+        ],
+        "rationale": "The free plan is hard-capped at 100,000 events per month, so 50,000 of Team Atlas's 150,000 monthly events would be rejected. The policy blocker overage_not_hard_capped applies because the plan does not accommodate the requested volume."
+      },
+      "raw_text": "{\n \"task_id\": \"T07\",\n \"service\": \"Prisa Analytics\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"overage_not_hard_capped\"\n ],\n \"facts\": {\n  \"free_events_per_month\": 100000,\n  \"retention_days\": 90,\n  \"rejected_events_per_month\": 50000,\n  \"overage_billed\": false,\n  \"csv_export_included\": false\n },\n \"citations\": [\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-06-prisa-analytics.md\"\n ],\n \"rationale\": \"The free plan is hard-capped at 100,000 events per month, so 50,000 of Team Atlas's 150,000 monthly events would be rejected. The policy blocker overage_not_hard_capped applies because the plan does not accommodate the requested volume.\"\n}",
+      "prompt_chars": 3855,
+      "prompt_tokens_est": 964,
+      "attempts": [],
+      "user_prompt_chars": 3062
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2152,
+      "output_tokens": 412,
+      "total_tokens": 2564,
+      "latency_ms": 1686.5,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T07",
+        "service": "Prisa Analytics",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "free_events_per_month": 100000,
+          "retention_days": 90,
+          "rejected_events_per_month": 50000,
+          "overage_billed": false,
+          "csv_export_included": false
+        },
+        "citations": [
+          "doc-13-changelog-2026-12.md",
+          "doc-06-prisa-analytics.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "The free plan is hard-capped at 100,000 events per month with excess events rejected and never billed, so P7 is satisfied. No P1-P7 violation is evidenced, so the service is APPROVED.",
+        "corrections": [
+          {
+            "field": "verdict",
+            "from": "REJECTED",
+            "to": "APPROVED",
+            "reason": "Hard cap with rejected, unbilled overage satisfies P7"
+          },
+          {
+            "field": "blockers",
+            "from": [
+              "overage_not_hard_capped"
+            ],
+            "to": [],
+            "reason": "P7 not violated; overage is rejected, not billed"
+          },
+          {
+            "field": "citations",
+            "from": [
+              "doc-13-changelog-2026-12.md",
+              "doc-06-prisa-analytics.md"
+            ],
+            "to": [
+              "doc-13-changelog-2026-12.md",
+              "doc-06-prisa-analytics.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing the procurement policy document"
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T07\",\n  \"service\": \"Prisa Analytics\",\n  \"verdict\": \"APPROVED\",\n  \"blockers\": [],\n  \"facts\": {\n    \"free_events_per_month\": 100000,\n    \"retention_days\": 90,\n    \"rejected_events_per_month\": 50000,\n    \"overage_billed\": false,\n    \"csv_export_included\": false\n  },\n  \"citations\": [\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-06-prisa-analytics.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"The free plan is hard-capped at 100,000 events per month with excess events rejected and never billed, so P7 is satisfied. No P1-P7 violation is evidenced, so the service is APPROVED.\",\n  \"corrections\": [\n    {\n      \"field\": \"verdict\",\n      \"from\": \"REJECTED\",\n      \"to\": \"APPROVED\",\n      \"reason\": \"Hard cap with rejected, unbilled overage satisfies P7\"\n    },\n    {\n      \"field\": \"blockers\",\n      \"from\": [\n        \"overage_not_hard_capped\"\n      ],\n      \"to\": [],\n      \"reason\": \"P7 not violated; overage is rejected, not billed\"\n    },\n    {\n      \"field\": \"citations\",\n      \"from\": [\n        \"doc-13-changelog-2026-12.md\",\n        \"doc-06-prisa-analytics.md\"\n      ],\n      \"to\": [\n        \"doc-13-changelog-2026-12.md\",\n        \"doc-06-prisa-analytics.md\",\n        \"doc-14-atlas-procurement-policy.md\"\n      ],\n      \"reason\": \"Policy requires citing the procurement policy document\"\n    }\n  ]\n}",
+      "prompt_chars": 7882,
+      "prompt_tokens_est": 1970,
+      "attempts": [],
+      "user_prompt_chars": 6155
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2154,
+      "output_tokens": 202,
+      "total_tokens": 2356,
+      "latency_ms": 891.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T07",
+        "service": "Prisa Analytics",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "free_events_per_month": 100000,
+          "retention_days": 90,
+          "rejected_events_per_month": 50000,
+          "overage_billed": false,
+          "csv_export_included": false
+        },
+        "citations": [
+          "doc-13-changelog-2026-12.md",
+          "doc-06-prisa-analytics.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "The free plan is hard-capped at 100,000 events per month with excess events rejected and never billed, so P7 is satisfied and no P1-P7 blocker applies. Signup requires no credit card, SMS, or KYC, and the plan is usable from Singapore."
+      },
+      "raw_text": "{\n \"task_id\": \"T07\",\n \"service\": \"Prisa Analytics\",\n \"verdict\": \"APPROVED\",\n \"blockers\": [],\n \"facts\": {\n  \"free_events_per_month\": 100000,\n  \"retention_days\": 90,\n  \"rejected_events_per_month\": 50000,\n  \"overage_billed\": false,\n  \"csv_export_included\": false\n },\n \"citations\": [\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-06-prisa-analytics.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"The free plan is hard-capped at 100,000 events per month with excess events rejected and never billed, so P7 is satisfied and no P1-P7 blocker applies. Signup requires no credit card, SMS, or KYC, and the plan is usable from Singapore.\"\n}",
+      "prompt_chars": 7351,
+      "prompt_tokens_est": 1838,
+      "attempts": [],
+      "user_prompt_chars": 6800
+    }
+  ],
+  "final_answer": {
+    "task_id": "T07",
+    "service": "Prisa Analytics",
+    "verdict": "APPROVED",
+    "blockers": [],
+    "facts": {
+      "free_events_per_month": 100000,
+      "retention_days": 90,
+      "rejected_events_per_month": 50000,
+      "overage_billed": false,
+      "csv_export_included": false
+    },
+    "citations": [
+      "doc-13-changelog-2026-12.md",
+      "doc-06-prisa-analytics.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "The free plan is hard-capped at 100,000 events per month with excess events rejected and never billed, so P7 is satisfied and no P1-P7 blocker applies. Signup requires no credit card, SMS, or KYC, and the plan is usable from Singapore."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 5351,
+    "output_tokens": 811,
+    "total_tokens": 6162,
+    "latency_ms": 3509.4,
+    "meko_metered_calls": 10,
+    "meko_calls": 14,
+    "meko_overhead_ms": 12306.9,
+    "meko_response_bytes": 94215
+  },
+  "meko": {
+    "scout": {
+      "conversation_id": "ddca1afdd6fd4c2bbfe98cdfed2f14fc",
+      "chunks": [
+        {
+          "chunk_id": "8a24ae1b-4a92-550a-8274-48d440d16cac",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9702281524741307,
+          "distance": 0.31523408087871163,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-01 — Prisa Analytics (doc-06)\n\nFree plan data retention extended from 30 days to 90 days.Free plan is hard-capped at 100,000 events per month: events above the cap are rejected and never billed."
+        },
+        {
+          "chunk_id": "de49455d-88f7-5a10-90c3-554c78e90482",
+          "doc": "doc-06-prisa-analytics.md",
+          "score": 0.9645543987091285,
+          "distance": 0.2334096165968511,
+          "match_type": "semantic",
+          "text": "Section: Prisa Analytics — Free & Paid Plans > Signup and verification\n\nCredit card: not required.SMS: not required.KYC: not required (email verification only)."
+        },
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.8930434813416847,
+          "distance": 0.4940696182302976,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        },
+        {
+          "chunk_id": "c84e543e-ec30-57c8-9474-147f838e649f",
+          "doc": "doc-06-prisa-analytics.md",
+          "score": 0.8747196055910194,
+          "distance": 0.2929549531551493,
+          "match_type": "semantic",
+          "text": "Section: Prisa Analytics — Free & Paid Plans > Region availability\n\nGlobal, including Singapore."
+        },
+        {
+          "chunk_id": "1157f848-e021-5552-9c2f-f4333c116bf5",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.7828903750932699,
+          "distance": 0.4680100417342373,
+          "match_type": "keyword",
+          "text": "Section: Aether LLM API — Free Tier > Signup and verification\n\nCredit card required: No.SMS verification: Not required.KYC: Not required — email verification only."
+        },
+        {
+          "chunk_id": "491d055a-cde4-5c2f-9c06-7b065dabd40f",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.7514792835807705,
+          "distance": 0.49534211059817623,
+          "match_type": "keyword",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier > Signup and verification\n\nCredit card required: Yes. A payment card is required for identity verification; a temporary $1.00 authorization hold is placed and released within 7 days.SMS verification: Not required.KYC: Not required."
+        },
+        {
+          "chunk_id": "51531185-b089-5213-b7ce-e184f8babaa3",
+          "doc": "doc-31-scanwise.md",
+          "score": 0.6846835226184602,
+          "distance": 0.43855941043099567,
+          "match_type": "hybrid",
+          "text": "Section: ScanWise — OCR API Free Tier > Signup and verification\n\nCredit card required; no SMS; no KYC."
+        },
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.6845040999952903,
+          "distance": 0.43234207801058977,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Prisa Analytics free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 18,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 18000,
+              "knowledge_base": {
+                "tokens_sent": 18000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 16000
+              },
+              "tokens_saved": 93000
+            }
+          },
+          {
+            "query": "Prisa Analytics free tier specifications limits quota credit billing auto-recharge hard cap December 2026 changelog update",
+            "returned": 3,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 3000,
+              "knowledge_base": {
+                "tokens_sent": 3000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 1000
+              },
+              "tokens_saved": 416000
+            }
+          }
+        ],
+        "pool_size": 21,
+        "selected": 8,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "586ae3dc-8727-45d6-89e7-93251bd2ddd8",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T07][SCOUT] ScoutAgent draft for Screen Prisa Analytics free plan at 150k events/month: {\"task_id\": \"T07\", \"service\": \"Prisa Analytics\", \"verdict\": \"REJECTED\", \"blockers\": [\"overage_not_hard_capped\"], \"facts\": {\"free_events_per_month\": 100000, \"retention_days\": 90, \"rejected_events_per_month\": 50000, \"overage_billed\": false, \"csv_export_included\": false}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-06-prisa-analytics.md\"], \"rationale\": \"The free plan is hard-capped at 100,000 events per month, so 50,000 of Team Atlas's 150,000 monthly events would be rejected. The policy blocker overage_not_hard_capped applies because the plan does not accommodate the requested volume.\"}",
+        "text_chars": 699
+      }
+    },
+    "verifier": {
+      "conversation_id": "f8d7c2b12c954a66ad53a7515058f2a4",
+      "memory_hits": [
+        {
+          "memory_id": "586ae3dc-8727-45d6-89e7-93251bd2ddd8",
+          "memory": "[TOKENLEDGER][T07][SCOUT] ScoutAgent draft for Screen Prisa Analytics free plan at 150k events/month: {\"task_id\": \"T07\", \"service\": \"Prisa Analytics\", \"verdict\": \"REJECTED\", \"blockers\": [\"overage_not_hard_capped\"], \"facts\": {\"free_events_per_month\": 100000, \"retention_days\": 90, \"rejected_events_per_month\": 50000, \"overage_billed\": false, \"csv_export_included\": false}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-06-prisa-analytics.md\"], \"rationale\": \"The free plan is hard-capped at 100,000 events per month, so 50,000 of Team Atlas's 150,000 monthly events would be rejected. The policy blocker overage_not_hard_capped applies because the plan does not accommodate the requested volume.\"}",
+          "score": 0.8041989257901172,
+          "metadata": {
+            "unit": "scale:3x:meko:T07",
+            "task_id": "T07",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "cd6ff0f9-d5d5-4b4b-b77b-2f7cd1e06744",
+          "memory": "[TOKENLEDGER][T07][SCOUT] ScoutAgent draft for Screen Prisa Analytics free plan at 150k events/month: {\"task_id\": \"T07\", \"service\": \"Prisa Analytics\", \"verdict\": \"REJECTED\", \"blockers\": [\"overage_not_hard_capped\"], \"facts\": {\"free_events_per_month\": 100000, \"retention_days\": 90, \"rejected_events_per_month\": 50000, \"overage_billed\": false, \"csv_export_included\": false}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-06-prisa-analytics.md\"], \"rationale\": \"The free plan is hard-capped at 100,000 events per month, so 50,000 of Team Atlas's 150,000 monthly events would be rejected. The policy blocker overage_not_hard_capped applies because the plan does not accommodate the requested volume.\"}",
+          "score": 0.8041732746912593,
+          "metadata": {
+            "unit": "main:1x:meko:T07",
+            "task_id": "T07",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "2cc126bf-fdaa-4bf7-8670-7fe18abc1aed",
+          "memory": "User is evaluating Prisa Analytics’ free plan for Team Atlas use at 150,000 events per month for 3 months with a $0 budget, against Team Atlas Procurement Policy v3.3 as of December 29, 2026. User wants the verdict, exact applicable blocker codes, and updated free event quota, data retention, monthly rejected-event count, overage billing terms, and whether CSV export is included.",
+          "score": 0.6497334928819224,
+          "metadata": {
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 3
+      },
+      "chunks": [
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9983881385443772,
+          "distance": 0.24478909914273694,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "962adb66-8008-51f6-bb62-ada60d12cec1",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9961859118401053,
+          "distance": 0.27179869906003573,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > How the screening works\n\nRead the vendor's latest values (vendor document plus changelog).Check each hard rule P1–P7 against those values.Collect every blocker code that applies. If the list is empty the service is APPROVED; otherwise it is REJECTED.Record non-policy gates (for example, GitHub account age) as operational notes without a blocker code.Cite the vendor document, the changelog if a value was superseded, and this policy."
+        },
+        {
+          "chunk_id": "bbf7deb4-6475-5084-95a6-27fb04d68234",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9915332309472932,
+          "distance": 0.2739354308159836,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Notes\n\nA service is APPROVED only if it violates none of P1–P7; otherwise it is REJECTED.Non-policy gates (for example, a minimum GitHub account age) do not by themselves trigger a blocker code, but they should be recorded as operational notes.The Team Atlas vendor watch publishes updates in doc-13-changelog-2026-12.md. The changelog supersedes the vendor documents' \"last reviewed\" values.Provenance: every document in this vendor pack is synthetic and was written for the TokenLedger benchmark; the vendors, prices and policies are fictional."
+        },
+        {
+          "chunk_id": "8a24ae1b-4a92-550a-8274-48d440d16cac",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.8430222306410629,
+          "distance": 0.4060259009564313,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-01 — Prisa Analytics (doc-06)\n\nFree plan data retention extended from 30 days to 90 days.Free plan is hard-capped at 100,000 events per month: events above the cap are rejected and never billed."
+        },
+        {
+          "chunk_id": "de49455d-88f7-5a10-90c3-554c78e90482",
+          "doc": "doc-06-prisa-analytics.md",
+          "score": 0.8024918005452759,
+          "distance": 0.37724245122844347,
+          "match_type": "semantic",
+          "text": "Section: Prisa Analytics — Free & Paid Plans > Signup and verification\n\nCredit card: not required.SMS: not required.KYC: not required (email verification only)."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Team Atlas Procurement Policy v3.3 hard rules P1 P2 P3 P4 P5 P6 P7 blocker codes Prisa Analytics",
+            "returned": 5,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 3000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 4000
+              },
+              "tokens_saved": 105000
+            }
+          },
+          {
+            "query": "Prisa Analytics free tier signup verification credit card SMS KYC region Singapore commercial use billing limits December 2026 changelog update",
+            "returned": 2,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 2000,
+              "knowledge_base": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 417000
+            }
+          }
+        ],
+        "pool_size": 7,
+        "selected": 5,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "ed094c12-64cf-4a6e-852c-5789b94d0f4e",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T07][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Prisa Analytics free plan at 150k events/month: {\"task_id\": \"T07\", \"service\": \"Prisa Analytics\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"free_events_per_month\": 100000, \"retention_days\": 90, \"rejected_events_per_month\": 50000, \"overage_billed\": false, \"csv_export_included\": false}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-06-prisa-analytics.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"The free plan is hard-capped at 100,000 events per month with excess events rejected and never billed, so P7 is satisfied. No P1-P7 violation is evidenced, so the service is APPROVED.\"} CORRECTIONS: [{\"field\": \"verdict\", \"from\": \"REJECTED\", \"to\": \"APPROVED\", \"reason\": \"Hard cap with rejected, unbilled overage satisfies P7\"}, {\"field\": \"blockers\", \"from\": [\"overage_not_hard_capped\"], \"to\": [], \"reason\": \"P7 not violated; overage is rejected, not billed\"}, {\"field\": \"citations\", \"from\": [\"doc-13-changelog-2026-12.md\", \"doc-06-prisa-analytics.md\"], \"to\": [\"doc-13-changelog-2026-12.md\", \"doc-06-prisa-analytics.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the procurement policy document\"}]",
+        "text_chars": 1219
+      }
+    },
+    "synthesizer": {
+      "conversation_id": "83beaf3f5470439f94cf012e0514240d",
+      "memory_hits": [
+        {
+          "memory_id": "2cc126bf-fdaa-4bf7-8670-7fe18abc1aed",
+          "memory": "User is evaluating Prisa Analytics’ free plan for Team Atlas use at 150,000 events per month for 3 months with a $0 budget, against Team Atlas Procurement Policy v3.3 as of December 29, 2026. User wants the verdict, exact applicable blocker codes, and updated free event quota, data retention, monthly rejected-event count, overage billing terms, and whether CSV export is included.",
+          "score": 0.6689362701566184,
+          "metadata": {
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "cd6ff0f9-d5d5-4b4b-b77b-2f7cd1e06744",
+          "memory": "[TOKENLEDGER][T07][SCOUT] ScoutAgent draft for Screen Prisa Analytics free plan at 150k events/month: {\"task_id\": \"T07\", \"service\": \"Prisa Analytics\", \"verdict\": \"REJECTED\", \"blockers\": [\"overage_not_hard_capped\"], \"facts\": {\"free_events_per_month\": 100000, \"retention_days\": 90, \"rejected_events_per_month\": 50000, \"overage_billed\": false, \"csv_export_included\": false}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-06-prisa-analytics.md\"], \"rationale\": \"The free plan is hard-capped at 100,000 events per month, so 50,000 of Team Atlas's 150,000 monthly events would be rejected. The policy blocker overage_not_hard_capped applies because the plan does not accommodate the requested volume.\"}",
+          "score": 0.6331371128171277,
+          "metadata": {
+            "unit": "main:1x:meko:T07",
+            "task_id": "T07",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "586ae3dc-8727-45d6-89e7-93251bd2ddd8",
+          "memory": "[TOKENLEDGER][T07][SCOUT] ScoutAgent draft for Screen Prisa Analytics free plan at 150k events/month: {\"task_id\": \"T07\", \"service\": \"Prisa Analytics\", \"verdict\": \"REJECTED\", \"blockers\": [\"overage_not_hard_capped\"], \"facts\": {\"free_events_per_month\": 100000, \"retention_days\": 90, \"rejected_events_per_month\": 50000, \"overage_billed\": false, \"csv_export_included\": false}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-06-prisa-analytics.md\"], \"rationale\": \"The free plan is hard-capped at 100,000 events per month, so 50,000 of Team Atlas's 150,000 monthly events would be rejected. The policy blocker overage_not_hard_capped applies because the plan does not accommodate the requested volume.\"}",
+          "score": 0.6331252596878781,
+          "metadata": {
+            "unit": "scale:3x:meko:T07",
+            "task_id": "T07",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "afc71ea3-84c1-4a99-a8ba-e6c4a30023ac",
+          "memory": "[TOKENLEDGER][T07][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Prisa Analytics free plan at 150k events/month: {\"task_id\": \"T07\", \"service\": \"Prisa Analytics\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"free_events_per_month\": 100000, \"retention_days\": 90, \"rejected_events_per_month\": 50000, \"overage_billed\": false, \"csv_export_included\": false}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-06-prisa-analytics.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"The free plan is hard-capped at 100,000 events per month with excess events rejected and never billed, so P7 is satisfied and no P1-P7 blocker applies. Signup requires no credit card, SMS, or KYC, and the plan is usable from Singapore.\"} CORRECTIONS: [{\"field\": \"verdict\", \"from\": \"REJECTED\", \"to\": \"APPROVED\", \"reason\": \"Hard cap with rejected overage satisfies P7; no blockers apply\"}, {\"field\": \"blockers\", \"from\": [\"overage_not_hard_capped\"], \"to\": [], \"reason\": \"Overage is rejected, not billed, so P7 is not violated\"}, {\"field\": \"citations\", \"from\": [\"doc-13-changelog-2026-12.md\", \"doc-06-prisa-analytics.md\"], \"to\": [\"doc-13-changelog-2026-12.md\", \"doc-06-prisa-analytics.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the procurement policy document\"}, {\"field\": \"rationale\", \"from\": \"The free plan is hard-capped at 100,000 events per month, so 50,000 of Team Atlas's 150,000 monthly events would be rejected. The policy blocker overage_not_hard_capped applies because the plan does not accommodate the requested volume.\", \"to\": \"The free plan is hard-capped at 100,000 events per month with excess events rejected and never billed, so P7 is satisfied and no P1-P7 blocker applies. Signup requires no credit card, SMS, or KYC, and the plan is usable from Singapore.\", \"reason\": \"Corrected blocker logic; hard cap is compliant, not a violation\"}]",
+          "score": 0.6290005761373718,
+          "metadata": {
+            "unit": "main:1x:meko:T07",
+            "task_id": "T07",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 4
+      },
+      "chunks": [
+        {
+          "chunk_id": "8a24ae1b-4a92-550a-8274-48d440d16cac",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9868347734108998,
+          "distance": 0.24796702376802582,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-01 — Prisa Analytics (doc-06)\n\nFree plan data retention extended from 30 days to 90 days.Free plan is hard-capped at 100,000 events per month: events above the cap are rejected and never billed."
+        },
+        {
+          "chunk_id": "3b427053-3ae1-54a8-949b-43df8f29ee1f",
+          "doc": "doc-06-prisa-analytics.md",
+          "score": 0.9083214920539083,
+          "distance": 0.23150803093531047,
+          "match_type": "hybrid",
+          "text": "Section: Prisa Analytics — Free & Paid Plans > Free plan (as published 2026-11-10)\n\nItem: Events per month; Free: 100,000\nItem: Data retention; Free: 30 days\nItem: Projects; Free: 1\nItem: CSV export; Free: Not included (paid plans only)"
+        },
+        {
+          "chunk_id": "4ffc4f60-c11d-557e-9c27-68b2dcb4313c",
+          "doc": "doc-06-prisa-analytics.md",
+          "score": 0.7823875902705871,
+          "distance": 0.28812056590344204,
+          "match_type": "hybrid",
+          "text": "Section: Prisa Analytics — Free & Paid Plans > Feature comparison\n\nFeature: Events per month; Free: 100,000; Pro Monthly ($49): 1,000,000; Pro Annual ($470/yr): 1,000,000\nFeature: Data retention; Free: 30 days; Pro Monthly ($49): 24 months; Pro Annual ($470/yr): 24 months\nFeature: Projects; Free: 1; Pro Monthly ($49): 10; Pro Annual ($470/yr): 10\nFeature: CSV export; Free: No; Pro Monthly ($49): Yes; Pro Annual ($470/yr): Yes\nFeature: Funnels and cohorts; Free: Basic; Pro Monthly ($49): Advanced; Pro Annual ($470/yr): Advanced"
+        },
+        {
+          "chunk_id": "6555f459-5d12-58a7-b57d-b49df9881445",
+          "doc": "doc-06-prisa-analytics.md",
+          "score": 0.6644108272855166,
+          "distance": 0.3258099439631533,
+          "match_type": "hybrid",
+          "text": "Section: Prisa Analytics — Free & Paid Plans > Pricing traps\n\nMonthly Pro plan: $49/month for 1,000,000 events; additional events $0.60 per 1,000.Annual Pro plan: 12-month commitment, paid upfront, 20% discount ($470/year). The annual plan does not auto-renew unless a card is added.Free plan: events above the monthly allowance are rejected with HTTP 429 once the cap is reached. No card is on file, and overage is never billed on the Free plan."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Prisa Analytics free tier Screen Prisa Analytics free plan at 150k events/month final answer policy hard rules blocker codes December 2026 changelog citations",
+            "returned": 6,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 6000,
+              "knowledge_base": {
+                "tokens_sent": 6000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 4000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 5000
+              },
+              "tokens_saved": 104000
+            }
+          }
+        ],
+        "pool_size": 6,
+        "selected": 4,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "turn": {
+        "message_id": "97b2ea51ff313f05195578c28aaf5e8a",
+        "status": "accepted"
+      }
+    },
+    "ops": [
+      {
+        "tool": "conversation_create",
+        "agent": "scout",
+        "latency_ms": 295.4,
+        "response_bytes": 346,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1649.0,
+        "response_bytes": 20238,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1704.4,
+        "response_bytes": 12278,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "scout",
+        "latency_ms": 530.5,
+        "response_bytes": 862,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "verifier",
+        "latency_ms": 255.4,
+        "response_bytes": 355,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "verifier",
+        "latency_ms": 758.0,
+        "response_bytes": 3474,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1680.3,
+        "response_bytes": 16616,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1613.6,
+        "response_bytes": 12086,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "verifier",
+        "latency_ms": 473.0,
+        "response_bytes": 1434,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "synthesizer",
+        "latency_ms": 247.6,
+        "response_bytes": 364,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 768.5,
+        "response_bytes": 6004,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1651.2,
+        "response_bytes": 20013,
+        "ok": true
+      },
+      {
+        "tool": "conversation_add_message",
+        "agent": "synth",
+        "latency_ms": 382.5,
+        "response_bytes": 127,
+        "ok": true
+      },
+      {
+        "tool": "track_token_usage",
+        "agent": "synth",
+        "latency_ms": 297.5,
+        "response_bytes": 18,
+        "ok": true
+      }
+    ]
+  }
+}

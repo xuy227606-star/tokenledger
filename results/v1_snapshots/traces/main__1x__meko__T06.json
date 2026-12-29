@@ -1,0 +1,624 @@
+{
+  "unit": "main:1x:meko:T06",
+  "task_id": "T06",
+  "arm": "meko",
+  "scale": "1x",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 970,
+      "output_tokens": 165,
+      "total_tokens": 1135,
+      "latency_ms": 945.8,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T06",
+        "service": "Vanta Compute",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required"
+        ],
+        "facts": {
+          "trial_credit_usd": 200,
+          "trial_days": 60,
+          "cancel_by_day": 60,
+          "plan_4vcpu_8gb_monthly_usd": 0,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-07-vanta-compute.md"
+        ],
+        "rationale": "Vanta Compute requires a credit card for the trial, which is a policy blocker. The $200 credit is valid for 60 days and Singapore (ap-southeast-1) is available."
+      },
+      "raw_text": "{\n \"task_id\": \"T06\",\n \"service\": \"Vanta Compute\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"credit_card_required\"\n ],\n \"facts\": {\n  \"trial_credit_usd\": 200,\n  \"trial_days\": 60,\n  \"cancel_by_day\": 60,\n  \"plan_4vcpu_8gb_monthly_usd\": 0,\n  \"singapore_region\": true\n },\n \"citations\": [\n  \"doc-07-vanta-compute.md\"\n ],\n \"rationale\": \"Vanta Compute requires a credit card for the trial, which is a policy blocker. The $200 credit is valid for 60 days and Singapore (ap-southeast-1) is available.\"\n}",
+      "prompt_chars": 3550,
+      "prompt_tokens_est": 888,
+      "attempts": [],
+      "user_prompt_chars": 2757
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2233,
+      "output_tokens": 288,
+      "total_tokens": 2521,
+      "latency_ms": 1530.6,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T06",
+        "service": "Vanta Compute",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required"
+        ],
+        "facts": {
+          "trial_credit_usd": 200,
+          "trial_days": 60,
+          "cancel_by_day": 60,
+          "plan_4vcpu_8gb_monthly_usd": 0,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-07-vanta-compute.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Vanta Compute requires a credit card at signup, violating P1, so the service is REJECTED. The December 2026 changelog records no changes for Vanta Compute.",
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-07-vanta-compute.md"
+            ],
+            "to": [
+              "doc-07-vanta-compute.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing vendor doc, changelog, and policy"
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T06\",\n  \"service\": \"Vanta Compute\",\n  \"verdict\": \"REJECTED\",\n  \"blockers\": [\"credit_card_required\"],\n  \"facts\": {\n    \"trial_credit_usd\": 200,\n    \"trial_days\": 60,\n    \"cancel_by_day\": 60,\n    \"plan_4vcpu_8gb_monthly_usd\": 0,\n    \"singapore_region\": true\n  },\n  \"citations\": [\"doc-07-vanta-compute.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"],\n  \"rationale\": \"Vanta Compute requires a credit card at signup, violating P1, so the service is REJECTED. The December 2026 changelog records no changes for Vanta Compute.\",\n  \"corrections\": [\n    {\n      \"field\": \"citations\",\n      \"from\": [\"doc-07-vanta-compute.md\"],\n      \"to\": [\"doc-07-vanta-compute.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"],\n      \"reason\": \"Policy requires citing vendor doc, changelog, and policy\"\n    }\n  ]\n}",
+      "prompt_chars": 7980,
+      "prompt_tokens_est": 1995,
+      "attempts": [],
+      "user_prompt_chars": 6253
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2000,
+      "output_tokens": 213,
+      "total_tokens": 2213,
+      "latency_ms": 1107.8,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T06",
+        "service": "Vanta Compute",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required"
+        ],
+        "facts": {
+          "trial_credit_usd": 200,
+          "trial_days": 60,
+          "cancel_by_day": 58,
+          "plan_4vcpu_8gb_monthly_usd": 0,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-07-vanta-compute.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Vanta Compute requires a stored credit card at signup, violating P1, so the trial is REJECTED. The trial credit is $200 for 60 days, auto-conversion occurs on day 60 unless cancelled by the end of day 58, and Singapore is available."
+      },
+      "raw_text": "{\n \"task_id\": \"T06\",\n \"service\": \"Vanta Compute\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"credit_card_required\"\n ],\n \"facts\": {\n  \"trial_credit_usd\": 200,\n  \"trial_days\": 60,\n  \"cancel_by_day\": 58,\n  \"plan_4vcpu_8gb_monthly_usd\": 0,\n  \"singapore_region\": true\n },\n \"citations\": [\n  \"doc-07-vanta-compute.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Vanta Compute requires a stored credit card at signup, violating P1, so the trial is REJECTED. The trial credit is $200 for 60 days, auto-conversion occurs on day 60 unless cancelled by the end of day 58, and Singapore is available.\"\n}",
+      "prompt_chars": 6423,
+      "prompt_tokens_est": 1606,
+      "attempts": [],
+      "user_prompt_chars": 5872
+    }
+  ],
+  "final_answer": {
+    "task_id": "T06",
+    "service": "Vanta Compute",
+    "verdict": "REJECTED",
+    "blockers": [
+      "credit_card_required"
+    ],
+    "facts": {
+      "trial_credit_usd": 200,
+      "trial_days": 60,
+      "cancel_by_day": 58,
+      "plan_4vcpu_8gb_monthly_usd": 0,
+      "singapore_region": true
+    },
+    "citations": [
+      "doc-07-vanta-compute.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Vanta Compute requires a stored credit card at signup, violating P1, so the trial is REJECTED. The trial credit is $200 for 60 days, auto-conversion occurs on day 60 unless cancelled by the end of day 58, and Singapore is available."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 5203,
+    "output_tokens": 666,
+    "total_tokens": 5869,
+    "latency_ms": 3584.2,
+    "meko_metered_calls": 10,
+    "meko_calls": 14,
+    "meko_overhead_ms": 12874.4,
+    "meko_response_bytes": 88760
+  },
+  "meko": {
+    "scout": {
+      "conversation_id": "02d746774e5e4b4c932500559a6c547e",
+      "chunks": [
+        {
+          "chunk_id": "491d055a-cde4-5c2f-9c06-7b065dabd40f",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.9389411793560418,
+          "distance": 0.4087934639508689,
+          "match_type": "hybrid",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier > Signup and verification\n\nCredit card required: Yes. A payment card is required for identity verification; a temporary $1.00 authorization hold is placed and released within 7 days.SMS verification: Not required.KYC: Not required."
+        },
+        {
+          "chunk_id": "0c9da4d8-1339-5b67-aa33-f5db41e97e78",
+          "doc": "doc-07-vanta-compute.md",
+          "score": 0.9188944700826314,
+          "distance": 0.27258851520432503,
+          "match_type": "hybrid",
+          "text": "Section: Vanta Compute — Trial Offer > Signup and verification\n\nCredit card required: Yes. A $1 authorization hold is placed and the card is stored.SMS verification: Not required.KYC: Not required for the trial."
+        },
+        {
+          "chunk_id": "1157f848-e021-5552-9c2f-f4333c116bf5",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.7758342325621126,
+          "distance": 0.4965899860012071,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Signup and verification\n\nCredit card required: No.SMS verification: Not required.KYC: Not required — email verification only."
+        },
+        {
+          "chunk_id": "7825c4fb-4686-5ed1-9c08-b542d04dfdde",
+          "doc": "doc-07-vanta-compute.md",
+          "score": 0.765918397539802,
+          "distance": 0.30423556613592195,
+          "match_type": "semantic",
+          "text": "Section: Vanta Compute — Trial Offer > Region availability\n\nus-east-1, eu-west-1, ap-southeast-1 (Singapore)."
+        },
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.7110591731355533,
+          "distance": 0.46893044373535386,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        },
+        {
+          "chunk_id": "2cb77f4c-7b0e-58d5-aadb-469679ebcc60",
+          "doc": "doc-07-vanta-compute.md",
+          "score": 0.4713335004621355,
+          "distance": 0.444974031791176,
+          "match_type": "hybrid",
+          "text": "Section: Vanta Compute — Trial Offer > Trial\n\n$200.00 free credit, valid for 60 days.When the $200 credit is exhausted, usage stops (hard cap): instances are paused until the next billing action."
+        },
+        {
+          "chunk_id": "3aecefd0-cca1-5af3-81e3-3cf6fc70cd3e",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.31172054280366956,
+          "distance": 0.43877782135289145,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > No-change notices\n\nCloudSprint, BountyBoard, Orbital GPU, Kite Messaging, Honeydew Data, Northstar Sandbox, Quartz Vector, Vanta Compute and the Team Atlas Procurement Policy had no changes in December 2026."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Vanta Compute free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 4,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 4000,
+              "knowledge_base": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 2000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 3000
+              },
+              "tokens_saved": 106000
+            }
+          },
+          {
+            "query": "Vanta Compute free tier specifications limits quota credit billing auto-recharge hard cap December 2026 changelog update",
+            "returned": 3,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 3000,
+              "knowledge_base": {
+                "tokens_sent": 3000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 1000
+              },
+              "tokens_saved": 108000
+            }
+          }
+        ],
+        "pool_size": 7,
+        "selected": 7,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "e379828a-5e3e-492c-820e-b05e5db7c072",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T06][SCOUT] ScoutAgent draft for Screen Vanta Compute $200 trial and auto-conversion deadline: {\"task_id\": \"T06\", \"service\": \"Vanta Compute\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"trial_credit_usd\": 200, \"trial_days\": 60, \"cancel_by_day\": 60, \"plan_4vcpu_8gb_monthly_usd\": 0, \"singapore_region\": true}, \"citations\": [\"doc-07-vanta-compute.md\"], \"rationale\": \"Vanta Compute requires a credit card for the trial, which is a policy blocker. The $200 credit is valid for 60 days and Singapore (ap-southeast-1) is available.\"}",
+        "text_chars": 569
+      }
+    },
+    "verifier": {
+      "conversation_id": "a787ec7ae02e446eb0b75dbc554280a9",
+      "memory_hits": [
+        {
+          "memory_id": "e379828a-5e3e-492c-820e-b05e5db7c072",
+          "memory": "[TOKENLEDGER][T06][SCOUT] ScoutAgent draft for Screen Vanta Compute $200 trial and auto-conversion deadline: {\"task_id\": \"T06\", \"service\": \"Vanta Compute\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"trial_credit_usd\": 200, \"trial_days\": 60, \"cancel_by_day\": 60, \"plan_4vcpu_8gb_monthly_usd\": 0, \"singapore_region\": true}, \"citations\": [\"doc-07-vanta-compute.md\"], \"rationale\": \"Vanta Compute requires a credit card for the trial, which is a policy blocker. The $200 credit is valid for 60 days and Singapore (ap-southeast-1) is available.\"}",
+          "score": 0.7501204150404613,
+          "metadata": {
+            "unit": "main:1x:meko:T06",
+            "task_id": "T06",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "e479539e-7f84-4be3-bbd0-829d83833bd4",
+          "memory": "[TOKENLEDGER][T05][SCOUT] ScoutAgent draft for Screen Orbital GPU $25 credit and compute GPU-hours: {\"task_id\": \"T05\", \"service\": \"Orbital GPU\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"facts\": {\"trial_credit_usd\": 25, \"a10g_usd_per_hour\": 0, \"h100_usd_per_hour\": 0, \"max_a10g_hours\": 0, \"max_h100_hours\": 0}, \"citations\": [\"doc-05-orbital-gpu.md\"], \"rationale\": \"Orbital GPU requires a credit card, SMS verification, and KYC at signup, and enables auto-recharge by default with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed.\"}",
+          "score": 0.6493083941089751,
+          "metadata": {
+            "unit": "main:1x:meko:T05",
+            "task_id": "T05",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "d711c75b-85fd-4a85-981a-6de04ad4accc",
+          "memory": "[TOKENLEDGER][T04][SCOUT] ScoutAgent draft for Screen CloudSprint dev sandbox free plan: {\"task_id\": \"T04\", \"service\": \"CloudSprint Dev Sandbox Free Plan\", \"verdict\": \"REJECTED\", \"blockers\": [\"region_unavailable\"], \"facts\": {\"monthly_hours\": 50, \"concurrent_sandboxes\": 0, \"github_min_age_days\": 90, \"singapore_region\": false}, \"citations\": [\"doc-03-cloudsprint-sandboxes.md\"], \"rationale\": \"CloudSprint does not operate an APAC or Singapore region, which violates the Team Atlas Procurement Policy v3.3 region requirement. Signup requires no credit card, SMS, or KYC, and the 50-hour monthly cap is a hard cap.\"}",
+          "score": 0.5953447982828699,
+          "metadata": {
+            "unit": "main:1x:meko:T04",
+            "task_id": "T04",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 3
+      },
+      "chunks": [
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9984195521857009,
+          "distance": 0.26085806363375974,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "962adb66-8008-51f6-bb62-ada60d12cec1",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9968676606024699,
+          "distance": 0.3105756851704653,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > How the screening works\n\nRead the vendor's latest values (vendor document plus changelog).Check each hard rule P1–P7 against those values.Collect every blocker code that applies. If the list is empty the service is APPROVED; otherwise it is REJECTED.Record non-policy gates (for example, GitHub account age) as operational notes without a blocker code.Cite the vendor document, the changelog if a value was superseded, and this policy."
+        },
+        {
+          "chunk_id": "bbf7deb4-6475-5084-95a6-27fb04d68234",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9925869124120025,
+          "distance": 0.28807194675103254,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Notes\n\nA service is APPROVED only if it violates none of P1–P7; otherwise it is REJECTED.Non-policy gates (for example, a minimum GitHub account age) do not by themselves trigger a blocker code, but they should be recorded as operational notes.The Team Atlas vendor watch publishes updates in doc-13-changelog-2026-12.md. The changelog supersedes the vendor documents' \"last reviewed\" values.Provenance: every document in this vendor pack is synthetic and was written for the TokenLedger benchmark; the vendors, prices and policies are fictional."
+        },
+        {
+          "chunk_id": "0c9da4d8-1339-5b67-aa33-f5db41e97e78",
+          "doc": "doc-07-vanta-compute.md",
+          "score": 0.6774038146940615,
+          "distance": 0.414177721415395,
+          "match_type": "hybrid",
+          "text": "Section: Vanta Compute — Trial Offer > Signup and verification\n\nCredit card required: Yes. A $1 authorization hold is placed and the card is stored.SMS verification: Not required.KYC: Not required for the trial."
+        },
+        {
+          "chunk_id": "3aecefd0-cca1-5af3-81e3-3cf6fc70cd3e",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.2575027191244839,
+          "distance": 0.4240815911148046,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > No-change notices\n\nCloudSprint, BountyBoard, Orbital GPU, Kite Messaging, Honeydew Data, Northstar Sandbox, Quartz Vector, Vanta Compute and the Team Atlas Procurement Policy had no changes in December 2026."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Team Atlas Procurement Policy v3.3 hard rules P1 P2 P3 P4 P5 P6 P7 blocker codes Vanta Compute",
+            "returned": 5,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 3000
+              },
+              "tokens_saved": 106000
+            }
+          },
+          {
+            "query": "Vanta Compute free tier signup verification credit card SMS KYC region Singapore commercial use billing limits December 2026 changelog update",
+            "returned": 2,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 2000,
+              "knowledge_base": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 109000
+            }
+          }
+        ],
+        "pool_size": 7,
+        "selected": 5,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "de96f356-9d23-42e4-bbc3-442967bca74d",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T06][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Vanta Compute $200 trial and auto-conversion deadline: {\"task_id\": \"T06\", \"service\": \"Vanta Compute\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"trial_credit_usd\": 200, \"trial_days\": 60, \"cancel_by_day\": 60, \"plan_4vcpu_8gb_monthly_usd\": 0, \"singapore_region\": true}, \"citations\": [\"doc-07-vanta-compute.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Vanta Compute requires a credit card at signup, violating P1, so the service is REJECTED. The December 2026 changelog records no changes for Vanta Compute.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-07-vanta-compute.md\"], \"to\": [\"doc-07-vanta-compute.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing vendor doc, changelog, and policy\"}]",
+        "text_chars": 901
+      }
+    },
+    "synthesizer": {
+      "conversation_id": "76487b53eb754a92836d23e03fb89c9a",
+      "memory_hits": [
+        {
+          "memory_id": "de96f356-9d23-42e4-bbc3-442967bca74d",
+          "memory": "[TOKENLEDGER][T06][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Vanta Compute $200 trial and auto-conversion deadline: {\"task_id\": \"T06\", \"service\": \"Vanta Compute\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"trial_credit_usd\": 200, \"trial_days\": 60, \"cancel_by_day\": 60, \"plan_4vcpu_8gb_monthly_usd\": 0, \"singapore_region\": true}, \"citations\": [\"doc-07-vanta-compute.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Vanta Compute requires a credit card at signup, violating P1, so the service is REJECTED. The December 2026 changelog records no changes for Vanta Compute.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-07-vanta-compute.md\"], \"to\": [\"doc-07-vanta-compute.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing vendor doc, changelog, and policy\"}]",
+          "score": 0.6728984497132378,
+          "metadata": {
+            "unit": "main:1x:meko:T06",
+            "task_id": "T06",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "e379828a-5e3e-492c-820e-b05e5db7c072",
+          "memory": "[TOKENLEDGER][T06][SCOUT] ScoutAgent draft for Screen Vanta Compute $200 trial and auto-conversion deadline: {\"task_id\": \"T06\", \"service\": \"Vanta Compute\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"trial_credit_usd\": 200, \"trial_days\": 60, \"cancel_by_day\": 60, \"plan_4vcpu_8gb_monthly_usd\": 0, \"singapore_region\": true}, \"citations\": [\"doc-07-vanta-compute.md\"], \"rationale\": \"Vanta Compute requires a credit card for the trial, which is a policy blocker. The $200 credit is valid for 60 days and Singapore (ap-southeast-1) is available.\"}",
+          "score": 0.6131606573867875,
+          "metadata": {
+            "unit": "main:1x:meko:T06",
+            "task_id": "T06",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "de9874ad-7a53-4dee-9c53-41257bbf52ee",
+          "memory": "[TOKENLEDGER][T05][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Orbital GPU $25 credit and compute GPU-hours: {\"task_id\": \"T05\", \"service\": \"Orbital GPU\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"region_unavailable\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"facts\": {\"trial_credit_usd\": 25, \"a10g_usd_per_hour\": 0, \"h100_usd_per_hour\": 0, \"max_a10g_hours\": 0, \"max_h100_hours\": 0}, \"citations\": [\"doc-05-orbital-gpu.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Orbital GPU requires a credit card, SMS verification, and KYC at signup, has no APAC/Singapore region, and auto-recharges with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed.\"} CORRECTIONS: [{\"field\": \"blockers\", \"from\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"to\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"region_unavailable\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"reason\": \"Missing region_unavailable blocker; no APAC or Singapore region.\"}, {\"field\": \"citations\", \"from\": [\"doc-05-orbital-gpu.md\"], \"to\": [\"doc-05-orbital-gpu.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing vendor doc, changelog, and policy.\"}]",
+          "score": 0.5548295854323263,
+          "metadata": {
+            "unit": "main:1x:meko:T05",
+            "task_id": "T05",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "e479539e-7f84-4be3-bbd0-829d83833bd4",
+          "memory": "[TOKENLEDGER][T05][SCOUT] ScoutAgent draft for Screen Orbital GPU $25 credit and compute GPU-hours: {\"task_id\": \"T05\", \"service\": \"Orbital GPU\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\", \"sms_verification_required\", \"kyc_at_signup\", \"auto_conversion_or_autocharge\", \"overage_not_hard_capped\"], \"facts\": {\"trial_credit_usd\": 25, \"a10g_usd_per_hour\": 0, \"h100_usd_per_hour\": 0, \"max_a10g_hours\": 0, \"max_h100_hours\": 0}, \"citations\": [\"doc-05-orbital-gpu.md\"], \"rationale\": \"Orbital GPU requires a credit card, SMS verification, and KYC at signup, and enables auto-recharge by default with overage not hard-capped. The retrieved context does not state A10G or H100 on-demand prices, so the GPU-hour figures cannot be computed.\"}",
+          "score": 0.5235337580355373,
+          "metadata": {
+            "unit": "main:1x:meko:T05",
+            "task_id": "T05",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 4
+      },
+      "chunks": [
+        {
+          "chunk_id": "2cb77f4c-7b0e-58d5-aadb-469679ebcc60",
+          "doc": "doc-07-vanta-compute.md",
+          "score": 0.8837938622972515,
+          "distance": 0.2565444129411185,
+          "match_type": "semantic",
+          "text": "Section: Vanta Compute — Trial Offer > Trial\n\n$200.00 free credit, valid for 60 days.When the $200 credit is exhausted, usage stops (hard cap): instances are paused until the next billing action."
+        },
+        {
+          "chunk_id": "adfd74b0-21b8-5e9d-86ce-cdac3d72294e",
+          "doc": "doc-07-vanta-compute.md",
+          "score": 0.7204935024985435,
+          "distance": 0.31170358342255144,
+          "match_type": "hybrid",
+          "text": "Section: Vanta Compute — Trial Offer > Cancellation and auto-conversion\n\nOn day 60, if the trial is not cancelled, the account automatically converts to the monthly plan and the stored card is charged.To avoid the charge, cancel at least 48 hours before the end of day 60 — that is, by the end of day 58.Commercial use: allowed."
+        },
+        {
+          "chunk_id": "dc86e466-c156-5dc0-86d6-9faf5b9c2e40",
+          "doc": "doc-07-vanta-compute.md",
+          "score": 0.3398621860392638,
+          "distance": 0.2775580884354,
+          "match_type": "semantic",
+          "text": "Section: Vanta Compute — Trial Offer\n\nDoc ID: doc-07-vanta-computePublisher: Vanta ComputeLast reviewed: 2026-11-22"
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Vanta Compute free tier Screen Vanta Compute $200 trial and auto-conversion deadline final answer policy hard rules blocker codes December 2026 changelog citations",
+            "returned": 4,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 4000,
+              "knowledge_base": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 2000
+              },
+              "tokens_saved": 107000
+            }
+          }
+        ],
+        "pool_size": 4,
+        "selected": 3,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "turn": {
+        "message_id": "c3104ca32422f34a801e4aeaf9afe664",
+        "status": "accepted"
+      }
+    },
+    "ops": [
+      {
+        "tool": "conversation_create",
+        "agent": "scout",
+        "latency_ms": 296.3,
+        "response_bytes": 346,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1591.0,
+        "response_bytes": 17766,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1687.0,
+        "response_bytes": 14048,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "scout",
+        "latency_ms": 477.8,
+        "response_bytes": 730,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "verifier",
+        "latency_ms": 295.4,
+        "response_bytes": 355,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "verifier",
+        "latency_ms": 731.3,
+        "response_bytes": 3685,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1658.2,
+        "response_bytes": 16753,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1650.8,
+        "response_bytes": 13163,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "verifier",
+        "latency_ms": 499.1,
+        "response_bytes": 1086,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "synthesizer",
+        "latency_ms": 284.1,
+        "response_bytes": 364,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 793.8,
+        "response_bytes": 6160,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1781.5,
+        "response_bytes": 14159,
+        "ok": true
+      },
+      {
+        "tool": "conversation_add_message",
+        "agent": "synth",
+        "latency_ms": 824.0,
+        "response_bytes": 127,
+        "ok": true
+      },
+      {
+        "tool": "track_token_usage",
+        "agent": "synth",
+        "latency_ms": 304.1,
+        "response_bytes": 18,
+        "ok": true
+      }
+    ]
+  }
+}

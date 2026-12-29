@@ -1,0 +1,622 @@
+{
+  "unit": "main:1x:meko:T01",
+  "task_id": "T01",
+  "arm": "meko",
+  "scale": "1x",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1164,
+      "output_tokens": 536,
+      "total_tokens": 1700,
+      "latency_ms": 3693.4,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 1300,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T01",
+        "service": "Nimbus Cloud Always Free Compute Tier",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required"
+        ],
+        "facts": {
+          "arm_vcpu": 4,
+          "ram_gb": 24,
+          "block_storage_gb": 200,
+          "egress_tb": 10,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-01-nimbus-cloud.md",
+          "doc-13-changelog-2026-12.md"
+        ],
+        "rationale": "Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability."
+      },
+      "raw_text": "{\n  \"task_id\": \"T01\",\n  \"service\": \"Nimbus Cloud Always Free Compute Tier\",\n  \"verdict\": \"REJECTED\",\n  \"blockers\": [\n    \"credit_card_required\"\n  ],\n  \"facts\": {\n    \"arm_vcpu\": 4,\n    \"ram_gb\": 24,\n    \"block_storage_gb\": 200,\n    \"egress_tb\": 10,\n    \"singapore_region\": true\n  },\n  \"citations\": [\n    \"doc-01-nimbus-cloud.md\",\n    \"doc-13-changelog-2026-12.md\"\n  ],\n  \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"\n}",
+      "prompt_chars": 4241,
+      "prompt_tokens_est": 1060,
+      "attempts": [],
+      "user_prompt_chars": 3448
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2059,
+      "output_tokens": 741,
+      "total_tokens": 2800,
+      "latency_ms": 3430.6,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 1774,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T01",
+        "service": "Nimbus Cloud Always Free Compute Tier",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required"
+        ],
+        "facts": {
+          "arm_vcpu": 4,
+          "ram_gb": 24,
+          "block_storage_gb": 200,
+          "egress_tb": 10,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-01-nimbus-cloud.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.",
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-01-nimbus-cloud.md",
+              "doc-13-changelog-2026-12.md"
+            ],
+            "to": [
+              "doc-01-nimbus-cloud.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing the policy document."
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T01\",\n  \"service\": \"Nimbus Cloud Always Free Compute Tier\",\n  \"verdict\": \"REJECTED\",\n  \"blockers\": [\"credit_card_required\"],\n  \"facts\": {\n    \"arm_vcpu\": 4,\n    \"ram_gb\": 24,\n    \"block_storage_gb\": 200,\n    \"egress_tb\": 10,\n    \"singapore_region\": true\n  },\n  \"citations\": [\n    \"doc-01-nimbus-cloud.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\",\n  \"corrections\": [\n    {\n      \"field\": \"citations\",\n      \"from\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"],\n      \"to\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"],\n      \"reason\": \"Policy requires citing the policy document.\"\n    }\n  ]\n}",
+      "prompt_chars": 7609,
+      "prompt_tokens_est": 1902,
+      "attempts": [],
+      "user_prompt_chars": 5882
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1485,
+      "output_tokens": 244,
+      "total_tokens": 1729,
+      "latency_ms": 1371.8,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 47,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T01",
+        "service": "Nimbus Cloud Always Free Compute Tier",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required"
+        ],
+        "facts": {
+          "arm_vcpu": 4,
+          "ram_gb": 24,
+          "block_storage_gb": 200,
+          "egress_tb": 10,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-01-nimbus-cloud.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker under the Atlas Procurement Policy. The December 2026 changelog supersedes the published specs, raising the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore (ap-southeast-1) availability unchanged."
+      },
+      "raw_text": "{\n \"task_id\": \"T01\",\n \"service\": \"Nimbus Cloud Always Free Compute Tier\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"credit_card_required\"\n ],\n \"facts\": {\n  \"arm_vcpu\": 4,\n  \"ram_gb\": 24,\n  \"block_storage_gb\": 200,\n  \"egress_tb\": 10,\n  \"singapore_region\": true\n },\n \"citations\": [\n  \"doc-01-nimbus-cloud.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker under the Atlas Procurement Policy. The December 2026 changelog supersedes the published specs, raising the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore (ap-southeast-1) availability unchanged.\"\n}",
+      "prompt_chars": 4980,
+      "prompt_tokens_est": 1245,
+      "attempts": [],
+      "user_prompt_chars": 4429
+    }
+  ],
+  "final_answer": {
+    "task_id": "T01",
+    "service": "Nimbus Cloud Always Free Compute Tier",
+    "verdict": "REJECTED",
+    "blockers": [
+      "credit_card_required"
+    ],
+    "facts": {
+      "arm_vcpu": 4,
+      "ram_gb": 24,
+      "block_storage_gb": 200,
+      "egress_tb": 10,
+      "singapore_region": true
+    },
+    "citations": [
+      "doc-01-nimbus-cloud.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker under the Atlas Procurement Policy. The December 2026 changelog supersedes the published specs, raising the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore (ap-southeast-1) availability unchanged."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 4708,
+    "output_tokens": 1521,
+    "total_tokens": 6229,
+    "latency_ms": 8495.8,
+    "meko_metered_calls": 10,
+    "meko_calls": 14,
+    "meko_overhead_ms": 11738.9,
+    "meko_response_bytes": 63182
+  },
+  "meko": {
+    "scout": {
+      "conversation_id": "53f857f556c6470f87ed586ebe8b8296",
+      "chunks": [
+        {
+          "chunk_id": "491d055a-cde4-5c2f-9c06-7b065dabd40f",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.9900824119426962,
+          "distance": 0.21278734464759597,
+          "match_type": "hybrid",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier > Signup and verification\n\nCredit card required: Yes. A payment card is required for identity verification; a temporary $1.00 authorization hold is placed and released within 7 days.SMS verification: Not required.KYC: Not required."
+        },
+        {
+          "chunk_id": "75c8a5ee-4539-5855-9c2d-6af90e70539a",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9100363860847882,
+          "distance": 0.27816376719357516,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-10 — Nimbus Cloud (doc-01)\n\nAlways Free ARM tier expanded from 2 vCPU / 4 GB RAM / 100 GB block storage to 4 vCPU / 24 GB RAM / 200 GB block storage.Outbound data transfer is unchanged at 10 TB per month."
+        },
+        {
+          "chunk_id": "2ce91989-1e98-51b8-be10-9213b7702b4e",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.9033911535263057,
+          "distance": 0.4243516144894536,
+          "match_type": "hybrid",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier > Operational notes\n\nAlways-free instances may be reclaimed after 7 consecutive days of zero CPU usage. Stopped instances keep their boot disk for 30 days.The Singapore region (ap-southeast-1) has been available since 2025-03-01 and has the same free-tier allowances as the other regions.Free-tier accounts are limited to a single tenancy and cannot open support tickets."
+        },
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.8840590776511835,
+          "distance": 0.46894178116133056,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        },
+        {
+          "chunk_id": "1157f848-e021-5552-9c2f-f4333c116bf5",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.8469495757850505,
+          "distance": 0.432177530059782,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Signup and verification\n\nCredit card required: No.SMS verification: Not required.KYC: Not required — email verification only."
+        },
+        {
+          "chunk_id": "4c0a7472-9446-5ef5-9671-9c0e4d0e3324",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.7791310337820178,
+          "distance": 0.3483883608794045,
+          "match_type": "hybrid",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier > Limits and billing\n\nThe always-free tier is hard-capped: once an allowance is exhausted, new resources of that type are refused until the next month, or until the account is upgraded. Overage is never billed automatically. Upgrading to paid shapes requires an explicit confirmation and a separate paid plan."
+        },
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.6801095299944997,
+          "distance": 0.42096111181812945,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        },
+        {
+          "chunk_id": "57665a5a-7442-58a9-bd7d-689fd6707fef",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.3942543419566936,
+          "distance": 0.47587335284107557,
+          "match_type": "semantic",
+          "text": "Section: Aether LLM API — Free Tier > Region availability\n\nGlobal, except countries under US OFAC sanctions. Singapore is supported."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Nimbus Cloud free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 6,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 6000,
+              "knowledge_base": {
+                "tokens_sent": 6000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 5000
+              },
+              "tokens_saved": 106000
+            }
+          },
+          {
+            "query": "Nimbus Cloud free tier specifications limits quota credit billing auto-recharge hard cap December 2026 changelog update",
+            "returned": 6,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 6000,
+              "knowledge_base": {
+                "tokens_sent": 6000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 5000
+              },
+              "tokens_saved": 106000
+            }
+          }
+        ],
+        "pool_size": 11,
+        "selected": 8,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "e8272adf-029a-4f9c-a175-8482bfe4c4bb",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T01][SCOUT] ScoutAgent draft for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"}",
+        "text_chars": 697
+      }
+    },
+    "verifier": {
+      "conversation_id": "1a074fdafff5472393016693047f2a36",
+      "memory_hits": [
+        {
+          "memory_id": "e8272adf-029a-4f9c-a175-8482bfe4c4bb",
+          "memory": "[TOKENLEDGER][T01][SCOUT] ScoutAgent draft for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"}",
+          "score": 0.7554545686009624,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 1
+      },
+      "chunks": [
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9991457545556389,
+          "distance": 0.2671006285768168,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "962adb66-8008-51f6-bb62-ada60d12cec1",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9971358730338307,
+          "distance": 0.3321136346551291,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > How the screening works\n\nRead the vendor's latest values (vendor document plus changelog).Check each hard rule P1–P7 against those values.Collect every blocker code that applies. If the list is empty the service is APPROVED; otherwise it is REJECTED.Record non-policy gates (for example, GitHub account age) as operational notes without a blocker code.Cite the vendor document, the changelog if a value was superseded, and this policy."
+        },
+        {
+          "chunk_id": "bbf7deb4-6475-5084-95a6-27fb04d68234",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9941671913672571,
+          "distance": 0.3170893317726553,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Notes\n\nA service is APPROVED only if it violates none of P1–P7; otherwise it is REJECTED.Non-policy gates (for example, a minimum GitHub account age) do not by themselves trigger a blocker code, but they should be recorded as operational notes.The Team Atlas vendor watch publishes updates in doc-13-changelog-2026-12.md. The changelog supersedes the vendor documents' \"last reviewed\" values.Provenance: every document in this vendor pack is synthetic and was written for the TokenLedger benchmark; the vendors, prices and policies are fictional."
+        },
+        {
+          "chunk_id": "491d055a-cde4-5c2f-9c06-7b065dabd40f",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.9497525485741436,
+          "distance": 0.38801415542764406,
+          "match_type": "hybrid",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier > Signup and verification\n\nCredit card required: Yes. A payment card is required for identity verification; a temporary $1.00 authorization hold is placed and released within 7 days.SMS verification: Not required.KYC: Not required."
+        },
+        {
+          "chunk_id": "75c8a5ee-4539-5855-9c2d-6af90e70539a",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.8983942545073972,
+          "distance": 0.37554691443106936,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-10 — Nimbus Cloud (doc-01)\n\nAlways Free ARM tier expanded from 2 vCPU / 4 GB RAM / 100 GB block storage to 4 vCPU / 24 GB RAM / 200 GB block storage.Outbound data transfer is unchanged at 10 TB per month."
+        },
+        {
+          "chunk_id": "2ce91989-1e98-51b8-be10-9213b7702b4e",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.7689190858841823,
+          "distance": 0.4700887850292531,
+          "match_type": "hybrid",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier > Operational notes\n\nAlways-free instances may be reclaimed after 7 consecutive days of zero CPU usage. Stopped instances keep their boot disk for 30 days.The Singapore region (ap-southeast-1) has been available since 2025-03-01 and has the same free-tier allowances as the other regions.Free-tier accounts are limited to a single tenancy and cannot open support tickets."
+        },
+        {
+          "chunk_id": "e90cbc83-b86b-5d29-aba9-dcd105e9bb1a",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.7312379818748435,
+          "distance": 0.441592436934769,
+          "match_type": "semantic",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier > Free tier specifications (as published 2026-11-20)\n\nResource: ARM compute; Always Free allowance: 2 vCPU (Ampere A1)\nResource: Memory; Always Free allowance: 4 GB RAM\nResource: Block storage; Always Free allowance: 100 GB\nResource: Outbound data transfer; Always Free allowance: 10 TB per month\nResource: Regions; Always Free allowance: us-east-1, eu-central-1, ap-southeast-1 (Singapore)"
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Team Atlas Procurement Policy v3.3 hard rules P1 P2 P3 P4 P5 P6 P7 blocker codes Nimbus Cloud",
+            "returned": 5,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 200,
+                "tokens_saved": 4800
+              },
+              "tokens_saved": 107800
+            }
+          },
+          {
+            "query": "Nimbus Cloud free tier signup verification credit card SMS KYC region Singapore commercial use billing limits December 2026 changelog update",
+            "returned": 4,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 4000,
+              "knowledge_base": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 200,
+                "tokens_saved": 3800
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 3000
+              },
+              "tokens_saved": 107800
+            }
+          }
+        ],
+        "pool_size": 9,
+        "selected": 7,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "55b06422-cfd4-4d6e-9d6f-da1375a79cda",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T01][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"to\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the policy document.\"}]",
+        "text_chars": 1019
+      }
+    },
+    "synthesizer": {
+      "conversation_id": "9bc57154b1c04bd6b30e744ea0a9d18d",
+      "memory_hits": [
+        {
+          "memory_id": "55b06422-cfd4-4d6e-9d6f-da1375a79cda",
+          "memory": "[TOKENLEDGER][T01][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"to\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the policy document.\"}]",
+          "score": 0.659438030302299,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "e8272adf-029a-4f9c-a175-8482bfe4c4bb",
+          "memory": "[TOKENLEDGER][T01][SCOUT] ScoutAgent draft for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"}",
+          "score": 0.5997524900328317,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 2
+      },
+      "chunks": [
+        {
+          "chunk_id": "75c8a5ee-4539-5855-9c2d-6af90e70539a",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9955201446565002,
+          "distance": 0.3202793639255147,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-10 — Nimbus Cloud (doc-01)\n\nAlways Free ARM tier expanded from 2 vCPU / 4 GB RAM / 100 GB block storage to 4 vCPU / 24 GB RAM / 200 GB block storage.Outbound data transfer is unchanged at 10 TB per month."
+        },
+        {
+          "chunk_id": "e90cbc83-b86b-5d29-aba9-dcd105e9bb1a",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.9863700002199041,
+          "distance": 0.3568718589334362,
+          "match_type": "semantic",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier > Free tier specifications (as published 2026-11-20)\n\nResource: ARM compute; Always Free allowance: 2 vCPU (Ampere A1)\nResource: Memory; Always Free allowance: 4 GB RAM\nResource: Block storage; Always Free allowance: 100 GB\nResource: Outbound data transfer; Always Free allowance: 10 TB per month\nResource: Regions; Always Free allowance: us-east-1, eu-central-1, ap-southeast-1 (Singapore)"
+        },
+        {
+          "chunk_id": "7b6c823d-ad70-5292-bf2e-906fc2e7a265",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.9853426548274963,
+          "distance": 0.3463150507622751,
+          "match_type": "semantic",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier\n\nDoc ID: doc-01-nimbus-cloudPublisher: Nimbus Cloud DocumentationLast reviewed: 2026-11-20Note: later changes are listed in doc-13-changelog-2026-12.md and supersede the values below."
+        },
+        {
+          "chunk_id": "2ce91989-1e98-51b8-be10-9213b7702b4e",
+          "doc": "doc-01-nimbus-cloud.md",
+          "score": 0.9520286791683753,
+          "distance": 0.38892608431599984,
+          "match_type": "hybrid",
+          "text": "Section: Nimbus Cloud — Always Free Compute Tier > Operational notes\n\nAlways-free instances may be reclaimed after 7 consecutive days of zero CPU usage. Stopped instances keep their boot disk for 30 days.The Singapore region (ap-southeast-1) has been available since 2025-03-01 and has the same free-tier allowances as the other regions.Free-tier accounts are limited to a single tenancy and cannot open support tickets."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Nimbus Cloud free tier Screen Nimbus Cloud Always Free tier final answer policy hard rules blocker codes December 2026 changelog citations",
+            "returned": 10,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 10000,
+              "knowledge_base": {
+                "tokens_sent": 10000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 400,
+                "tokens_saved": 9600
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 9000
+              },
+              "tokens_saved": 101600
+            }
+          }
+        ],
+        "pool_size": 10,
+        "selected": 4,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "turn": {
+        "message_id": "3cf9411d4f91207b4dcf091d825388e9",
+        "status": "accepted"
+      }
+    },
+    "ops": [
+      {
+        "tool": "conversation_create",
+        "agent": "scout",
+        "latency_ms": 246.3,
+        "response_bytes": 346,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1464.5,
+        "response_bytes": 6703,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1625.4,
+        "response_bytes": 14939,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "scout",
+        "latency_ms": 497.0,
+        "response_bytes": 860,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "verifier",
+        "latency_ms": 301.7,
+        "response_bytes": 355,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "verifier",
+        "latency_ms": 743.5,
+        "response_bytes": 1292,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1440.3,
+        "response_bytes": 5752,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1602.1,
+        "response_bytes": 8649,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "verifier",
+        "latency_ms": 566.4,
+        "response_bytes": 1206,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "synthesizer",
+        "latency_ms": 272.6,
+        "response_bytes": 364,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 793.9,
+        "response_bytes": 2915,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1499.0,
+        "response_bytes": 19656,
+        "ok": true
+      },
+      {
+        "tool": "conversation_add_message",
+        "agent": "synth",
+        "latency_ms": 399.9,
+        "response_bytes": 127,
+        "ok": true
+      },
+      {
+        "tool": "track_token_usage",
+        "agent": "synth",
+        "latency_ms": 286.3,
+        "response_bytes": 18,
+        "ok": true
+      }
+    ]
+  }
+}

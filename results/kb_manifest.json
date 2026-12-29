@@ -1,0 +1,548 @@
+[
+  {
+    "filename": "doc-01-nimbus-cloud.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/1b86946b07523539e29a065525aae2e052eb3bcb2d102381b9ba427b63fcb8fc/doc-01-nimbus-cloud.md",
+    "already_uploaded": false,
+    "sha256": "1b86946b07523539e29a065525aae2e052eb3bcb2d102381b9ba427b63fcb8fc",
+    "size": 2552,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-02-aether-llm.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/dbc0fa43c816e1ce19f86ac428c75155f88a23c785aa66ed2335832555cac08a/doc-02-aether-llm.md",
+    "already_uploaded": false,
+    "sha256": "dbc0fa43c816e1ce19f86ac428c75155f88a23c785aa66ed2335832555cac08a",
+    "size": 2272,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-03-cloudsprint-sandboxes.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/2d809a16704099dbdebf80940db953b1cc19fd7d4b2c467c910bdc9cef2879ca/doc-03-cloudsprint-sandboxes.md",
+    "already_uploaded": false,
+    "sha256": "2d809a16704099dbdebf80940db953b1cc19fd7d4b2c467c910bdc9cef2879ca",
+    "size": 1892,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-04-bountyboard.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/6fb1ec6986cd74403219eafc9d447fc95e0432ff0a10b415eb899d76a4c3e03f/doc-04-bountyboard.md",
+    "already_uploaded": false,
+    "sha256": "6fb1ec6986cd74403219eafc9d447fc95e0432ff0a10b415eb899d76a4c3e03f",
+    "size": 2043,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-05-orbital-gpu.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/fcac6857dc28c933237f7204724ccfe34531d5f161c83bd38b4918abab68eb0a/doc-05-orbital-gpu.md",
+    "already_uploaded": false,
+    "sha256": "fcac6857dc28c933237f7204724ccfe34531d5f161c83bd38b4918abab68eb0a",
+    "size": 2042,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-06-prisa-analytics.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/42c8667954af77d2fa7cca01a3e9e4b5ef98250c50057b6f9bf95899bf2f34b9/doc-06-prisa-analytics.md",
+    "already_uploaded": false,
+    "sha256": "42c8667954af77d2fa7cca01a3e9e4b5ef98250c50057b6f9bf95899bf2f34b9",
+    "size": 1786,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-07-vanta-compute.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/29c65e850e1ad16d0fce38c9d598808231de676ce264ff8b0ff8ef25f7093d16/doc-07-vanta-compute.md",
+    "already_uploaded": false,
+    "sha256": "29c65e850e1ad16d0fce38c9d598808231de676ce264ff8b0ff8ef25f7093d16",
+    "size": 1595,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-08-kite-messaging.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/1e0ce51f862023f249aac4e600085efacc958b397d209b3f665951e69bbc615f/doc-08-kite-messaging.md",
+    "already_uploaded": false,
+    "sha256": "1e0ce51f862023f249aac4e600085efacc958b397d209b3f665951e69bbc615f",
+    "size": 1258,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-09-honeydew-data.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/5fd5dcde40d251d6e8232dac0342618d88f38312340725fc8db3b781dce1f8ed/doc-09-honeydew-data.md",
+    "already_uploaded": false,
+    "sha256": "5fd5dcde40d251d6e8232dac0342618d88f38312340725fc8db3b781dce1f8ed",
+    "size": 1255,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-10-northstar-sandbox.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/4cfd63de0bb6cbb3b534d051f8428a9bac1904c90aa7256958161ae52b9b363c/doc-10-northstar-sandbox.md",
+    "already_uploaded": false,
+    "sha256": "4cfd63de0bb6cbb3b534d051f8428a9bac1904c90aa7256958161ae52b9b363c",
+    "size": 1164,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-11-quartz-vector.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/440756653e69b5f1469226d710b4f6d59cb163ebb019a670745e86a4dd6f85b6/doc-11-quartz-vector.md",
+    "already_uploaded": false,
+    "sha256": "440756653e69b5f1469226d710b4f6d59cb163ebb019a670745e86a4dd6f85b6",
+    "size": 1082,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-12-fathom-audio.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/5b1c933fc6bb0c2010d4b76fca71e4a66142a8ad4b07dbeb02fd5109064baeeb/doc-12-fathom-audio.md",
+    "already_uploaded": false,
+    "sha256": "5b1c933fc6bb0c2010d4b76fca71e4a66142a8ad4b07dbeb02fd5109064baeeb",
+    "size": 1384,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-13-changelog-2026-12.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/7a856c602e23f8d30c38ce7987946159973d6846eaaf0eebe572680901630cb2/doc-13-changelog-2026-12.md",
+    "already_uploaded": false,
+    "sha256": "7a856c602e23f8d30c38ce7987946159973d6846eaaf0eebe572680901630cb2",
+    "size": 1872,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-14-atlas-procurement-policy.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/6c43b786f9afffffa4360c37e99f16e93812414c87dd3d75fa0814dd713acf34/doc-14-atlas-procurement-policy.md",
+    "already_uploaded": false,
+    "sha256": "6c43b786f9afffffa4360c37e99f16e93812414c87dd3d75fa0814dd713acf34",
+    "size": 2752,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-15-postmarker-email.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/5d085b2a54f06593f974eb2e04541b8caf2b882988367a20499bc609a0cd447d/doc-15-postmarker-email.md",
+    "already_uploaded": false,
+    "sha256": "5d085b2a54f06593f974eb2e04541b8caf2b882988367a20499bc609a0cd447d",
+    "size": 2015,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-16-queuebee.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/30c516886a23975aa5e9161a090d142208c676059b3d394c799487895248ea57/doc-16-queuebee.md",
+    "already_uploaded": false,
+    "sha256": "30c516886a23975aa5e9161a090d142208c676059b3d394c799487895248ea57",
+    "size": 1943,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-17-forgeci.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/d261134837c96cf26afa06ed29e63457e49aa5733a905b2233571018e6a1cce0/doc-17-forgeci.md",
+    "already_uploaded": false,
+    "sha256": "d261134837c96cf26afa06ed29e63457e49aa5733a905b2233571018e6a1cce0",
+    "size": 1932,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-18-binbucket.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/5e3b6e44a36ae90cfdeccc2569b34c84de82eb14beafa619bc154d03d2863ca0/doc-18-binbucket.md",
+    "already_uploaded": false,
+    "sha256": "5e3b6e44a36ae90cfdeccc2569b34c84de82eb14beafa619bc154d03d2863ca0",
+    "size": 1972,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-19-tickcron.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/c5871349ff726e7a4f46bc39bd8457ad7ce86f37295999df6383903f61adbb90/doc-19-tickcron.md",
+    "already_uploaded": false,
+    "sha256": "c5871349ff726e7a4f46bc39bd8457ad7ce86f37295999df6383903f61adbb90",
+    "size": 1885,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-20-formpress.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/f7d7f8ed9f47a4dc68f185a2dc230f21f2c55521ecb2d158af764c4160679d18/doc-20-formpress.md",
+    "already_uploaded": false,
+    "sha256": "f7d7f8ed9f47a4dc68f185a2dc230f21f2c55521ecb2d158af764c4160679d18",
+    "size": 1966,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-21-lumenfind.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/0e993f2d66ab685ce933dc53ba580be1c3752b5dfaea4eac17ee54c0deffc4e5/doc-21-lumenfind.md",
+    "already_uploaded": false,
+    "sha256": "0e993f2d66ab685ce933dc53ba580be1c3752b5dfaea4eac17ee54c0deffc4e5",
+    "size": 1919,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-22-fastcache.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/bf43abad9ae010f6d81c78c3b71cd58aae20e43a94a0d76f050fed5e1d2d6bcb/doc-22-fastcache.md",
+    "already_uploaded": false,
+    "sha256": "bf43abad9ae010f6d81c78c3b71cd58aae20e43a94a0d76f050fed5e1d2d6bcb",
+    "size": 1950,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-23-drainlog.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/763388456359a0538ca73bdcf7da4cde5b3ef08a45b72a4fb3376f96984cbdd9/doc-23-drainlog.md",
+    "already_uploaded": false,
+    "sha256": "763388456359a0538ca73bdcf7da4cde5b3ef08a45b72a4fb3376f96984cbdd9",
+    "size": 1891,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-24-edgeglide.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/aedbdc8ca2530fed80dc355db7ae5de144a2b0bf9774aeaf49982f90b01f9fb6/doc-24-edgeglide.md",
+    "already_uploaded": false,
+    "sha256": "aedbdc8ca2530fed80dc355db7ae5de144a2b0bf9774aeaf49982f90b01f9fb6",
+    "size": 1920,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-25-nameshield.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/956ae928c8d428f97b1be856385847f354a2a87500c6784bf776a49671ef4e6c/doc-25-nameshield.md",
+    "already_uploaded": false,
+    "sha256": "956ae928c8d428f97b1be856385847f354a2a87500c6784bf776a49671ef4e6c",
+    "size": 1913,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-26-flagpole.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/eeedf886b2e42d46287a9710051861d3e0e84b6b835d84582f669fdbc2b7af1d/doc-26-flagpole.md",
+    "already_uploaded": false,
+    "sha256": "eeedf886b2e42d46287a9710051861d3e0e84b6b835d84582f669fdbc2b7af1d",
+    "size": 1895,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-27-statuslane.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/9ab0d9b1302cd7a64d206e82a0ecdb50bbb878055479cba4b4fd8a09b92b8111/doc-27-statuslane.md",
+    "already_uploaded": false,
+    "sha256": "9ab0d9b1302cd7a64d206e82a0ecdb50bbb878055479cba4b4fd8a09b92b8111",
+    "size": 1940,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-28-errortrace.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/7675bed031474ba632a98cd4355d68ca9cbda2e69f3d527a5aaa167235fe2709/doc-28-errortrace.md",
+    "already_uploaded": false,
+    "sha256": "7675bed031474ba632a98cd4355d68ca9cbda2e69f3d527a5aaa167235fe2709",
+    "size": 1909,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-29-pulsewatch.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/3bedc187f6a5a4dab2bcf5d3e7b974ffa555e3ce8e2729aa5e049761e2cbb3ef/doc-29-pulsewatch.md",
+    "already_uploaded": false,
+    "sha256": "3bedc187f6a5a4dab2bcf5d3e7b974ffa555e3ce8e2729aa5e049761e2cbb3ef",
+    "size": 1901,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-30-inkform-pdf.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/62a07b8d862c9e4847b3d05bd745c3056825a53175bea2676036d59d79ada175/doc-30-inkform-pdf.md",
+    "already_uploaded": false,
+    "sha256": "62a07b8d862c9e4847b3d05bd745c3056825a53175bea2676036d59d79ada175",
+    "size": 1877,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-31-scanwise.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/586253321abbad4ee68582c74d9befd577d061cc42827c4b4ffa37c62f6d14e5/doc-31-scanwise.md",
+    "already_uploaded": false,
+    "sha256": "586253321abbad4ee68582c74d9befd577d061cc42827c4b4ffa37c62f6d14e5",
+    "size": 1848,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-32-voicebox-stt.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/4261a7da16da31acfb873b82713089342f7f57fe9d78f4bc5403557313989509/doc-32-voicebox-stt.md",
+    "already_uploaded": false,
+    "sha256": "4261a7da16da31acfb873b82713089342f7f57fe9d78f4bc5403557313989509",
+    "size": 1983,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-33-pixelfarm.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/40a2893fabbef730bf1af0361c5b487b23445e5c3b59bcb6980d9e338327ed60/doc-33-pixelfarm.md",
+    "already_uploaded": false,
+    "sha256": "40a2893fabbef730bf1af0361c5b487b23445e5c3b59bcb6980d9e338327ed60",
+    "size": 1906,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-34-geoquest.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/d27c73ebad1f125665df05f9e128f58a99c71f284bb4e1344f67cbf78f067811/doc-34-geoquest.md",
+    "already_uploaded": false,
+    "sha256": "d27c73ebad1f125665df05f9e128f58a99c71f284bb4e1344f67cbf78f067811",
+    "size": 1932,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-35-paybox-sandbox.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/2c6394e3d097232ef831f061066786cd4dfdbc324c6c570551f5f7a5caf8a22f/doc-35-paybox-sandbox.md",
+    "already_uploaded": false,
+    "sha256": "2c6394e3d097232ef831f061066786cd4dfdbc324c6c570551f5f7a5caf8a22f",
+    "size": 1972,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-36-gatepost.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/b221c38efabe299d25e60303b495e68fcb3c9ad6f3267654a135b271f6592dd1/doc-36-gatepost.md",
+    "already_uploaded": false,
+    "sha256": "b221c38efabe299d25e60303b495e68fcb3c9ad6f3267654a135b271f6592dd1",
+    "size": 1925,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-37-hookline.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/962062107027798f4447afd460ee85962413ef9a7bc095d66dbb10c6d2216d78/doc-37-hookline.md",
+    "already_uploaded": false,
+    "sha256": "962062107027798f4447afd460ee85962413ef9a7bc095d66dbb10c6d2216d78",
+    "size": 1932,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-38-brickhouse.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/52c476cccb2fbab7d4c85d5abc777c28033138d108db55f6913785d205640332/doc-38-brickhouse.md",
+    "already_uploaded": false,
+    "sha256": "52c476cccb2fbab7d4c85d5abc777c28033138d108db55f6913785d205640332",
+    "size": 1918,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-39-flowline-etl.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/49624b53a0dd39dde3f7aeeac82bdad6f8eacffd32bc1ce594a15259faddfc6d/doc-39-flowline-etl.md",
+    "already_uploaded": false,
+    "sha256": "49624b53a0dd39dde3f7aeeac82bdad6f8eacffd32bc1ce594a15259faddfc6d",
+    "size": 1932,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-40-notepad-run.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/09ab3d8a1a1e929d9df3118b1db6d6ff1ee51197a0dc147adf40e0d1c5bbad28/doc-40-notepad-run.md",
+    "already_uploaded": false,
+    "sha256": "09ab3d8a1a1e929d9df3118b1db6d6ff1ee51197a0dc147adf40e0d1c5bbad28",
+    "size": 1908,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-41-keykeep.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/ab524cff8817ab424209479e068b3a23afe0f4d35a8d6f43e69f9d30333a717c/doc-41-keykeep.md",
+    "already_uploaded": false,
+    "sha256": "ab524cff8817ab424209479e068b3a23afe0f4d35a8d6f43e69f9d30333a717c",
+    "size": 1860,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  },
+  {
+    "filename": "doc-42-repo-vault.md",
+    "key": "73d408d5-4ee9-482e-8da9-7f886bf2bbd7/8d0890af-b5c2-4fde-939e-8502f475dd1b/9a477f35d82de46b6703c1207ed0cc70a46e07d9b336c2683269b7500b37e2e9/doc-42-repo-vault.md",
+    "already_uploaded": false,
+    "sha256": "9a477f35d82de46b6703c1207ed0cc70a46e07d9b336c2683269b7500b37e2e9",
+    "size": 1902,
+    "s3_status": 204,
+    "state": "completed",
+    "status_payload": {
+      "state": "completed",
+      "message": "The file is indexed and searchable."
+    }
+  }
+]

@@ -1,0 +1,163 @@
+{
+  "unit": "scale:3x:baseline:T07",
+  "task_id": "T07",
+  "arm": "baseline",
+  "scale": "3x",
+  "corpus_docs": 42,
+  "corpus_chars": 80108,
+  "corpus_sha256": "6e1dffdb03bcae0190a8cf3cd48927293d84473766341d472d97652518e1eb36",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 20262,
+      "output_tokens": 191,
+      "total_tokens": 20453,
+      "latency_ms": 1812.1,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T07",
+        "service": "Prisa Analytics",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "free_events_per_month": 100000,
+          "retention_days": 90,
+          "rejected_events_per_month": 50000,
+          "overage_billed": false,
+          "csv_export_included": false
+        },
+        "citations": [
+          "doc-06-prisa-analytics.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Prisa Analytics' free plan requires no card, SMS, or KYC, is available globally including Singapore, allows commercial use, and is hard-capped at 100,000 events per month with overage never billed, so no P1–P7 blocker applies. The December changelog extends free-plan retention to 90 days, and CSV export remains paid-only."
+      },
+      "raw_text": "{\"task_id\":\"T07\",\"service\":\"Prisa Analytics\",\"verdict\":\"APPROVED\",\"blockers\":[],\"facts\":{\"free_events_per_month\":100000,\"retention_days\":90,\"rejected_events_per_month\":50000,\"overage_billed\":false,\"csv_export_included\":false},\"citations\":[\"doc-06-prisa-analytics.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Prisa Analytics' free plan requires no card, SMS, or KYC, is available globally including Singapore, allows commercial use, and is hard-capped at 100,000 events per month with overage never billed, so no P1–P7 blocker applies. The December changelog extends free-plan retention to 90 days, and CSV export remains paid-only.\"}",
+      "prompt_chars": 81872,
+      "prompt_tokens_est": 20468,
+      "attempts": [],
+      "user_prompt_chars": 81079
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 20747,
+      "output_tokens": 197,
+      "total_tokens": 20944,
+      "latency_ms": 1655.1,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T07",
+        "service": "Prisa Analytics",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "free_events_per_month": 100000,
+          "retention_days": 90,
+          "rejected_events_per_month": 50000,
+          "overage_billed": false,
+          "csv_export_included": false
+        },
+        "citations": [
+          "doc-06-prisa-analytics.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Prisa Analytics' free plan requires no card, SMS, or KYC, is globally available including Singapore, allows commercial use, and is hard-capped at 100,000 events per month with overage never billed, so no P1–P7 blocker applies. The December changelog extends free-plan retention to 90 days, and CSV export remains paid-only.",
+        "corrections": []
+      },
+      "raw_text": "{\"task_id\":\"T07\",\"service\":\"Prisa Analytics\",\"verdict\":\"APPROVED\",\"blockers\":[],\"facts\":{\"free_events_per_month\":100000,\"retention_days\":90,\"rejected_events_per_month\":50000,\"overage_billed\":false,\"csv_export_included\":false},\"citations\":[\"doc-06-prisa-analytics.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Prisa Analytics' free plan requires no card, SMS, or KYC, is globally available including Singapore, allows commercial use, and is hard-capped at 100,000 events per month with overage never billed, so no P1–P7 blocker applies. The December changelog extends free-plan retention to 90 days, and CSV export remains paid-only.\",\"corrections\":[]}",
+      "prompt_chars": 83601,
+      "prompt_tokens_est": 20900,
+      "attempts": [],
+      "user_prompt_chars": 81874
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 20622,
+      "output_tokens": 191,
+      "total_tokens": 20813,
+      "latency_ms": 2050.3,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T07",
+        "service": "Prisa Analytics",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "free_events_per_month": 100000,
+          "retention_days": 90,
+          "rejected_events_per_month": 50000,
+          "overage_billed": false,
+          "csv_export_included": false
+        },
+        "citations": [
+          "doc-06-prisa-analytics.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Prisa Analytics' free plan requires no card, SMS, or KYC, is globally available including Singapore, allows commercial use, and is hard-capped at 100,000 events per month with overage never billed, so no P1–P7 blocker applies. The December changelog extends free-plan retention to 90 days, and CSV export remains paid-only."
+      },
+      "raw_text": "{\"task_id\":\"T07\",\"service\":\"Prisa Analytics\",\"verdict\":\"APPROVED\",\"blockers\":[],\"facts\":{\"free_events_per_month\":100000,\"retention_days\":90,\"rejected_events_per_month\":50000,\"overage_billed\":false,\"csv_export_included\":false},\"citations\":[\"doc-06-prisa-analytics.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Prisa Analytics' free plan requires no card, SMS, or KYC, is globally available including Singapore, allows commercial use, and is hard-capped at 100,000 events per month with overage never billed, so no P1–P7 blocker applies. The December changelog extends free-plan retention to 90 days, and CSV export remains paid-only.\"}",
+      "prompt_chars": 83122,
+      "prompt_tokens_est": 20780,
+      "attempts": [],
+      "user_prompt_chars": 82571
+    }
+  ],
+  "final_answer": {
+    "task_id": "T07",
+    "service": "Prisa Analytics",
+    "verdict": "APPROVED",
+    "blockers": [],
+    "facts": {
+      "free_events_per_month": 100000,
+      "retention_days": 90,
+      "rejected_events_per_month": 50000,
+      "overage_billed": false,
+      "csv_export_included": false
+    },
+    "citations": [
+      "doc-06-prisa-analytics.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Prisa Analytics' free plan requires no card, SMS, or KYC, is globally available including Singapore, allows commercial use, and is hard-capped at 100,000 events per month with overage never billed, so no P1–P7 blocker applies. The December changelog extends free-plan retention to 90 days, and CSV export remains paid-only."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 61631,
+    "output_tokens": 579,
+    "total_tokens": 62210,
+    "latency_ms": 5517.5,
+    "meko_metered_calls": 0,
+    "meko_calls": 0,
+    "meko_overhead_ms": 0.0,
+    "meko_response_bytes": 0
+  },
+  "meko": null
+}

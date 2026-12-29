@@ -1,0 +1,642 @@
+{
+  "unit": "main:1x:meko:T03",
+  "task_id": "T03",
+  "arm": "meko",
+  "scale": "1x",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 861,
+      "output_tokens": 180,
+      "total_tokens": 1041,
+      "latency_ms": 1007.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T03",
+        "service": "Fathom Audio",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "monthly_chars": 200000,
+          "commercial_allowed": true,
+          "attribution_required": "Fathom Audio",
+          "requests_per_second": 0
+        },
+        "citations": [
+          "doc-13-changelog-2026-12.md",
+          "doc-12-fathom-audio.md"
+        ],
+        "rationale": "The 2026-12-18 changelog raises the free-tier quota to 200,000 characters per month and permits commercial use with attribution to \"Fathom Audio\". Signup is email-only with no credit card, SMS, or KYC, so no policy blockers apply."
+      },
+      "raw_text": "{\n \"task_id\": \"T03\",\n \"service\": \"Fathom Audio\",\n \"verdict\": \"APPROVED\",\n \"blockers\": [],\n \"facts\": {\n  \"monthly_chars\": 200000,\n  \"commercial_allowed\": true,\n  \"attribution_required\": \"Fathom Audio\",\n  \"requests_per_second\": 0\n },\n \"citations\": [\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-12-fathom-audio.md\"\n ],\n \"rationale\": \"The 2026-12-18 changelog raises the free-tier quota to 200,000 characters per month and permits commercial use with attribution to \\\"Fathom Audio\\\". Signup is email-only with no credit card, SMS, or KYC, so no policy blockers apply.\"\n}",
+      "prompt_chars": 3158,
+      "prompt_tokens_est": 790,
+      "attempts": [],
+      "user_prompt_chars": 2365
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2403,
+      "output_tokens": 370,
+      "total_tokens": 2773,
+      "latency_ms": 1886.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T03",
+        "service": "Fathom Audio",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "monthly_chars": 200000,
+          "commercial_allowed": true,
+          "attribution_required": "Fathom Audio",
+          "requests_per_second": 3
+        },
+        "citations": [
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "The December 2026 changelog raises the free quota to 200,000 characters per month and permits commercial use with attribution to \"Fathom Audio\". The free tier is hard-capped at 3 requests per second, and no P1-P7 violation is evidenced.",
+        "corrections": [
+          {
+            "field": "facts.requests_per_second",
+            "from": 0,
+            "to": 3,
+            "reason": "Vendor doc states 3 requests per second; changelog does not change it."
+          },
+          {
+            "field": "citations",
+            "from": [
+              "doc-13-changelog-2026-12.md",
+              "doc-12-fathom-audio.md"
+            ],
+            "to": [
+              "doc-12-fathom-audio.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing the procurement policy document."
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T03\",\n  \"service\": \"Fathom Audio\",\n  \"verdict\": \"APPROVED\",\n  \"blockers\": [],\n  \"facts\": {\n    \"monthly_chars\": 200000,\n    \"commercial_allowed\": true,\n    \"attribution_required\": \"Fathom Audio\",\n    \"requests_per_second\": 3\n  },\n  \"citations\": [\n    \"doc-12-fathom-audio.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"The December 2026 changelog raises the free quota to 200,000 characters per month and permits commercial use with attribution to \\\"Fathom Audio\\\". The free tier is hard-capped at 3 requests per second, and no P1-P7 violation is evidenced.\",\n  \"corrections\": [\n    {\n      \"field\": \"facts.requests_per_second\",\n      \"from\": 0,\n      \"to\": 3,\n      \"reason\": \"Vendor doc states 3 requests per second; changelog does not change it.\"\n    },\n    {\n      \"field\": \"citations\",\n      \"from\": [\n        \"doc-13-changelog-2026-12.md\",\n        \"doc-12-fathom-audio.md\"\n      ],\n      \"to\": [\n        \"doc-12-fathom-audio.md\",\n        \"doc-13-changelog-2026-12.md\",\n        \"doc-14-atlas-procurement-policy.md\"\n      ],\n      \"reason\": \"Policy requires citing the procurement policy document.\"\n    }\n  ]\n}",
+      "prompt_chars": 8619,
+      "prompt_tokens_est": 2155,
+      "attempts": [],
+      "user_prompt_chars": 6892
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1766,
+      "output_tokens": 192,
+      "total_tokens": 1958,
+      "latency_ms": 873.9,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T03",
+        "service": "Fathom Audio",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "monthly_chars": 200000,
+          "commercial_allowed": true,
+          "attribution_required": "Fathom Audio",
+          "requests_per_second": 3
+        },
+        "citations": [
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "The December 2026 changelog raises the free quota to 200,000 characters per month and permits commercial use with attribution to \"Fathom Audio\". The free tier is hard-capped at 3 requests per second, and no P1-P7 violation is evidenced."
+      },
+      "raw_text": "{\n \"task_id\": \"T03\",\n \"service\": \"Fathom Audio\",\n \"verdict\": \"APPROVED\",\n \"blockers\": [],\n \"facts\": {\n  \"monthly_chars\": 200000,\n  \"commercial_allowed\": true,\n  \"attribution_required\": \"Fathom Audio\",\n  \"requests_per_second\": 3\n },\n \"citations\": [\n  \"doc-12-fathom-audio.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"The December 2026 changelog raises the free quota to 200,000 characters per month and permits commercial use with attribution to \\\"Fathom Audio\\\". The free tier is hard-capped at 3 requests per second, and no P1-P7 violation is evidenced.\"\n}",
+      "prompt_chars": 5869,
+      "prompt_tokens_est": 1467,
+      "attempts": [],
+      "user_prompt_chars": 5318
+    }
+  ],
+  "final_answer": {
+    "task_id": "T03",
+    "service": "Fathom Audio",
+    "verdict": "APPROVED",
+    "blockers": [],
+    "facts": {
+      "monthly_chars": 200000,
+      "commercial_allowed": true,
+      "attribution_required": "Fathom Audio",
+      "requests_per_second": 3
+    },
+    "citations": [
+      "doc-12-fathom-audio.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "The December 2026 changelog raises the free quota to 200,000 characters per month and permits commercial use with attribution to \"Fathom Audio\". The free tier is hard-capped at 3 requests per second, and no P1-P7 violation is evidenced."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 5030,
+    "output_tokens": 742,
+    "total_tokens": 5772,
+    "latency_ms": 3767.3,
+    "meko_metered_calls": 10,
+    "meko_calls": 14,
+    "meko_overhead_ms": 14852.2,
+    "meko_response_bytes": 78567
+  },
+  "meko": {
+    "scout": {
+      "conversation_id": "7baab59f3da64ae28f9b86393e116f2d",
+      "chunks": [
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.996983103478332,
+          "distance": 0.23052830271026847,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        },
+        {
+          "chunk_id": "63b73e6b-463d-5d53-9779-24e96414d3cd",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.9228695919758432,
+          "distance": 0.371624512955538,
+          "match_type": "hybrid",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Limits and billing\n\nFree tier is hard-capped at 100,000 characters per month; requests beyond the cap return HTTP 429."
+        },
+        {
+          "chunk_id": "5138a157-009b-599a-a167-fb3f43f19465",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.9060645628277665,
+          "distance": 0.4016939573076075,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Commercial use\n\nNot allowed on the free tier (personal and evaluation use only). Commercial use requires the Standard plan ($18/month, 500,000 characters per month)."
+        },
+        {
+          "chunk_id": "c3b48900-fc91-58e9-9ff4-2fa17b9a9f0b",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.8575851772194966,
+          "distance": 0.25194814753566097,
+          "match_type": "hybrid",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Signup and verification\n\nEmail only; no credit card; no SMS; no KYC."
+        },
+        {
+          "chunk_id": "1157f848-e021-5552-9c2f-f4333c116bf5",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.7436109944201972,
+          "distance": 0.4286802900768226,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Signup and verification\n\nCredit card required: No.SMS verification: Not required.KYC: Not required — email verification only."
+        },
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.6018127714468063,
+          "distance": 0.43674516100387806,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Fathom Audio free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 7,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 7000,
+              "knowledge_base": {
+                "tokens_sent": 7000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 1200,
+                "tokens_saved": 5800
+              },
+              "tokens_saved": 104800
+            }
+          },
+          {
+            "query": "Fathom Audio free tier specifications limits quota credit billing auto-recharge hard cap December 2026 changelog update",
+            "returned": 4,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 4000,
+              "knowledge_base": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 1200,
+                "tokens_saved": 2800
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 3000
+              },
+              "tokens_saved": 106800
+            }
+          }
+        ],
+        "pool_size": 9,
+        "selected": 6,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "1556e19d-fa69-47e0-9513-6f62841b5ed5",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T03][SCOUT] ScoutAgent draft for Screen Fathom Audio free tier for commercial use: {\"task_id\": \"T03\", \"service\": \"Fathom Audio\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"monthly_chars\": 200000, \"commercial_allowed\": true, \"attribution_required\": \"Fathom Audio\", \"requests_per_second\": 0}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\"], \"rationale\": \"The 2026-12-18 changelog raises the free-tier quota to 200,000 characters per month and permits commercial use with attribution to \\\"Fathom Audio\\\". Signup is email-only with no credit card, SMS, or KYC, so no policy blockers apply.\"}",
+        "text_chars": 632
+      }
+    },
+    "verifier": {
+      "conversation_id": "f98982e173b3424aadecfd96cfdb328a",
+      "memory_hits": [
+        {
+          "memory_id": "1556e19d-fa69-47e0-9513-6f62841b5ed5",
+          "memory": "[TOKENLEDGER][T03][SCOUT] ScoutAgent draft for Screen Fathom Audio free tier for commercial use: {\"task_id\": \"T03\", \"service\": \"Fathom Audio\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"monthly_chars\": 200000, \"commercial_allowed\": true, \"attribution_required\": \"Fathom Audio\", \"requests_per_second\": 0}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\"], \"rationale\": \"The 2026-12-18 changelog raises the free-tier quota to 200,000 characters per month and permits commercial use with attribution to \\\"Fathom Audio\\\". Signup is email-only with no credit card, SMS, or KYC, so no policy blockers apply.\"}",
+          "score": 0.7947096213440394,
+          "metadata": {
+            "unit": "main:1x:meko:T03",
+            "task_id": "T03",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "07c226f9-e170-4aab-b9be-f9cfc36c30d8",
+          "memory": "[TOKENLEDGER][T02][SCOUT] ScoutAgent draft for Screen Aether LLM API free tier: {\"task_id\": \"T02\", \"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"daily_input_tokens\": 2000000, \"daily_output_tokens\": 1000000, \"rpm\": 20, \"context_window_tokens\": 0, \"singapore_supported\": true}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API's free tier requires no credit card, SMS, or KYC, supports Singapore, and is hard-capped with no auto-charge, so no policy blockers apply. Effective limits after changelog updates are 2,000,000 input and 1,000,000 output tokens per day and 20 RPM; the context window is not stated in the retrieved context.\"}",
+          "score": 0.570577917350187,
+          "metadata": {
+            "unit": "main:1x:meko:T02",
+            "task_id": "T02",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "e8272adf-029a-4f9c-a175-8482bfe4c4bb",
+          "memory": "[TOKENLEDGER][T01][SCOUT] ScoutAgent draft for Screen Nimbus Cloud Always Free tier: {\"task_id\": \"T01\", \"service\": \"Nimbus Cloud Always Free Compute Tier\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"arm_vcpu\": 4, \"ram_gb\": 24, \"block_storage_gb\": 200, \"egress_tb\": 10, \"singapore_region\": true}, \"citations\": [\"doc-01-nimbus-cloud.md\", \"doc-13-changelog-2026-12.md\"], \"rationale\": \"Nimbus Cloud requires a credit card for identity verification, which triggers the credit_card_required blocker. The December 2026 changelog updates the Always Free ARM tier to 4 vCPU, 24 GB RAM, and 200 GB block storage, with 10 TB outbound transfer and Singapore region availability.\"}",
+          "score": 0.5259322976656822,
+          "metadata": {
+            "unit": "main:1x:meko:T01",
+            "task_id": "T01",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 3
+      },
+      "chunks": [
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9985168058912377,
+          "distance": 0.31245471547462667,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "962adb66-8008-51f6-bb62-ada60d12cec1",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.995576864015285,
+          "distance": 0.37351491878507626,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > How the screening works\n\nRead the vendor's latest values (vendor document plus changelog).Check each hard rule P1–P7 against those values.Collect every blocker code that applies. If the list is empty the service is APPROVED; otherwise it is REJECTED.Record non-policy gates (for example, GitHub account age) as operational notes without a blocker code.Cite the vendor document, the changelog if a value was superseded, and this policy."
+        },
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9930408788247698,
+          "distance": 0.2958281307261943,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        },
+        {
+          "chunk_id": "bbf7deb4-6475-5084-95a6-27fb04d68234",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9921133526906298,
+          "distance": 0.3522324700675149,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Notes\n\nA service is APPROVED only if it violates none of P1–P7; otherwise it is REJECTED.Non-policy gates (for example, a minimum GitHub account age) do not by themselves trigger a blocker code, but they should be recorded as operational notes.The Team Atlas vendor watch publishes updates in doc-13-changelog-2026-12.md. The changelog supersedes the vendor documents' \"last reviewed\" values.Provenance: every document in this vendor pack is synthetic and was written for the TokenLedger benchmark; the vendors, prices and policies are fictional."
+        },
+        {
+          "chunk_id": "63b73e6b-463d-5d53-9779-24e96414d3cd",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.704088525972925,
+          "distance": 0.4402777463136822,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Limits and billing\n\nFree tier is hard-capped at 100,000 characters per month; requests beyond the cap return HTTP 429."
+        },
+        {
+          "chunk_id": "5138a157-009b-599a-a167-fb3f43f19465",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.6695822407131554,
+          "distance": 0.4550108473110672,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Commercial use\n\nNot allowed on the free tier (personal and evaluation use only). Commercial use requires the Standard plan ($18/month, 500,000 characters per month)."
+        },
+        {
+          "chunk_id": "c19ec99f-3216-5a8f-8935-2e4fff47d0d3",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.526666616360799,
+          "distance": 0.4725276913200589,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Free tier (as published 2026-11-08)\n\n100,000 characters per month.3 requests per second.12 standard voices.Generated audio files are stored for 24 hours."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Team Atlas Procurement Policy v3.3 hard rules P1 P2 P3 P4 P5 P6 P7 blocker codes Fathom Audio",
+            "returned": 5,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 1400,
+                "tokens_saved": 3600
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 4000
+              },
+              "tokens_saved": 105600
+            }
+          },
+          {
+            "query": "Fathom Audio free tier signup verification credit card SMS KYC region Singapore commercial use billing limits December 2026 changelog update",
+            "returned": 5,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 1400,
+                "tokens_saved": 3600
+              },
+              "tokens_saved": 106600
+            }
+          }
+        ],
+        "pool_size": 10,
+        "selected": 7,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "2f1be38e-b2e6-4468-b95c-f3e68ecd4529",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T03][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Fathom Audio free tier for commercial use: {\"task_id\": \"T03\", \"service\": \"Fathom Audio\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"monthly_chars\": 200000, \"commercial_allowed\": true, \"attribution_required\": \"Fathom Audio\", \"requests_per_second\": 3}, \"citations\": [\"doc-12-fathom-audio.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"The December 2026 changelog raises the free quota to 200,000 characters per month and permits commercial use with attribution to \\\"Fathom Audio\\\". The free tier is hard-capped at 3 requests per second, and no P1-P7 violation is evidenced.\"} CORRECTIONS: [{\"field\": \"facts.requests_per_second\", \"from\": 0, \"to\": 3, \"reason\": \"Vendor doc states 3 requests per second; changelog does not change it.\"}, {\"field\": \"citations\", \"from\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\"], \"to\": [\"doc-12-fathom-audio.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the procurement policy document.\"}]",
+        "text_chars": 1116
+      }
+    },
+    "synthesizer": {
+      "conversation_id": "20a6ac66f3ba425b8bd2e817ddcb9ce8",
+      "memory_hits": [
+        {
+          "memory_id": "1556e19d-fa69-47e0-9513-6f62841b5ed5",
+          "memory": "[TOKENLEDGER][T03][SCOUT] ScoutAgent draft for Screen Fathom Audio free tier for commercial use: {\"task_id\": \"T03\", \"service\": \"Fathom Audio\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"monthly_chars\": 200000, \"commercial_allowed\": true, \"attribution_required\": \"Fathom Audio\", \"requests_per_second\": 0}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\"], \"rationale\": \"The 2026-12-18 changelog raises the free-tier quota to 200,000 characters per month and permits commercial use with attribution to \\\"Fathom Audio\\\". Signup is email-only with no credit card, SMS, or KYC, so no policy blockers apply.\"}",
+          "score": 0.6408327037260669,
+          "metadata": {
+            "unit": "main:1x:meko:T03",
+            "task_id": "T03",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "2f1be38e-b2e6-4468-b95c-f3e68ecd4529",
+          "memory": "[TOKENLEDGER][T03][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Fathom Audio free tier for commercial use: {\"task_id\": \"T03\", \"service\": \"Fathom Audio\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"monthly_chars\": 200000, \"commercial_allowed\": true, \"attribution_required\": \"Fathom Audio\", \"requests_per_second\": 3}, \"citations\": [\"doc-12-fathom-audio.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"The December 2026 changelog raises the free quota to 200,000 characters per month and permits commercial use with attribution to \\\"Fathom Audio\\\". The free tier is hard-capped at 3 requests per second, and no P1-P7 violation is evidenced.\"} CORRECTIONS: [{\"field\": \"facts.requests_per_second\", \"from\": 0, \"to\": 3, \"reason\": \"Vendor doc states 3 requests per second; changelog does not change it.\"}, {\"field\": \"citations\", \"from\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\"], \"to\": [\"doc-12-fathom-audio.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing the procurement policy document.\"}]",
+          "score": 0.6380395301424668,
+          "metadata": {
+            "unit": "main:1x:meko:T03",
+            "task_id": "T03",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "b231f393-cc11-4f05-ac5a-226df7327226",
+          "memory": "[TOKENLEDGER][T02][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Aether LLM API free tier: {\"task_id\": \"T02\", \"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"daily_input_tokens\": 2000000, \"daily_output_tokens\": 1000000, \"rpm\": 20, \"context_window_tokens\": 128000, \"singapore_supported\": true}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API's free tier requires no card, SMS, or KYC, is usable from Singapore, and is hard-capped with no auto-charge, so no P1-P7 blockers apply. Effective limits after the December 2026 changelog are 2,000,000 input and 1,000,000 output tokens per day, 20 RPM, and a 128,000-token context window.\"} CORRECTIONS: [{\"field\": \"facts.context_window_tokens\", \"from\": 0, \"to\": 128000, \"reason\": \"Vendor doc states 128,000-token max context window\"}]",
+          "score": 0.44140198856096946,
+          "metadata": {
+            "unit": "main:1x:meko:T02",
+            "task_id": "T02",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "b8c71f3d-9753-460b-ae2c-0c719f8145e4",
+          "memory": "User is evaluating Nimbus Cloud’s Always Free tier against Team Atlas Procurement Policy v3.3 as of December 29, 2026, and wants the verdict, applicable policy blocker codes, effective ARM vCPU, RAM, block storage and outbound-transfer limits, and Singapore-region availability.",
+          "score": 0.43547242163560923,
+          "metadata": {
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 4
+      },
+      "chunks": [
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9985440908844735,
+          "distance": 0.21082456467607713,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        },
+        {
+          "chunk_id": "c19ec99f-3216-5a8f-8935-2e4fff47d0d3",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.9570892290481557,
+          "distance": 0.39291971653713254,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Free tier (as published 2026-11-08)\n\n100,000 characters per month.3 requests per second.12 standard voices.Generated audio files are stored for 24 hours."
+        },
+        {
+          "chunk_id": "5138a157-009b-599a-a167-fb3f43f19465",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.9475569547326494,
+          "distance": 0.3415064828485669,
+          "match_type": "hybrid",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Commercial use\n\nNot allowed on the free tier (personal and evaluation use only). Commercial use requires the Standard plan ($18/month, 500,000 characters per month)."
+        },
+        {
+          "chunk_id": "63b73e6b-463d-5d53-9779-24e96414d3cd",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.8839069404011203,
+          "distance": 0.38901190990891044,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Limits and billing\n\nFree tier is hard-capped at 100,000 characters per month; requests beyond the cap return HTTP 429."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Fathom Audio free tier Screen Fathom Audio free tier for commercial use final answer policy hard rules blocker codes December 2026 changelog citations",
+            "returned": 6,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 6000,
+              "knowledge_base": {
+                "tokens_sent": 6000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 1600,
+                "tokens_saved": 4400
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 5000
+              },
+              "tokens_saved": 104400
+            }
+          }
+        ],
+        "pool_size": 6,
+        "selected": 4,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "turn": {
+        "message_id": "45f23841c4ef1e3f6c76ba6bd600ada5",
+        "status": "accepted"
+      }
+    },
+    "ops": [
+      {
+        "tool": "conversation_create",
+        "agent": "scout",
+        "latency_ms": 271.2,
+        "response_bytes": 346,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1473.2,
+        "response_bytes": 10865,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1656.5,
+        "response_bytes": 12179,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "scout",
+        "latency_ms": 502.5,
+        "response_bytes": 797,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "verifier",
+        "latency_ms": 279.8,
+        "response_bytes": 355,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "verifier",
+        "latency_ms": 814.3,
+        "response_bytes": 3842,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1553.3,
+        "response_bytes": 15686,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1689.2,
+        "response_bytes": 11161,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "verifier",
+        "latency_ms": 479.5,
+        "response_bytes": 1317,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "synthesizer",
+        "latency_ms": 248.8,
+        "response_bytes": 364,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 855.9,
+        "response_bytes": 5262,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1559.5,
+        "response_bytes": 16248,
+        "ok": true
+      },
+      {
+        "tool": "conversation_add_message",
+        "agent": "synth",
+        "latency_ms": 3172.4,
+        "response_bytes": 127,
+        "ok": true
+      },
+      {
+        "tool": "track_token_usage",
+        "agent": "synth",
+        "latency_ms": 296.1,
+        "response_bytes": 18,
+        "ok": true
+      }
+    ]
+  }
+}

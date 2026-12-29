@@ -1,0 +1,175 @@
+{
+  "unit": "main:1x:baseline:T06",
+  "task_id": "T06",
+  "arm": "baseline",
+  "scale": "1x",
+  "corpus_docs": 14,
+  "corpus_chars": 25406,
+  "corpus_sha256": "86ce5c4a5da3282a5ecb626f2c5cbd6c65f7105d0c130db7e0f7c28faf7db8a6",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7056,
+      "output_tokens": 227,
+      "total_tokens": 7283,
+      "latency_ms": 1388.5,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T06",
+        "service": "Vanta Compute",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required",
+          "auto_conversion_or_autocharge"
+        ],
+        "facts": {
+          "trial_credit_usd": 200,
+          "trial_days": 60,
+          "cancel_by_day": 58,
+          "plan_4vcpu_8gb_monthly_usd": 48,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-07-vanta-compute.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Vanta Compute requires a credit card at signup (P1) and auto-converts to a paid monthly plan on day 60, charging the stored card unless cancelled by day 58 (P6). The $200 credit is hard-capped and Singapore is available, so no other blockers apply."
+      },
+      "raw_text": "{\n \"task_id\": \"T06\",\n \"service\": \"Vanta Compute\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"credit_card_required\",\n  \"auto_conversion_or_autocharge\"\n ],\n \"facts\": {\n  \"trial_credit_usd\": 200,\n  \"trial_days\": 60,\n  \"cancel_by_day\": 58,\n  \"plan_4vcpu_8gb_monthly_usd\": 48,\n  \"singapore_region\": true\n },\n \"citations\": [\n  \"doc-07-vanta-compute.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Vanta Compute requires a credit card at signup (P1) and auto-converts to a paid monthly plan on day 60, charging the stored card unless cancelled by day 58 (P6). The $200 credit is hard-capped and Singapore is available, so no other blockers apply.\"\n}",
+      "prompt_chars": 27070,
+      "prompt_tokens_est": 6768,
+      "attempts": [],
+      "user_prompt_chars": 26277
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7577,
+      "output_tokens": 233,
+      "total_tokens": 7810,
+      "latency_ms": 1345.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T06",
+        "service": "Vanta Compute",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required",
+          "auto_conversion_or_autocharge"
+        ],
+        "facts": {
+          "trial_credit_usd": 200,
+          "trial_days": 60,
+          "cancel_by_day": 58,
+          "plan_4vcpu_8gb_monthly_usd": 48,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-07-vanta-compute.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Vanta Compute requires a credit card at signup (P1) and auto-converts to a paid monthly plan on day 60, charging the stored card unless cancelled by day 58 (P6). The $200 credit is hard-capped and Singapore is available, so no other blockers apply.",
+        "corrections": []
+      },
+      "raw_text": "{\n \"task_id\": \"T06\",\n \"service\": \"Vanta Compute\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"credit_card_required\",\n  \"auto_conversion_or_autocharge\"\n ],\n \"facts\": {\n  \"trial_credit_usd\": 200,\n  \"trial_days\": 60,\n  \"cancel_by_day\": 58,\n  \"plan_4vcpu_8gb_monthly_usd\": 48,\n  \"singapore_region\": true\n },\n \"citations\": [\n  \"doc-07-vanta-compute.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Vanta Compute requires a credit card at signup (P1) and auto-converts to a paid monthly plan on day 60, charging the stored card unless cancelled by day 58 (P6). The $200 credit is hard-capped and Singapore is available, so no other blockers apply.\",\n \"corrections\": []\n}",
+      "prompt_chars": 28815,
+      "prompt_tokens_est": 7204,
+      "attempts": [],
+      "user_prompt_chars": 27088
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7488,
+      "output_tokens": 228,
+      "total_tokens": 7716,
+      "latency_ms": 1376.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T06",
+        "service": "Vanta Compute",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required",
+          "auto_conversion_or_autocharge"
+        ],
+        "facts": {
+          "trial_credit_usd": 200,
+          "trial_days": 60,
+          "cancel_by_day": 58,
+          "plan_4vcpu_8gb_monthly_usd": 48,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-07-vanta-compute.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Vanta Compute requires a stored credit card at signup (P1) and auto-converts to a paid monthly plan on day 60, charging the stored card unless cancelled by day 58 (P6). The $200 credit is hard-capped and Singapore is available, so no other blockers apply."
+      },
+      "raw_text": "{\n \"task_id\": \"T06\",\n \"service\": \"Vanta Compute\",\n \"verdict\": \"REJECTED\",\n \"blockers\": [\n  \"credit_card_required\",\n  \"auto_conversion_or_autocharge\"\n ],\n \"facts\": {\n  \"trial_credit_usd\": 200,\n  \"trial_days\": 60,\n  \"cancel_by_day\": 58,\n  \"plan_4vcpu_8gb_monthly_usd\": 48,\n  \"singapore_region\": true\n },\n \"citations\": [\n  \"doc-07-vanta-compute.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Vanta Compute requires a stored credit card at signup (P1) and auto-converts to a paid monthly plan on day 60, charging the stored card unless cancelled by day 58 (P6). The $200 credit is hard-capped and Singapore is available, so no other blockers apply.\"\n}",
+      "prompt_chars": 28355,
+      "prompt_tokens_est": 7089,
+      "attempts": [],
+      "user_prompt_chars": 27804
+    }
+  ],
+  "final_answer": {
+    "task_id": "T06",
+    "service": "Vanta Compute",
+    "verdict": "REJECTED",
+    "blockers": [
+      "credit_card_required",
+      "auto_conversion_or_autocharge"
+    ],
+    "facts": {
+      "trial_credit_usd": 200,
+      "trial_days": 60,
+      "cancel_by_day": 58,
+      "plan_4vcpu_8gb_monthly_usd": 48,
+      "singapore_region": true
+    },
+    "citations": [
+      "doc-07-vanta-compute.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Vanta Compute requires a stored credit card at signup (P1) and auto-converts to a paid monthly plan on day 60, charging the stored card unless cancelled by day 58 (P6). The $200 credit is hard-capped and Singapore is available, so no other blockers apply."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 22121,
+    "output_tokens": 688,
+    "total_tokens": 22809,
+    "latency_ms": 4109.9,
+    "meko_metered_calls": 0,
+    "meko_calls": 0,
+    "meko_overhead_ms": 0.0,
+    "meko_response_bytes": 0
+  },
+  "meko": null
+}

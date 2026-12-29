@@ -1,0 +1,242 @@
+{
+  "main:1x:baseline:T01": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All elements match the reference; citations are plausible.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 611,
+    "output_tokens": 95,
+    "latency_ms": 384.5
+  },
+  "main:1x:baseline:T02": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All fields match reference; citations acceptable.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 626,
+    "output_tokens": 79,
+    "latency_ms": 393.0
+  },
+  "main:1x:baseline:T03": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All fields match reference; citations plausible.",
+    "provider": "cf",
+    "model": "@cf/openai/gpt-oss-120b",
+    "input_tokens": 601,
+    "output_tokens": 382,
+    "latency_ms": 4229.1
+  },
+  "main:1x:baseline:T04": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All elements match the reference; citations are plausible.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 610,
+    "output_tokens": 108,
+    "latency_ms": 245.3
+  },
+  "main:1x:baseline:T05": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All elements match the reference.",
+    "provider": "cf",
+    "model": "@cf/openai/gpt-oss-120b",
+    "input_tokens": 762,
+    "output_tokens": 500,
+    "latency_ms": 5183.7
+  },
+  "main:1x:baseline:T06": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All required fields match the reference and citations are plausible.",
+    "provider": "cf",
+    "model": "@cf/openai/gpt-oss-120b",
+    "input_tokens": 658,
+    "output_tokens": 344,
+    "latency_ms": 4080.3
+  },
+  "main:1x:baseline:T07": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All elements match reference and citations plausible.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 662,
+    "output_tokens": 85,
+    "latency_ms": 352.5
+  },
+  "main:1x:baseline:T08": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All elements match reference; citations plausible.",
+    "provider": "cf",
+    "model": "@cf/openai/gpt-oss-120b",
+    "input_tokens": 640,
+    "output_tokens": 240,
+    "latency_ms": 4505.3
+  },
+  "main:1x:baseline:T09": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "Exact match with reference; citations acceptable",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 699,
+    "output_tokens": 75,
+    "latency_ms": 264.4
+  },
+  "main:1x:baseline:T10": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All fields, blockers, facts, and citations match the reference.",
+    "provider": "cf",
+    "model": "@cf/openai/gpt-oss-120b",
+    "input_tokens": 809,
+    "output_tokens": 462,
+    "latency_ms": 8622.4
+  },
+  "main:1x:meko:T01": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All elements match the reference answer.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 638,
+    "output_tokens": 72,
+    "latency_ms": 194.0
+  },
+  "main:1x:meko:T02": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All fields match the reference; citations are plausible.",
+    "provider": "cf",
+    "model": "@cf/openai/gpt-oss-120b",
+    "input_tokens": 639,
+    "output_tokens": 366,
+    "latency_ms": 6904.1
+  },
+  "main:1x:meko:T03": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All fields match reference; citations acceptable.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 592,
+    "output_tokens": 79,
+    "latency_ms": 354.5
+  },
+  "main:1x:meko:T04": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All required elements match the reference; citations are acceptable.",
+    "provider": "cf",
+    "model": "@cf/openai/gpt-oss-120b",
+    "input_tokens": 593,
+    "output_tokens": 446,
+    "latency_ms": 7953.0
+  },
+  "main:1x:meko:T05": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All elements match reference; citations acceptable.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 758,
+    "output_tokens": 86,
+    "latency_ms": 223.8
+  },
+  "main:1x:meko:T06": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "Exact match on verdict, blockers, facts, and plausible citations.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 652,
+    "output_tokens": 95,
+    "latency_ms": 393.0
+  },
+  "main:1x:meko:T07": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All fields match the reference answer.",
+    "provider": "cf",
+    "model": "@cf/openai/gpt-oss-120b",
+    "input_tokens": 642,
+    "output_tokens": 233,
+    "latency_ms": 1526.7
+  },
+  "main:1x:meko:T08": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All required fields match reference; citations acceptable.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 604,
+    "output_tokens": 72,
+    "latency_ms": 342.2
+  },
+  "main:1x:meko:T09": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All fields match reference; citations acceptable.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 709,
+    "output_tokens": 84,
+    "latency_ms": 221.5
+  },
+  "main:1x:meko:T10": {
+    "judge_score": 88,
+    "verdict_correct": true,
+    "notes": "Facts missing northstar_free_minutes value reduces score.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 862,
+    "output_tokens": 184,
+    "latency_ms": 527.9
+  },
+  "scale:3x:baseline:T07": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All required fields and values match the reference.",
+    "provider": "cf",
+    "model": "@cf/openai/gpt-oss-120b",
+    "input_tokens": 660,
+    "output_tokens": 378,
+    "latency_ms": 4323.1
+  },
+  "scale:3x:baseline:T08": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All fields match reference; citations acceptable.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 617,
+    "output_tokens": 81,
+    "latency_ms": 222.6
+  },
+  "scale:3x:meko:T07": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All elements match reference",
+    "provider": "cf",
+    "model": "@cf/openai/gpt-oss-120b",
+    "input_tokens": 642,
+    "output_tokens": 234,
+    "latency_ms": 4415.6
+  },
+  "scale:3x:meko:T08": {
+    "judge_score": 100,
+    "verdict_correct": true,
+    "notes": "All elements match reference; citations plausible.",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 618,
+    "output_tokens": 105,
+    "latency_ms": 268.5
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "unit": "main:1x:baseline:T01",
+  "task_id": "T01",
+  "arm": "baseline",
+  "scale": "1x",
+  "corpus_docs": 14,
+  "corpus_chars": 25406,
+  "corpus_sha256": "86ce5c4a5da3282a5ecb626f2c5cbd6c65f7105d0c130db7e0f7c28faf7db8a6",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7035,
+      "output_tokens": 199,
+      "total_tokens": 7234,
+      "latency_ms": 1260.6,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T01",
+        "service": "Nimbus Cloud — Always Free Compute Tier",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required"
+        ],
+        "facts": {
+          "arm_vcpu": 4,
+          "ram_gb": 24,
+          "block_storage_gb": 200,
+          "egress_tb": 10,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-01-nimbus-cloud.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Nimbus Cloud requires a credit card for identity verification at signup, violating P1 (credit_card_required). All other rules pass: no SMS/KYC, Singapore region available, commercial use allowed, hard-capped with no auto-charge, and the December changelog expands the tier to 4 vCPU / 24 GB RAM / 200 GB storage with 10 TB egress."
+      },
+      "raw_text": "{\"task_id\":\"T01\",\"service\":\"Nimbus Cloud — Always Free Compute Tier\",\"verdict\":\"REJECTED\",\"blockers\":[\"credit_card_required\"],\"facts\":{\"arm_vcpu\":4,\"ram_gb\":24,\"block_storage_gb\":200,\"egress_tb\":10,\"singapore_region\":true},\"citations\":[\"doc-01-nimbus-cloud.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Nimbus Cloud requires a credit card for identity verification at signup, violating P1 (credit_card_required). All other rules pass: no SMS/KYC, Singapore region available, commercial use allowed, hard-capped with no auto-charge, and the December changelog expands the tier to 4 vCPU / 24 GB RAM / 200 GB storage with 10 TB egress.\"}",
+      "prompt_chars": 27006,
+      "prompt_tokens_est": 6752,
+      "attempts": [],
+      "user_prompt_chars": 26213
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7528,
+      "output_tokens": 179,
+      "total_tokens": 7707,
+      "latency_ms": 1024.4,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T01",
+        "service": "Nimbus Cloud — Always Free Compute Tier",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required"
+        ],
+        "facts": {
+          "arm_vcpu": 4,
+          "ram_gb": 24,
+          "block_storage_gb": 200,
+          "egress_tb": 10,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-01-nimbus-cloud.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Nimbus Cloud requires a payment card for identity verification at signup, violating P1 (credit_card_required). All other rules pass: no SMS or KYC, Singapore region available, commercial use allowed, and the tier is hard-capped with no auto-charge.",
+        "corrections": []
+      },
+      "raw_text": "{\"task_id\":\"T01\",\"service\":\"Nimbus Cloud — Always Free Compute Tier\",\"verdict\":\"REJECTED\",\"blockers\":[\"credit_card_required\"],\"facts\":{\"arm_vcpu\":4,\"ram_gb\":24,\"block_storage_gb\":200,\"egress_tb\":10,\"singapore_region\":true},\"citations\":[\"doc-01-nimbus-cloud.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Nimbus Cloud requires a payment card for identity verification at signup, violating P1 (credit_card_required). All other rules pass: no SMS or KYC, Singapore region available, commercial use allowed, and the tier is hard-capped with no auto-charge.\",\"corrections\":[]}",
+      "prompt_chars": 28736,
+      "prompt_tokens_est": 7184,
+      "attempts": [],
+      "user_prompt_chars": 27009
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7385,
+      "output_tokens": 173,
+      "total_tokens": 7558,
+      "latency_ms": 1036.8,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T01",
+        "service": "Nimbus Cloud — Always Free Compute Tier",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required"
+        ],
+        "facts": {
+          "arm_vcpu": 4,
+          "ram_gb": 24,
+          "block_storage_gb": 200,
+          "egress_tb": 10,
+          "singapore_region": true
+        },
+        "citations": [
+          "doc-01-nimbus-cloud.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Nimbus Cloud requires a payment card for identity verification at signup, violating P1 (credit_card_required). All other rules pass: no SMS or KYC, Singapore region available, commercial use allowed, and the tier is hard-capped with no auto-charge."
+      },
+      "raw_text": "{\"task_id\":\"T01\",\"service\":\"Nimbus Cloud — Always Free Compute Tier\",\"verdict\":\"REJECTED\",\"blockers\":[\"credit_card_required\"],\"facts\":{\"arm_vcpu\":4,\"ram_gb\":24,\"block_storage_gb\":200,\"egress_tb\":10,\"singapore_region\":true},\"citations\":[\"doc-01-nimbus-cloud.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Nimbus Cloud requires a payment card for identity verification at signup, violating P1 (credit_card_required). All other rules pass: no SMS or KYC, Singapore region available, commercial use allowed, and the tier is hard-capped with no auto-charge.\"}",
+      "prompt_chars": 28176,
+      "prompt_tokens_est": 7044,
+      "attempts": [],
+      "user_prompt_chars": 27625
+    }
+  ],
+  "final_answer": {
+    "task_id": "T01",
+    "service": "Nimbus Cloud — Always Free Compute Tier",
+    "verdict": "REJECTED",
+    "blockers": [
+      "credit_card_required"
+    ],
+    "facts": {
+      "arm_vcpu": 4,
+      "ram_gb": 24,
+      "block_storage_gb": 200,
+      "egress_tb": 10,
+      "singapore_region": true
+    },
+    "citations": [
+      "doc-01-nimbus-cloud.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Nimbus Cloud requires a payment card for identity verification at signup, violating P1 (credit_card_required). All other rules pass: no SMS or KYC, Singapore region available, commercial use allowed, and the tier is hard-capped with no auto-charge."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 21948,
+    "output_tokens": 551,
+    "total_tokens": 22499,
+    "latency_ms": 3321.8,
+    "meko_metered_calls": 0,
+    "meko_calls": 0,
+    "meko_overhead_ms": 0.0,
+    "meko_response_bytes": 0
+  },
+  "meko": null
+}

@@ -1,0 +1,212 @@
+{
+  "unit": "main:1x:baseline:T09",
+  "task_id": "T09",
+  "arm": "baseline",
+  "scale": "1x",
+  "corpus_docs": 14,
+  "corpus_chars": 25406,
+  "corpus_sha256": "86ce5c4a5da3282a5ecb626f2c5cbd6c65f7105d0c130db7e0f7c28faf7db8a6",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7056,
+      "output_tokens": 274,
+      "total_tokens": 7330,
+      "latency_ms": 1072.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T09",
+        "approved_services": [
+          "Fathom Audio"
+        ],
+        "rejected": {
+          "Honeydew Data": [
+            "commercial_use_prohibited"
+          ],
+          "Kite Messaging": [
+            "sms_verification_required",
+            "commercial_use_prohibited"
+          ]
+        },
+        "facts": {
+          "fathom_monthly_chars": 200000,
+          "fathom_attribution": "Fathom Audio"
+        },
+        "citations": [
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-09-honeydew-data.md",
+          "doc-08-kite-messaging.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Fathom Audio's free tier is now 200,000 characters/month with commercial use permitted if it credits \"Fathom Audio\" (doc-13 supersedes doc-12), and it has no card, SMS, KYC, region, auto-charge or overage issues. Honeydew Data's free community tier is non-commercial only, and Kite Messaging's free trial requires SMS verification and prohibits commercial use."
+      },
+      "raw_text": "{\n  \"task_id\": \"T09\",\n  \"approved_services\": [\"Fathom Audio\"],\n  \"rejected\": {\n    \"Honeydew Data\": [\"commercial_use_prohibited\"],\n    \"Kite Messaging\": [\"sms_verification_required\", \"commercial_use_prohibited\"]\n  },\n  \"facts\": {\n    \"fathom_monthly_chars\": 200000,\n    \"fathom_attribution\": \"Fathom Audio\"\n  },\n  \"citations\": [\n    \"doc-12-fathom-audio.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-09-honeydew-data.md\",\n    \"doc-08-kite-messaging.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"Fathom Audio's free tier is now 200,000 characters/month with commercial use permitted if it credits \\\"Fathom Audio\\\" (doc-13 supersedes doc-12), and it has no card, SMS, KYC, region, auto-charge or overage issues. Honeydew Data's free community tier is non-commercial only, and Kite Messaging's free trial requires SMS verification and prohibits commercial use.\"\n}",
+      "prompt_chars": 27127,
+      "prompt_tokens_est": 6782,
+      "attempts": [],
+      "user_prompt_chars": 26334
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7624,
+      "output_tokens": 366,
+      "total_tokens": 7990,
+      "latency_ms": 1411.9,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T09",
+        "approved_services": [
+          "Fathom Audio"
+        ],
+        "rejected": {
+          "Honeydew Data": [
+            "commercial_use_prohibited"
+          ],
+          "Kite Messaging": [
+            "sms_verification_required",
+            "commercial_use_prohibited",
+            "region_unavailable"
+          ]
+        },
+        "facts": {
+          "fathom_monthly_chars": 200000,
+          "fathom_attribution": "Fathom Audio"
+        },
+        "citations": [
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-09-honeydew-data.md",
+          "doc-08-kite-messaging.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \"Fathom Audio\" (doc-13 supersedes doc-12), and it violates none of P1-P7. Honeydew Data's free community tier is non-commercial only, and Kite Messaging's free trial requires SMS verification, prohibits commercial use, and cannot send live in Singapore.",
+        "corrections": [
+          {
+            "field": "rejected.Kite Messaging",
+            "from": [
+              "sms_verification_required",
+              "commercial_use_prohibited"
+            ],
+            "to": [
+              "sms_verification_required",
+              "commercial_use_prohibited",
+              "region_unavailable"
+            ],
+            "reason": "Free trial restricted to US test numbers; Singapore live sending needs paid plan"
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T09\",\n  \"approved_services\": [\"Fathom Audio\"],\n  \"rejected\": {\n    \"Honeydew Data\": [\"commercial_use_prohibited\"],\n    \"Kite Messaging\": [\"sms_verification_required\", \"commercial_use_prohibited\", \"region_unavailable\"]\n  },\n  \"facts\": {\n    \"fathom_monthly_chars\": 200000,\n    \"fathom_attribution\": \"Fathom Audio\"\n  },\n  \"citations\": [\n    \"doc-12-fathom-audio.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-09-honeydew-data.md\",\n    \"doc-08-kite-messaging.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \\\"Fathom Audio\\\" (doc-13 supersedes doc-12), and it violates none of P1-P7. Honeydew Data's free community tier is non-commercial only, and Kite Messaging's free trial requires SMS verification, prohibits commercial use, and cannot send live in Singapore.\",\n  \"corrections\": [\n    {\n      \"field\": \"rejected.Kite Messaging\",\n      \"from\": [\"sms_verification_required\", \"commercial_use_prohibited\"],\n      \"to\": [\"sms_verification_required\", \"commercial_use_prohibited\", \"region_unavailable\"],\n      \"reason\": \"Free trial restricted to US test numbers; Singapore live sending needs paid plan\"\n    }\n  ]\n}",
+      "prompt_chars": 29067,
+      "prompt_tokens_est": 7267,
+      "attempts": [],
+      "user_prompt_chars": 27340
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7668,
+      "output_tokens": 274,
+      "total_tokens": 7942,
+      "latency_ms": 1069.7,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T09",
+        "approved_services": [
+          "Fathom Audio"
+        ],
+        "rejected": {
+          "Honeydew Data": [
+            "commercial_use_prohibited"
+          ],
+          "Kite Messaging": [
+            "sms_verification_required",
+            "commercial_use_prohibited",
+            "region_unavailable"
+          ]
+        },
+        "facts": {
+          "fathom_monthly_chars": 200000,
+          "fathom_attribution": "Fathom Audio"
+        },
+        "citations": [
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-09-honeydew-data.md",
+          "doc-08-kite-messaging.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \"Fathom Audio\" (doc-13 supersedes doc-12), and it violates none of P1-P7. Honeydew Data's free community tier is non-commercial only, and Kite Messaging's free trial requires SMS verification, prohibits commercial use, and cannot send live in Singapore."
+      },
+      "raw_text": "{\n  \"task_id\": \"T09\",\n  \"approved_services\": [\"Fathom Audio\"],\n  \"rejected\": {\n    \"Honeydew Data\": [\"commercial_use_prohibited\"],\n    \"Kite Messaging\": [\"sms_verification_required\", \"commercial_use_prohibited\", \"region_unavailable\"]\n  },\n  \"facts\": {\n    \"fathom_monthly_chars\": 200000,\n    \"fathom_attribution\": \"Fathom Audio\"\n  },\n  \"citations\": [\n    \"doc-12-fathom-audio.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-09-honeydew-data.md\",\n    \"doc-08-kite-messaging.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \\\"Fathom Audio\\\" (doc-13 supersedes doc-12), and it violates none of P1-P7. Honeydew Data's free community tier is non-commercial only, and Kite Messaging's free trial requires SMS verification, prohibits commercial use, and cannot send live in Singapore.\"\n}",
+      "prompt_chars": 29139,
+      "prompt_tokens_est": 7285,
+      "attempts": [],
+      "user_prompt_chars": 28588
+    }
+  ],
+  "final_answer": {
+    "task_id": "T09",
+    "approved_services": [
+      "Fathom Audio"
+    ],
+    "rejected": {
+      "Honeydew Data": [
+        "commercial_use_prohibited"
+      ],
+      "Kite Messaging": [
+        "sms_verification_required",
+        "commercial_use_prohibited",
+        "region_unavailable"
+      ]
+    },
+    "facts": {
+      "fathom_monthly_chars": 200000,
+      "fathom_attribution": "Fathom Audio"
+    },
+    "citations": [
+      "doc-12-fathom-audio.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-09-honeydew-data.md",
+      "doc-08-kite-messaging.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \"Fathom Audio\" (doc-13 supersedes doc-12), and it violates none of P1-P7. Honeydew Data's free community tier is non-commercial only, and Kite Messaging's free trial requires SMS verification, prohibits commercial use, and cannot send live in Singapore."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 22348,
+    "output_tokens": 914,
+    "total_tokens": 23262,
+    "latency_ms": 3553.8,
+    "meko_metered_calls": 0,
+    "meko_calls": 0,
+    "meko_overhead_ms": 0.0,
+    "meko_response_bytes": 0
+  },
+  "meko": null
+}

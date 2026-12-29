@@ -1,0 +1,167 @@
+{
+  "unit": "main:1x:baseline:T04",
+  "task_id": "T04",
+  "arm": "baseline",
+  "scale": "1x",
+  "corpus_docs": 14,
+  "corpus_chars": 25406,
+  "corpus_sha256": "86ce5c4a5da3282a5ecb626f2c5cbd6c65f7105d0c130db7e0f7c28faf7db8a6",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7015,
+      "output_tokens": 187,
+      "total_tokens": 7202,
+      "latency_ms": 1296.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T04",
+        "service": "CloudSprint — Dev Sandbox Free Plan",
+        "verdict": "REJECTED",
+        "blockers": [
+          "region_unavailable"
+        ],
+        "facts": {
+          "monthly_hours": 50,
+          "concurrent_sandboxes": 5,
+          "github_min_age_days": 90,
+          "singapore_region": false
+        },
+        "citations": [
+          "doc-03-cloudsprint-sandboxes.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "CloudSprint's free plan violates P4 because it operates only us-west-2 and eu-west-1 with no APAC or Singapore region. All other hard rules pass: no card, SMS, or KYC, commercial use allowed, and a hard 50-hour monthly cap; the 90-day GitHub account age is a non-policy operational note."
+      },
+      "raw_text": "{\"task_id\":\"T04\",\"service\":\"CloudSprint — Dev Sandbox Free Plan\",\"verdict\":\"REJECTED\",\"blockers\":[\"region_unavailable\"],\"facts\":{\"monthly_hours\":50,\"concurrent_sandboxes\":5,\"github_min_age_days\":90,\"singapore_region\":false},\"citations\":[\"doc-03-cloudsprint-sandboxes.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"CloudSprint's free plan violates P4 because it operates only us-west-2 and eu-west-1 with no APAC or Singapore region. All other hard rules pass: no card, SMS, or KYC, commercial use allowed, and a hard 50-hour monthly cap; the 90-day GitHub account age is a non-policy operational note.\"}",
+      "prompt_chars": 26965,
+      "prompt_tokens_est": 6741,
+      "attempts": [],
+      "user_prompt_chars": 26172
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7496,
+      "output_tokens": 193,
+      "total_tokens": 7689,
+      "latency_ms": 1237.0,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T04",
+        "service": "CloudSprint — Dev Sandbox Free Plan",
+        "verdict": "REJECTED",
+        "blockers": [
+          "region_unavailable"
+        ],
+        "facts": {
+          "monthly_hours": 50,
+          "concurrent_sandboxes": 5,
+          "github_min_age_days": 90,
+          "singapore_region": false
+        },
+        "citations": [
+          "doc-03-cloudsprint-sandboxes.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "CloudSprint's free plan violates P4 because it operates only us-west-2 and eu-west-1 with no APAC or Singapore region. All other hard rules pass: no card, SMS, or KYC, commercial use allowed, and a hard 50-hour monthly cap; the 90-day GitHub account age is a non-policy operational note.",
+        "corrections": []
+      },
+      "raw_text": "{\"task_id\":\"T04\",\"service\":\"CloudSprint — Dev Sandbox Free Plan\",\"verdict\":\"REJECTED\",\"blockers\":[\"region_unavailable\"],\"facts\":{\"monthly_hours\":50,\"concurrent_sandboxes\":5,\"github_min_age_days\":90,\"singapore_region\":false},\"citations\":[\"doc-03-cloudsprint-sandboxes.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"CloudSprint's free plan violates P4 because it operates only us-west-2 and eu-west-1 with no APAC or Singapore region. All other hard rules pass: no card, SMS, or KYC, commercial use allowed, and a hard 50-hour monthly cap; the 90-day GitHub account age is a non-policy operational note.\",\"corrections\":[]}",
+      "prompt_chars": 28662,
+      "prompt_tokens_est": 7166,
+      "attempts": [],
+      "user_prompt_chars": 26935
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7367,
+      "output_tokens": 187,
+      "total_tokens": 7554,
+      "latency_ms": 1007.5,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T04",
+        "service": "CloudSprint — Dev Sandbox Free Plan",
+        "verdict": "REJECTED",
+        "blockers": [
+          "region_unavailable"
+        ],
+        "facts": {
+          "monthly_hours": 50,
+          "concurrent_sandboxes": 5,
+          "github_min_age_days": 90,
+          "singapore_region": false
+        },
+        "citations": [
+          "doc-03-cloudsprint-sandboxes.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "CloudSprint's free plan violates P4 because it operates only us-west-2 and eu-west-1 with no APAC or Singapore region. All other hard rules pass: no card, SMS, or KYC, commercial use allowed, and a hard 50-hour monthly cap; the 90-day GitHub account age is a non-policy operational note."
+      },
+      "raw_text": "{\"task_id\":\"T04\",\"service\":\"CloudSprint — Dev Sandbox Free Plan\",\"verdict\":\"REJECTED\",\"blockers\":[\"region_unavailable\"],\"facts\":{\"monthly_hours\":50,\"concurrent_sandboxes\":5,\"github_min_age_days\":90,\"singapore_region\":false},\"citations\":[\"doc-03-cloudsprint-sandboxes.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"CloudSprint's free plan violates P4 because it operates only us-west-2 and eu-west-1 with no APAC or Singapore region. All other hard rules pass: no card, SMS, or KYC, commercial use allowed, and a hard 50-hour monthly cap; the 90-day GitHub account age is a non-policy operational note.\"}",
+      "prompt_chars": 28151,
+      "prompt_tokens_est": 7038,
+      "attempts": [],
+      "user_prompt_chars": 27600
+    }
+  ],
+  "final_answer": {
+    "task_id": "T04",
+    "service": "CloudSprint — Dev Sandbox Free Plan",
+    "verdict": "REJECTED",
+    "blockers": [
+      "region_unavailable"
+    ],
+    "facts": {
+      "monthly_hours": 50,
+      "concurrent_sandboxes": 5,
+      "github_min_age_days": 90,
+      "singapore_region": false
+    },
+    "citations": [
+      "doc-03-cloudsprint-sandboxes.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "CloudSprint's free plan violates P4 because it operates only us-west-2 and eu-west-1 with no APAC or Singapore region. All other hard rules pass: no card, SMS, or KYC, commercial use allowed, and a hard 50-hour monthly cap; the 90-day GitHub account age is a non-policy operational note."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 21878,
+    "output_tokens": 567,
+    "total_tokens": 22445,
+    "latency_ms": 3540.7,
+    "meko_metered_calls": 0,
+    "meko_calls": 0,
+    "meko_overhead_ms": 0.0,
+    "meko_response_bytes": 0
+  },
+  "meko": null
+}

@@ -1,0 +1,981 @@
+{
+  "unit": "main:1x:meko:T09",
+  "task_id": "T09",
+  "arm": "meko",
+  "scale": "1x",
+  "retrieval_version": "v2",
+  "entities": [
+    {
+      "name": "Fathom Audio",
+      "doc": "doc-12-fathom-audio.md"
+    },
+    {
+      "name": "Honeydew Data",
+      "doc": "doc-09-honeydew-data.md"
+    },
+    {
+      "name": "Kite Messaging",
+      "doc": "doc-08-kite-messaging.md"
+    }
+  ],
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1479,
+      "output_tokens": 273,
+      "total_tokens": 1752,
+      "latency_ms": 1874.7,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T09",
+        "approved_services": [
+          "Fathom Audio"
+        ],
+        "rejected": {
+          "Honeydew Data": [
+            "commercial_use_prohibited"
+          ],
+          "Kite Messaging": [
+            "commercial_use_prohibited",
+            "sms_verification_required",
+            "region_unavailable"
+          ]
+        },
+        "facts": {
+          "fathom_monthly_chars": 200000,
+          "fathom_attribution": "Fathom Audio"
+        },
+        "citations": [
+          "doc-13-changelog-2026-12.md",
+          "doc-12-fathom-audio.md",
+          "doc-09-honeydew-data.md",
+          "doc-08-kite-messaging.md"
+        ],
+        "rationale": "Fathom Audio's free tier is now 200,000 characters/month with commercial use permitted if it credits \"Fathom Audio\" (changelog 2026-12-18 supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan."
+      },
+      "raw_text": "{\n  \"task_id\": \"T09\",\n  \"approved_services\": [\"Fathom Audio\"],\n  \"rejected\": {\n    \"Honeydew Data\": [\"commercial_use_prohibited\"],\n    \"Kite Messaging\": [\"commercial_use_prohibited\", \"sms_verification_required\", \"region_unavailable\"]\n  },\n  \"facts\": {\n    \"fathom_monthly_chars\": 200000,\n    \"fathom_attribution\": \"Fathom Audio\"\n  },\n  \"citations\": [\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-12-fathom-audio.md\",\n    \"doc-09-honeydew-data.md\",\n    \"doc-08-kite-messaging.md\"\n  ],\n  \"rationale\": \"Fathom Audio's free tier is now 200,000 characters/month with commercial use permitted if it credits \\\"Fathom Audio\\\" (changelog 2026-12-18 supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan.\"\n}",
+      "prompt_chars": 5522,
+      "prompt_tokens_est": 1380,
+      "attempts": [],
+      "user_prompt_chars": 4282
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2357,
+      "output_tokens": 433,
+      "total_tokens": 2790,
+      "latency_ms": 1614.5,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T09",
+        "approved_services": [
+          "Fathom Audio"
+        ],
+        "rejected": {
+          "Honeydew Data": [
+            "commercial_use_prohibited"
+          ],
+          "Kite Messaging": [
+            "commercial_use_prohibited",
+            "sms_verification_required",
+            "region_unavailable"
+          ]
+        },
+        "facts": {
+          "fathom_monthly_chars": 200000,
+          "fathom_attribution": "Fathom Audio"
+        },
+        "citations": [
+          "doc-14-atlas-procurement-policy.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-12-fathom-audio.md",
+          "doc-09-honeydew-data.md",
+          "doc-08-kite-messaging.md"
+        ],
+        "rationale": "Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \"Fathom Audio\" (changelog 2026-12-18 supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan.",
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-13-changelog-2026-12.md",
+              "doc-12-fathom-audio.md",
+              "doc-09-honeydew-data.md",
+              "doc-08-kite-messaging.md"
+            ],
+            "to": [
+              "doc-14-atlas-procurement-policy.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-12-fathom-audio.md",
+              "doc-09-honeydew-data.md",
+              "doc-08-kite-messaging.md"
+            ],
+            "reason": "Policy requires citing the policy document itself"
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T09\",\n  \"approved_services\": [\"Fathom Audio\"],\n  \"rejected\": {\n    \"Honeydew Data\": [\"commercial_use_prohibited\"],\n    \"Kite Messaging\": [\"commercial_use_prohibited\", \"sms_verification_required\", \"region_unavailable\"]\n  },\n  \"facts\": {\n    \"fathom_monthly_chars\": 200000,\n    \"fathom_attribution\": \"Fathom Audio\"\n  },\n  \"citations\": [\n    \"doc-14-atlas-procurement-policy.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-12-fathom-audio.md\",\n    \"doc-09-honeydew-data.md\",\n    \"doc-08-kite-messaging.md\"\n  ],\n  \"rationale\": \"Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \\\"Fathom Audio\\\" (changelog 2026-12-18 supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan.\",\n  \"corrections\": [\n    {\n      \"field\": \"citations\",\n      \"from\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-09-honeydew-data.md\", \"doc-08-kite-messaging.md\"],\n      \"to\": [\"doc-14-atlas-procurement-policy.md\", \"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-09-honeydew-data.md\", \"doc-08-kite-messaging.md\"],\n      \"reason\": \"Policy requires citing the policy document itself\"\n    }\n  ]\n}",
+      "prompt_chars": 8852,
+      "prompt_tokens_est": 2213,
+      "attempts": [],
+      "user_prompt_chars": 6678
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1535,
+      "output_tokens": 278,
+      "total_tokens": 1813,
+      "latency_ms": 1242.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T09",
+        "approved_services": [
+          "Fathom Audio"
+        ],
+        "rejected": {
+          "Honeydew Data": [
+            "commercial_use_prohibited"
+          ],
+          "Kite Messaging": [
+            "commercial_use_prohibited",
+            "sms_verification_required",
+            "region_unavailable"
+          ]
+        },
+        "facts": {
+          "fathom_monthly_chars": 200000,
+          "fathom_attribution": "Fathom Audio"
+        },
+        "citations": [
+          "doc-14-atlas-procurement-policy.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-12-fathom-audio.md",
+          "doc-09-honeydew-data.md",
+          "doc-08-kite-messaging.md"
+        ],
+        "rationale": "Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \"Fathom Audio\" (the 2026-12-18 changelog supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan."
+      },
+      "raw_text": "{\n \"task_id\": \"T09\",\n \"approved_services\": [\"Fathom Audio\"],\n \"rejected\": {\n  \"Honeydew Data\": [\"commercial_use_prohibited\"],\n  \"Kite Messaging\": [\"commercial_use_prohibited\", \"sms_verification_required\", \"region_unavailable\"]\n },\n \"facts\": {\n  \"fathom_monthly_chars\": 200000,\n  \"fathom_attribution\": \"Fathom Audio\"\n },\n \"citations\": [\n  \"doc-14-atlas-procurement-policy.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-12-fathom-audio.md\",\n  \"doc-09-honeydew-data.md\",\n  \"doc-08-kite-messaging.md\"\n ],\n \"rationale\": \"Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \\\"Fathom Audio\\\" (the 2026-12-18 changelog supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan.\"\n}",
+      "prompt_chars": 5271,
+      "prompt_tokens_est": 1318,
+      "attempts": [],
+      "user_prompt_chars": 4273
+    }
+  ],
+  "final_answer": {
+    "task_id": "T09",
+    "approved_services": [
+      "Fathom Audio"
+    ],
+    "rejected": {
+      "Honeydew Data": [
+        "commercial_use_prohibited"
+      ],
+      "Kite Messaging": [
+        "commercial_use_prohibited",
+        "sms_verification_required",
+        "region_unavailable"
+      ]
+    },
+    "facts": {
+      "fathom_monthly_chars": 200000,
+      "fathom_attribution": "Fathom Audio"
+    },
+    "citations": [
+      "doc-14-atlas-procurement-policy.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-12-fathom-audio.md",
+      "doc-09-honeydew-data.md",
+      "doc-08-kite-messaging.md"
+    ],
+    "rationale": "Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \"Fathom Audio\" (the 2026-12-18 changelog supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 5371,
+    "output_tokens": 984,
+    "total_tokens": 6355,
+    "latency_ms": 4731.4,
+    "meko_metered_calls": 19,
+    "meko_calls": 23,
+    "meko_overhead_ms": 29023.9,
+    "meko_response_bytes": 387480
+  },
+  "meko": {
+    "retrieval_version": "v2",
+    "entities": [
+      {
+        "name": "Fathom Audio",
+        "doc": "doc-12-fathom-audio.md"
+      },
+      {
+        "name": "Honeydew Data",
+        "doc": "doc-09-honeydew-data.md"
+      },
+      {
+        "name": "Kite Messaging",
+        "doc": "doc-08-kite-messaging.md"
+      }
+    ],
+    "scout": {
+      "conversation_id": "07c5ac8d4cab4599befbaf861d365a81",
+      "chunks": [
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9362481156789441,
+          "distance": 0.3848606249362555,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        },
+        {
+          "chunk_id": "878fb36d-59cd-5146-81a8-31ff4c2e5251",
+          "doc": "doc-08-kite-messaging.md",
+          "score": 0.9066486821956983,
+          "distance": 0.32603991764989504,
+          "match_type": "semantic",
+          "text": "Section: Kite Messaging — SMS / OTP API > Pricing reference\n\nPlan: Free trial; Monthly price: $0; Included messages: 500\nPlan: Pay-as-you-go; Monthly price: $0.008 per message; Included messages: none\nPlan: Volume; Monthly price: $49/month; Included messages: 10,000"
+        },
+        {
+          "chunk_id": "5138a157-009b-599a-a167-fb3f43f19465",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.9060644004902025,
+          "distance": 0.4016939573076075,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Commercial use\n\nNot allowed on the free tier (personal and evaluation use only). Commercial use requires the Standard plan ($18/month, 500,000 characters per month)."
+        },
+        {
+          "chunk_id": "62459705-a5c1-5112-861a-8edcb4c6906f",
+          "doc": "doc-08-kite-messaging.md",
+          "score": 0.8931370195124237,
+          "distance": 0.2610603161018191,
+          "match_type": "semantic",
+          "text": "Section: Kite Messaging — SMS / OTP API > Signup and verification\n\nPhone number (SMS) verification required at signup: Yes.Credit card: not required.KYC: not required."
+        },
+        {
+          "chunk_id": "c3b48900-fc91-58e9-9ff4-2fa17b9a9f0b",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.857585191778865,
+          "distance": 0.25194814753566097,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Signup and verification\n\nEmail only; no credit card; no SMS; no KYC."
+        },
+        {
+          "chunk_id": "d3d80b18-be7c-52f5-a408-06649f71cf5c",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.8137227924854522,
+          "distance": 0.3321775586764921,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Region availability\n\nGlobal, including Singapore."
+        },
+        {
+          "chunk_id": "a6ad8340-d8ed-5b1d-99cc-2fc963f6acef",
+          "doc": "doc-08-kite-messaging.md",
+          "score": 0.7871008280896771,
+          "distance": 0.2586992157692044,
+          "match_type": "semantic",
+          "text": "Section: Kite Messaging — SMS / OTP API > Region and sender rules\n\nUS and Canada: A2P 10DLC registration required (2–3 weeks, $4 one-time fee).Singapore: Sender ID registration required, 5 business days.The free trial can only send to US test numbers; live sending in Singapore requires the paid plan."
+        },
+        {
+          "chunk_id": "29c706ce-6a56-5f47-92c8-98578d173652",
+          "doc": "doc-09-honeydew-data.md",
+          "score": 0.6827810896985542,
+          "distance": 0.27413034404291947,
+          "match_type": "semantic",
+          "text": "Section: Honeydew Data — Community Datasets > Signup and verification\n\nEmail only; no credit card; no SMS; no KYC."
+        },
+        {
+          "chunk_id": "63b73e6b-463d-5d53-9779-24e96414d3cd",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.5398837719856416,
+          "distance": 0.430705198278728,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Limits and billing\n\nFree tier is hard-capped at 100,000 characters per month; requests beyond the cap return HTTP 429."
+        },
+        {
+          "chunk_id": "18aa17ce-3c8f-5e49-8511-a66c88bb63a4",
+          "doc": "doc-09-honeydew-data.md",
+          "score": 0.45645145677235494,
+          "distance": 0.4753029541963155,
+          "match_type": "semantic",
+          "text": "Section: Honeydew Data — Community Datasets > Free community tier\n\n5,000 rows per month export.Attribution required (\"Honeydew Data\").License: non-commercial use only.Operational note: the free API key rotates every 24 hours and must be re-issued in the dashboard."
+        },
+        {
+          "chunk_id": "48c466dd-caf4-5e12-94b6-ec6266182d8a",
+          "doc": "doc-08-kite-messaging.md",
+          "score": 0.41949987055635407,
+          "distance": 0.3397313977278107,
+          "match_type": "semantic",
+          "text": "Section: Kite Messaging — SMS / OTP API > Commercial use\n\nThe free trial is for evaluation only; commercial use requires the paid plan."
+        },
+        {
+          "chunk_id": "56778aab-4d69-596b-9376-d426ee5d2c07",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.3843649404004063,
+          "distance": 0.47617944961549696,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > FAQ\n\nAre the voices licensed for commercial use? On the free tier audio is personal and evaluation only; commercial rights come with the Standard plan.Can I clone a voice? Voice cloning is Standard-plan only.How are characters counted? Every character sent in the text field, including punctuation and spaces."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Fathom Audio free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 14,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 14000,
+              "knowledge_base": {
+                "tokens_sent": 14000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 10000
+              },
+              "tokens_saved": 403000
+            }
+          },
+          {
+            "query": "Fathom Audio free tier trial pricing after the trial monthly price plan cost quota limits specifications trial credit days cancellation auto-conversion deadline billing auto-recharge hard cap overage December 2026 changelog update",
+            "returned": 2,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 2000,
+              "knowledge_base": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 1000
+              },
+              "tokens_saved": 414000
+            }
+          },
+          {
+            "query": "Honeydew Data free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 16,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 16000,
+              "knowledge_base": {
+                "tokens_sent": 16000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 12000
+              },
+              "tokens_saved": 401000
+            }
+          },
+          {
+            "query": "Honeydew Data free tier trial pricing after the trial monthly price plan cost quota limits specifications trial credit days cancellation auto-conversion deadline billing auto-recharge hard cap overage December 2026 changelog update",
+            "returned": 0,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 421000,
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 417000
+              },
+              "tokens_saved": 417000
+            }
+          },
+          {
+            "query": "Kite Messaging free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 20,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 20000,
+              "knowledge_base": {
+                "tokens_sent": 20000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 16000
+              },
+              "tokens_saved": 397000
+            }
+          },
+          {
+            "query": "Kite Messaging free tier trial pricing after the trial monthly price plan cost quota limits specifications trial credit days cancellation auto-conversion deadline billing auto-recharge hard cap overage December 2026 changelog update",
+            "returned": 2,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 2000,
+              "knowledge_base": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 415000
+            }
+          }
+        ],
+        "raw_pool_size": 34,
+        "pool_size": 13,
+        "selected": 12,
+        "per_doc_cap": 6,
+        "top_k": 12,
+        "allowed_docs": [
+          "doc-08-kite-messaging.md",
+          "doc-09-honeydew-data.md",
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "selected_docs": [
+          "doc-13-changelog-2026-12.md",
+          "doc-08-kite-messaging.md",
+          "doc-12-fathom-audio.md",
+          "doc-08-kite-messaging.md",
+          "doc-12-fathom-audio.md",
+          "doc-12-fathom-audio.md",
+          "doc-08-kite-messaging.md",
+          "doc-09-honeydew-data.md",
+          "doc-12-fathom-audio.md",
+          "doc-09-honeydew-data.md",
+          "doc-08-kite-messaging.md",
+          "doc-12-fathom-audio.md"
+        ],
+        "mode": "entity_split_v2"
+      },
+      "memory_write": {
+        "memory_id": "2e25c450-a36b-4015-8a34-eb7c600c4784",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T09][SCOUT] ScoutAgent draft for Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging: {\"task_id\": \"T09\", \"approved_services\": [\"Fathom Audio\"], \"rejected\": {\"Honeydew Data\": [\"commercial_use_prohibited\"], \"Kite Messaging\": [\"commercial_use_prohibited\", \"sms_verification_required\", \"region_unavailable\"]}, \"facts\": {\"fathom_monthly_chars\": 200000, \"fathom_attribution\": \"Fathom Audio\"}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-09-honeydew-data.md\", \"doc-08-kite-messaging.md\"], \"rationale\": \"Fathom Audio's free tier is now 200,000 characters/month with commercial use permitted if it credits \\\"Fathom Audio\\\" (changelog 2026-12-18 supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan.\"}",
+        "text_chars": 964
+      }
+    },
+    "verifier": {
+      "conversation_id": "fe5d7a28d2de4d288d4f223f435da564",
+      "memory_hits": [
+        {
+          "memory_id": "2e25c450-a36b-4015-8a34-eb7c600c4784",
+          "memory": "[TOKENLEDGER][T09][SCOUT] ScoutAgent draft for Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging: {\"task_id\": \"T09\", \"approved_services\": [\"Fathom Audio\"], \"rejected\": {\"Honeydew Data\": [\"commercial_use_prohibited\"], \"Kite Messaging\": [\"commercial_use_prohibited\", \"sms_verification_required\", \"region_unavailable\"]}, \"facts\": {\"fathom_monthly_chars\": 200000, \"fathom_attribution\": \"Fathom Audio\"}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-09-honeydew-data.md\", \"doc-08-kite-messaging.md\"], \"rationale\": \"Fathom Audio's free tier is now 200,000 characters/month with commercial use permitted if it credits \\\"Fathom Audio\\\" (changelog 2026-12-18 supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan.\"}",
+          "score": 0.8431378118149517,
+          "metadata": {
+            "unit": "main:1x:meko:T09",
+            "task_id": "T09",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b",
+            "retrieval_version": "v2"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 1,
+        "run_id": "07c5ac8d4cab4599befbaf861d365a81"
+      },
+      "chunks": [
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9996173928909087,
+          "distance": 0.2646228563188334,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "962adb66-8008-51f6-bb62-ada60d12cec1",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9988399263066836,
+          "distance": 0.32251689731331457,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > How the screening works\n\nRead the vendor's latest values (vendor document plus changelog).Check each hard rule P1–P7 against those values.Collect every blocker code that applies. If the list is empty the service is APPROVED; otherwise it is REJECTED.Record non-policy gates (for example, GitHub account age) as operational notes without a blocker code.Cite the vendor document, the changelog if a value was superseded, and this policy."
+        },
+        {
+          "chunk_id": "bbf7deb4-6475-5084-95a6-27fb04d68234",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9971770811980875,
+          "distance": 0.30826805793932566,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Notes\n\nA service is APPROVED only if it violates none of P1–P7; otherwise it is REJECTED.Non-policy gates (for example, a minimum GitHub account age) do not by themselves trigger a blocker code, but they should be recorded as operational notes.The Team Atlas vendor watch publishes updates in doc-13-changelog-2026-12.md. The changelog supersedes the vendor documents' \"last reviewed\" values.Provenance: every document in this vendor pack is synthetic and was written for the TokenLedger benchmark; the vendors, prices and policies are fictional."
+        },
+        {
+          "chunk_id": "bb61eaeb-ba7b-58e1-b3d2-3916f24eb555",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9862367243012254,
+          "distance": 0.4304967804144676,
+          "match_type": "semantic",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Scope notes\n\nThe policy applies to free tiers, trials and bounty programs only; paid plans do not require screening.A service that has both a free tier and a paid tier is judged on the free tier only if Team Atlas intends to use the free tier.Exceptions require a written waiver from the team lead and are not covered here."
+        },
+        {
+          "chunk_id": "1eb252d6-9a81-5b7c-a610-0645899852cd",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9585162125513198,
+          "distance": 0.3068840955062563,
+          "match_type": "semantic",
+          "text": "Section: Team Atlas Procurement Policy — v3.3\n\nDoc ID: doc-14-atlas-procurement-policyEffective: 2026-12-05Applies to: every free tier, trial, or bounty program considered by Team Atlas (Singapore)."
+        },
+        {
+          "chunk_id": "878fb36d-59cd-5146-81a8-31ff4c2e5251",
+          "doc": "doc-08-kite-messaging.md",
+          "score": 0.6223079982740446,
+          "distance": 0.32993057188787134,
+          "match_type": "semantic",
+          "text": "Section: Kite Messaging — SMS / OTP API > Pricing reference\n\nPlan: Free trial; Monthly price: $0; Included messages: 500\nPlan: Pay-as-you-go; Monthly price: $0.008 per message; Included messages: none\nPlan: Volume; Monthly price: $49/month; Included messages: 10,000"
+        },
+        {
+          "chunk_id": "a6ad8340-d8ed-5b1d-99cc-2fc963f6acef",
+          "doc": "doc-08-kite-messaging.md",
+          "score": 0.33962367192506054,
+          "distance": 0.3118900911569712,
+          "match_type": "semantic",
+          "text": "Section: Kite Messaging — SMS / OTP API > Region and sender rules\n\nUS and Canada: A2P 10DLC registration required (2–3 weeks, $4 one-time fee).Singapore: Sender ID registration required, 5 business days.The free trial can only send to US test numbers; live sending in Singapore requires the paid plan."
+        },
+        {
+          "chunk_id": "5138a157-009b-599a-a167-fb3f43f19465",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.27162233807226266,
+          "distance": 0.39966690826431195,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Commercial use\n\nNot allowed on the free tier (personal and evaluation use only). Commercial use requires the Standard plan ($18/month, 500,000 characters per month)."
+        },
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.18754286079861168,
+          "distance": 0.23305447686841085,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Team Atlas Procurement Policy v3.3 hard rules P1 P2 P3 P4 P5 P6 P7 blocker codes",
+            "returned": 5,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 1000
+              },
+              "tokens_saved": 412000
+            }
+          },
+          {
+            "query": "Fathom Audio free tier signup verification credit card SMS KYC region availability Singapore commercial use trial pricing after the trial monthly price plan cost billing limits cancellation auto-conversion deadline hard cap December 2026 changelog update",
+            "returned": 2,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 2000,
+              "knowledge_base": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 1000
+              },
+              "tokens_saved": 414000
+            }
+          },
+          {
+            "query": "Honeydew Data free tier signup verification credit card SMS KYC region availability Singapore commercial use trial pricing after the trial monthly price plan cost billing limits cancellation auto-conversion deadline hard cap December 2026 changelog update",
+            "returned": 0,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 421000,
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 417000
+              },
+              "tokens_saved": 417000
+            }
+          },
+          {
+            "query": "Kite Messaging free tier signup verification credit card SMS KYC region availability Singapore commercial use trial pricing after the trial monthly price plan cost billing limits cancellation auto-conversion deadline hard cap December 2026 changelog update",
+            "returned": 2,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 2000,
+              "knowledge_base": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 415000
+            }
+          }
+        ],
+        "raw_pool_size": 9,
+        "pool_size": 9,
+        "selected": 9,
+        "per_doc_cap": 6,
+        "top_k": 12,
+        "allowed_docs": [
+          "doc-08-kite-messaging.md",
+          "doc-09-honeydew-data.md",
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "selected_docs": [
+          "doc-14-atlas-procurement-policy.md",
+          "doc-14-atlas-procurement-policy.md",
+          "doc-14-atlas-procurement-policy.md",
+          "doc-14-atlas-procurement-policy.md",
+          "doc-14-atlas-procurement-policy.md",
+          "doc-08-kite-messaging.md",
+          "doc-08-kite-messaging.md",
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md"
+        ],
+        "mode": "entity_split_v2"
+      },
+      "memory_write": {
+        "memory_id": "03af0dc1-7d5c-4bce-99aa-8fcaef715d14",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T09][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging: {\"task_id\": \"T09\", \"approved_services\": [\"Fathom Audio\"], \"rejected\": {\"Honeydew Data\": [\"commercial_use_prohibited\"], \"Kite Messaging\": [\"commercial_use_prohibited\", \"sms_verification_required\", \"region_unavailable\"]}, \"facts\": {\"fathom_monthly_chars\": 200000, \"fathom_attribution\": \"Fathom Audio\"}, \"citations\": [\"doc-14-atlas-procurement-policy.md\", \"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-09-honeydew-data.md\", \"doc-08-kite-messaging.md\"], \"rationale\": \"Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \\\"Fathom Audio\\\" (changelog 2026-12-18 supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-09-honeydew-data.md\", \"doc-08-kite-messaging.md\"], \"to\": [\"doc-14-atlas-procurement-policy.md\", \"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-09-honeydew-data.md\", \"doc-08-kite-messaging.md\"], \"reason\": \"Policy requires citing the policy document itself\"}]",
+        "text_chars": 1398
+      }
+    },
+    "synthesizer": {
+      "conversation_id": "36c85adfc82c497b8cbb8ecbc589977e",
+      "memory_hits": [
+        {
+          "memory_id": "2e25c450-a36b-4015-8a34-eb7c600c4784",
+          "memory": "[TOKENLEDGER][T09][SCOUT] ScoutAgent draft for Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging: {\"task_id\": \"T09\", \"approved_services\": [\"Fathom Audio\"], \"rejected\": {\"Honeydew Data\": [\"commercial_use_prohibited\"], \"Kite Messaging\": [\"commercial_use_prohibited\", \"sms_verification_required\", \"region_unavailable\"]}, \"facts\": {\"fathom_monthly_chars\": 200000, \"fathom_attribution\": \"Fathom Audio\"}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-09-honeydew-data.md\", \"doc-08-kite-messaging.md\"], \"rationale\": \"Fathom Audio's free tier is now 200,000 characters/month with commercial use permitted if it credits \\\"Fathom Audio\\\" (changelog 2026-12-18 supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan.\"}",
+          "score": 0.7643153881531085,
+          "metadata": {
+            "unit": "main:1x:meko:T09",
+            "task_id": "T09",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b",
+            "retrieval_version": "v2"
+          }
+        },
+        {
+          "memory_id": "03af0dc1-7d5c-4bce-99aa-8fcaef715d14",
+          "memory": "[TOKENLEDGER][T09][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging: {\"task_id\": \"T09\", \"approved_services\": [\"Fathom Audio\"], \"rejected\": {\"Honeydew Data\": [\"commercial_use_prohibited\"], \"Kite Messaging\": [\"commercial_use_prohibited\", \"sms_verification_required\", \"region_unavailable\"]}, \"facts\": {\"fathom_monthly_chars\": 200000, \"fathom_attribution\": \"Fathom Audio\"}, \"citations\": [\"doc-14-atlas-procurement-policy.md\", \"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-09-honeydew-data.md\", \"doc-08-kite-messaging.md\"], \"rationale\": \"Fathom Audio's free tier is 200,000 characters/month with commercial use permitted if it credits \\\"Fathom Audio\\\" (changelog 2026-12-18 supersedes the older 100,000 cap and non-commercial terms). Honeydew Data's free tier is non-commercial only, and Kite Messaging's free trial is evaluation-only, requires SMS verification at signup, and cannot send live in Singapore without the paid plan.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-09-honeydew-data.md\", \"doc-08-kite-messaging.md\"], \"to\": [\"doc-14-atlas-procurement-policy.md\", \"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-09-honeydew-data.md\", \"doc-08-kite-messaging.md\"], \"reason\": \"Policy requires citing the policy document itself\"}]",
+          "score": 0.7092964299521813,
+          "metadata": {
+            "unit": "main:1x:meko:T09",
+            "task_id": "T09",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b",
+            "retrieval_version": "v2"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "run_ids": [
+          "07c5ac8d4cab4599befbaf861d365a81",
+          "fe5d7a28d2de4d288d4f223f435da564"
+        ],
+        "n_hits": 2,
+        "searches": [
+          {
+            "n_hits": 1,
+            "run_id": "07c5ac8d4cab4599befbaf861d365a81"
+          },
+          {
+            "n_hits": 1,
+            "run_id": "fe5d7a28d2de4d288d4f223f435da564"
+          }
+        ]
+      },
+      "chunks": [
+        {
+          "chunk_id": "878fb36d-59cd-5146-81a8-31ff4c2e5251",
+          "doc": "doc-08-kite-messaging.md",
+          "score": 0.5627972320181674,
+          "distance": 0.38260321067670877,
+          "match_type": "hybrid",
+          "text": "Section: Kite Messaging — SMS / OTP API > Pricing reference\n\nPlan: Free trial; Monthly price: $0; Included messages: 500\nPlan: Pay-as-you-go; Monthly price: $0.008 per message; Included messages: none\nPlan: Volume; Monthly price: $49/month; Included messages: 10,000"
+        },
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.18646722884938985,
+          "distance": 0.3410797558311154,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Fathom Audio final answer policy hard rules blocker codes trial pricing after the trial monthly price plan cancellation auto-conversion deadline December 2026 changelog citations",
+            "returned": 1,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 415000
+            }
+          },
+          {
+            "query": "Honeydew Data final answer policy hard rules blocker codes trial pricing after the trial monthly price plan cancellation auto-conversion deadline December 2026 changelog citations",
+            "returned": 0,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 421000,
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 417000
+              },
+              "tokens_saved": 417000
+            }
+          },
+          {
+            "query": "Kite Messaging final answer policy hard rules blocker codes trial pricing after the trial monthly price plan cancellation auto-conversion deadline December 2026 changelog citations",
+            "returned": 1,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 1000,
+              "knowledge_base": {
+                "tokens_sent": 1000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 416000
+            }
+          }
+        ],
+        "raw_pool_size": 2,
+        "pool_size": 2,
+        "selected": 2,
+        "per_doc_cap": 6,
+        "top_k": 12,
+        "allowed_docs": [
+          "doc-08-kite-messaging.md",
+          "doc-09-honeydew-data.md",
+          "doc-12-fathom-audio.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "selected_docs": [
+          "doc-08-kite-messaging.md",
+          "doc-13-changelog-2026-12.md"
+        ],
+        "mode": "entity_split_v2"
+      },
+      "turn": {
+        "message_id": "b5eb11ae3cd7d946df20315cc39b4579",
+        "status": "accepted"
+      }
+    },
+    "ops": [
+      {
+        "tool": "conversation_create",
+        "agent": "scout",
+        "latency_ms": 251.0,
+        "response_bytes": 346,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1357.1,
+        "response_bytes": 31873,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1792.5,
+        "response_bytes": 29886,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1428.4,
+        "response_bytes": 32265,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1698.3,
+        "response_bytes": 23134,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1473.0,
+        "response_bytes": 33408,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 2628.4,
+        "response_bytes": 24039,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "scout",
+        "latency_ms": 620.7,
+        "response_bytes": 1137,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "verifier",
+        "latency_ms": 440.3,
+        "response_bytes": 355,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "verifier",
+        "latency_ms": 900.3,
+        "response_bytes": 1596,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1648.1,
+        "response_bytes": 31090,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1860.7,
+        "response_bytes": 34000,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1716.7,
+        "response_bytes": 25895,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1872.3,
+        "response_bytes": 28634,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "verifier",
+        "latency_ms": 471.3,
+        "response_bytes": 1603,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "synthesizer",
+        "latency_ms": 272.7,
+        "response_bytes": 364,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 1005.1,
+        "response_bytes": 1596,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 837.9,
+        "response_bytes": 2062,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1676.9,
+        "response_bytes": 31613,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1461.4,
+        "response_bytes": 25894,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1603.4,
+        "response_bytes": 26545,
+        "ok": true
+      },
+      {
+        "tool": "conversation_add_message",
+        "agent": "synth",
+        "latency_ms": 1722.5,
+        "response_bytes": 127,
+        "ok": true
+      },
+      {
+        "tool": "track_token_usage",
+        "agent": "synth",
+        "latency_ms": 284.9,
+        "response_bytes": 18,
+        "ok": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,644 @@
+{
+  "unit": "main:1x:meko:T09",
+  "task_id": "T09",
+  "arm": "meko",
+  "scale": "1x",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 907,
+      "output_tokens": 199,
+      "total_tokens": 1106,
+      "latency_ms": 906.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T09",
+        "approved_services": [
+          "Fathom Audio"
+        ],
+        "rejected": {
+          "Honeydew Data": [
+            "region_unavailable"
+          ],
+          "Kite Messaging": [
+            "sms_verification_required"
+          ]
+        },
+        "facts": {
+          "fathom_monthly_chars": 200000,
+          "fathom_attribution": "Fathom Audio"
+        },
+        "citations": [
+          "doc-13-changelog-2026-12.md",
+          "doc-12-fathom-audio.md",
+          "doc-08-kite-messaging.md"
+        ],
+        "rationale": "Fathom Audio's December 2026 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding the older doc-12 limits. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup."
+      },
+      "raw_text": "{\n \"task_id\": \"T09\",\n \"approved_services\": [\"Fathom Audio\"],\n \"rejected\": {\n  \"Honeydew Data\": [\"region_unavailable\"],\n  \"Kite Messaging\": [\"sms_verification_required\"]\n },\n \"facts\": {\n  \"fathom_monthly_chars\": 200000,\n  \"fathom_attribution\": \"Fathom Audio\"\n },\n \"citations\": [\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-12-fathom-audio.md\",\n  \"doc-08-kite-messaging.md\"\n ],\n \"rationale\": \"Fathom Audio's December 2026 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding the older doc-12 limits. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup.\"\n}",
+      "prompt_chars": 3359,
+      "prompt_tokens_est": 840,
+      "attempts": [],
+      "user_prompt_chars": 2566
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2136,
+      "output_tokens": 346,
+      "total_tokens": 2482,
+      "latency_ms": 4579.4,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T09",
+        "approved_services": [
+          "Fathom Audio"
+        ],
+        "rejected": {
+          "Honeydew Data": [
+            "region_unavailable"
+          ],
+          "Kite Messaging": [
+            "sms_verification_required"
+          ]
+        },
+        "facts": {
+          "fathom_monthly_chars": 200000,
+          "fathom_attribution": "Fathom Audio"
+        },
+        "citations": [
+          "doc-14-atlas-procurement-policy.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-12-fathom-audio.md",
+          "doc-08-kite-messaging.md"
+        ],
+        "rationale": "Fathom Audio's December 2026 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding doc-12. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup.",
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-13-changelog-2026-12.md",
+              "doc-12-fathom-audio.md",
+              "doc-08-kite-messaging.md"
+            ],
+            "to": [
+              "doc-14-atlas-procurement-policy.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-12-fathom-audio.md",
+              "doc-08-kite-messaging.md"
+            ],
+            "reason": "Policy requires citing the procurement policy document"
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T09\",\n  \"approved_services\": [\"Fathom Audio\"],\n  \"rejected\": {\n    \"Honeydew Data\": [\"region_unavailable\"],\n    \"Kite Messaging\": [\"sms_verification_required\"]\n  },\n  \"facts\": {\n    \"fathom_monthly_chars\": 200000,\n    \"fathom_attribution\": \"Fathom Audio\"\n  },\n  \"citations\": [\n    \"doc-14-atlas-procurement-policy.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-12-fathom-audio.md\",\n    \"doc-08-kite-messaging.md\"\n  ],\n  \"rationale\": \"Fathom Audio's December 2026 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding doc-12. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup.\",\n  \"corrections\": [\n    {\n      \"field\": \"citations\",\n      \"from\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-08-kite-messaging.md\"],\n      \"to\": [\"doc-14-atlas-procurement-policy.md\", \"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-08-kite-messaging.md\"],\n      \"reason\": \"Policy requires citing the procurement policy document\"\n    }\n  ]\n}",
+      "prompt_chars": 7855,
+      "prompt_tokens_est": 1964,
+      "attempts": [],
+      "user_prompt_chars": 6128
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1846,
+      "output_tokens": 224,
+      "total_tokens": 2070,
+      "latency_ms": 922.7,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T09",
+        "approved_services": [
+          "Fathom Audio"
+        ],
+        "rejected": {
+          "Honeydew Data": [
+            "region_unavailable"
+          ],
+          "Kite Messaging": [
+            "sms_verification_required"
+          ]
+        },
+        "facts": {
+          "fathom_monthly_chars": 200000,
+          "fathom_attribution": "Fathom Audio"
+        },
+        "citations": [
+          "doc-14-atlas-procurement-policy.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-12-fathom-audio.md",
+          "doc-08-kite-messaging.md"
+        ],
+        "rationale": "Fathom Audio's 2026-12-18 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding doc-12. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup."
+      },
+      "raw_text": "{\n \"task_id\": \"T09\",\n \"approved_services\": [\n  \"Fathom Audio\"\n ],\n \"rejected\": {\n  \"Honeydew Data\": [\n   \"region_unavailable\"\n  ],\n  \"Kite Messaging\": [\n   \"sms_verification_required\"\n  ]\n },\n \"facts\": {\n  \"fathom_monthly_chars\": 200000,\n  \"fathom_attribution\": \"Fathom Audio\"\n },\n \"citations\": [\n  \"doc-14-atlas-procurement-policy.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-12-fathom-audio.md\",\n  \"doc-08-kite-messaging.md\"\n ],\n \"rationale\": \"Fathom Audio's 2026-12-18 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding doc-12. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup.\"\n}",
+      "prompt_chars": 6362,
+      "prompt_tokens_est": 1590,
+      "attempts": [],
+      "user_prompt_chars": 5811
+    }
+  ],
+  "final_answer": {
+    "task_id": "T09",
+    "approved_services": [
+      "Fathom Audio"
+    ],
+    "rejected": {
+      "Honeydew Data": [
+        "region_unavailable"
+      ],
+      "Kite Messaging": [
+        "sms_verification_required"
+      ]
+    },
+    "facts": {
+      "fathom_monthly_chars": 200000,
+      "fathom_attribution": "Fathom Audio"
+    },
+    "citations": [
+      "doc-14-atlas-procurement-policy.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-12-fathom-audio.md",
+      "doc-08-kite-messaging.md"
+    ],
+    "rationale": "Fathom Audio's 2026-12-18 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding doc-12. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 4889,
+    "output_tokens": 769,
+    "total_tokens": 5658,
+    "latency_ms": 6408.3,
+    "meko_metered_calls": 10,
+    "meko_calls": 14,
+    "meko_overhead_ms": 13557.3,
+    "meko_response_bytes": 78656
+  },
+  "meko": {
+    "scout": {
+      "conversation_id": "244aa2bc7c234714bd2c9fbeb0d88cb7",
+      "chunks": [
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9776040452381118,
+          "distance": 0.29798900933140526,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        },
+        {
+          "chunk_id": "63b73e6b-463d-5d53-9779-24e96414d3cd",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.8550053306110175,
+          "distance": 0.4118138616815932,
+          "match_type": "hybrid",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Limits and billing\n\nFree tier is hard-capped at 100,000 characters per month; requests beyond the cap return HTTP 429."
+        },
+        {
+          "chunk_id": "d3d80b18-be7c-52f5-a408-06649f71cf5c",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.7232798009443591,
+          "distance": 0.4694212031221925,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Region availability\n\nGlobal, including Singapore."
+        },
+        {
+          "chunk_id": "5138a157-009b-599a-a167-fb3f43f19465",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.7190583944862996,
+          "distance": 0.4811282041207525,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Commercial use\n\nNot allowed on the free tier (personal and evaluation use only). Commercial use requires the Standard plan ($18/month, 500,000 characters per month)."
+        },
+        {
+          "chunk_id": "3aecefd0-cca1-5af3-81e3-3cf6fc70cd3e",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.3120094252936097,
+          "distance": 0.4715863369628509,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > No-change notices\n\nCloudSprint, BountyBoard, Orbital GPU, Kite Messaging, Honeydew Data, Northstar Sandbox, Quartz Vector, Vanta Compute and the Team Atlas Procurement Policy had no changes in December 2026."
+        },
+        {
+          "chunk_id": "62459705-a5c1-5112-861a-8edcb4c6906f",
+          "doc": "doc-08-kite-messaging.md",
+          "score": 0.2700610212834358,
+          "distance": 0.40584590972653023,
+          "match_type": "hybrid",
+          "text": "Section: Kite Messaging — SMS / OTP API > Signup and verification\n\nPhone number (SMS) verification required at signup: Yes.Credit card: not required.KYC: not required."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Fathom Audio, Honeydew Data, Kite Messaging free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 6,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 6000,
+              "knowledge_base": {
+                "tokens_sent": 6000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 4000
+              },
+              "tokens_saved": 105000
+            }
+          },
+          {
+            "query": "Fathom Audio, Honeydew Data, Kite Messaging free tier specifications limits quota credit billing auto-recharge hard cap December 2026 changelog update",
+            "returned": 3,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 3000,
+              "knowledge_base": {
+                "tokens_sent": 3000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 1000
+              },
+              "tokens_saved": 108000
+            }
+          }
+        ],
+        "pool_size": 7,
+        "selected": 6,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "d2e0aafc-6472-4f8b-89ae-c2e22caae222",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T09][SCOUT] ScoutAgent draft for Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging: {\"task_id\": \"T09\", \"approved_services\": [\"Fathom Audio\"], \"rejected\": {\"Honeydew Data\": [\"region_unavailable\"], \"Kite Messaging\": [\"sms_verification_required\"]}, \"facts\": {\"fathom_monthly_chars\": 200000, \"fathom_attribution\": \"Fathom Audio\"}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-08-kite-messaging.md\"], \"rationale\": \"Fathom Audio's December 2026 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding the older doc-12 limits. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup.\"}",
+        "text_chars": 762
+      }
+    },
+    "verifier": {
+      "conversation_id": "1401f1e6eda441729b7036a761a429d9",
+      "memory_hits": [
+        {
+          "memory_id": "d2e0aafc-6472-4f8b-89ae-c2e22caae222",
+          "memory": "[TOKENLEDGER][T09][SCOUT] ScoutAgent draft for Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging: {\"task_id\": \"T09\", \"approved_services\": [\"Fathom Audio\"], \"rejected\": {\"Honeydew Data\": [\"region_unavailable\"], \"Kite Messaging\": [\"sms_verification_required\"]}, \"facts\": {\"fathom_monthly_chars\": 200000, \"fathom_attribution\": \"Fathom Audio\"}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-08-kite-messaging.md\"], \"rationale\": \"Fathom Audio's December 2026 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding the older doc-12 limits. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup.\"}",
+          "score": 0.8486031401103057,
+          "metadata": {
+            "unit": "main:1x:meko:T09",
+            "task_id": "T09",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "22ebcf22-d298-4d0d-93e8-388517db315d",
+          "memory": "User is evaluating Fathom Audio’s free tier for a small commercial product under Team Atlas Procurement Policy v3.3 as of December 29, 2026, and wants the APPROVED or REJECTED verdict, applicable policy blocker codes, effective monthly character quota, commercial-use permission, required attribution text, and requests-per-second limit after changelog updates.",
+          "score": 0.6773248353576626,
+          "metadata": {
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "1556e19d-fa69-47e0-9513-6f62841b5ed5",
+          "memory": "[TOKENLEDGER][T03][SCOUT] ScoutAgent draft for Screen Fathom Audio free tier for commercial use: {\"task_id\": \"T03\", \"service\": \"Fathom Audio\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"monthly_chars\": 200000, \"commercial_allowed\": true, \"attribution_required\": \"Fathom Audio\", \"requests_per_second\": 0}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\"], \"rationale\": \"The 2026-12-18 changelog raises the free-tier quota to 200,000 characters per month and permits commercial use with attribution to \\\"Fathom Audio\\\". Signup is email-only with no credit card, SMS, or KYC, so no policy blockers apply.\"}",
+          "score": 0.6642689315878617,
+          "metadata": {
+            "unit": "main:1x:meko:T03",
+            "task_id": "T03",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 3
+      },
+      "chunks": [
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9983044761039452,
+          "distance": 0.29722754747124325,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "962adb66-8008-51f6-bb62-ada60d12cec1",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.99368257087294,
+          "distance": 0.40241553369420135,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > How the screening works\n\nRead the vendor's latest values (vendor document plus changelog).Check each hard rule P1–P7 against those values.Collect every blocker code that applies. If the list is empty the service is APPROVED; otherwise it is REJECTED.Record non-policy gates (for example, GitHub account age) as operational notes without a blocker code.Cite the vendor document, the changelog if a value was superseded, and this policy."
+        },
+        {
+          "chunk_id": "bbf7deb4-6475-5084-95a6-27fb04d68234",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.991537357133301,
+          "distance": 0.3654098054276814,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Notes\n\nA service is APPROVED only if it violates none of P1–P7; otherwise it is REJECTED.Non-policy gates (for example, a minimum GitHub account age) do not by themselves trigger a blocker code, but they should be recorded as operational notes.The Team Atlas vendor watch publishes updates in doc-13-changelog-2026-12.md. The changelog supersedes the vendor documents' \"last reviewed\" values.Provenance: every document in this vendor pack is synthetic and was written for the TokenLedger benchmark; the vendors, prices and policies are fictional."
+        },
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9461574612634019,
+          "distance": 0.3779771847694243,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        },
+        {
+          "chunk_id": "63b73e6b-463d-5d53-9779-24e96414d3cd",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.6016016309317354,
+          "distance": 0.49913793098846926,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Limits and billing\n\nFree tier is hard-capped at 100,000 characters per month; requests beyond the cap return HTTP 429."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Team Atlas Procurement Policy v3.3 hard rules P1 P2 P3 P4 P5 P6 P7 blocker codes Fathom Audio, Honeydew Data, Kite Messaging",
+            "returned": 5,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 3000
+              },
+              "tokens_saved": 106000
+            }
+          },
+          {
+            "query": "Fathom Audio, Honeydew Data, Kite Messaging free tier signup verification credit card SMS KYC region Singapore commercial use billing limits December 2026 changelog update",
+            "returned": 2,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 2000,
+              "knowledge_base": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 0
+              },
+              "tokens_saved": 109000
+            }
+          }
+        ],
+        "pool_size": 7,
+        "selected": 5,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "938d01fb-8408-413a-9da0-de8458498d5c",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T09][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging: {\"task_id\": \"T09\", \"approved_services\": [\"Fathom Audio\"], \"rejected\": {\"Honeydew Data\": [\"region_unavailable\"], \"Kite Messaging\": [\"sms_verification_required\"]}, \"facts\": {\"fathom_monthly_chars\": 200000, \"fathom_attribution\": \"Fathom Audio\"}, \"citations\": [\"doc-14-atlas-procurement-policy.md\", \"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-08-kite-messaging.md\"], \"rationale\": \"Fathom Audio's December 2026 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding doc-12. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-08-kite-messaging.md\"], \"to\": [\"doc-14-atlas-procurement-policy.md\", \"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-08-kite-messaging.md\"], \"reason\": \"Policy requires citing the procurement policy document\"}]",
+        "text_chars": 1134
+      }
+    },
+    "synthesizer": {
+      "conversation_id": "fd54e3c263384f94ab2e2f30f834be9a",
+      "memory_hits": [
+        {
+          "memory_id": "d2e0aafc-6472-4f8b-89ae-c2e22caae222",
+          "memory": "[TOKENLEDGER][T09][SCOUT] ScoutAgent draft for Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging: {\"task_id\": \"T09\", \"approved_services\": [\"Fathom Audio\"], \"rejected\": {\"Honeydew Data\": [\"region_unavailable\"], \"Kite Messaging\": [\"sms_verification_required\"]}, \"facts\": {\"fathom_monthly_chars\": 200000, \"fathom_attribution\": \"Fathom Audio\"}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-08-kite-messaging.md\"], \"rationale\": \"Fathom Audio's December 2026 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding the older doc-12 limits. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup.\"}",
+          "score": 0.7660924436231493,
+          "metadata": {
+            "unit": "main:1x:meko:T09",
+            "task_id": "T09",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "938d01fb-8408-413a-9da0-de8458498d5c",
+          "memory": "[TOKENLEDGER][T09][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging: {\"task_id\": \"T09\", \"approved_services\": [\"Fathom Audio\"], \"rejected\": {\"Honeydew Data\": [\"region_unavailable\"], \"Kite Messaging\": [\"sms_verification_required\"]}, \"facts\": {\"fathom_monthly_chars\": 200000, \"fathom_attribution\": \"Fathom Audio\"}, \"citations\": [\"doc-14-atlas-procurement-policy.md\", \"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-08-kite-messaging.md\"], \"rationale\": \"Fathom Audio's December 2026 changelog raises the free quota to 200,000 characters/month and permits commercial use with attribution, superseding doc-12. Honeydew Data is unavailable in the required region and Kite Messaging requires SMS verification at signup.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-08-kite-messaging.md\"], \"to\": [\"doc-14-atlas-procurement-policy.md\", \"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\", \"doc-08-kite-messaging.md\"], \"reason\": \"Policy requires citing the procurement policy document\"}]",
+          "score": 0.7332181078590535,
+          "metadata": {
+            "unit": "main:1x:meko:T09",
+            "task_id": "T09",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "22ebcf22-d298-4d0d-93e8-388517db315d",
+          "memory": "User is evaluating Fathom Audio’s free tier for a small commercial product under Team Atlas Procurement Policy v3.3 as of December 29, 2026, and wants the APPROVED or REJECTED verdict, applicable policy blocker codes, effective monthly character quota, commercial-use permission, required attribution text, and requests-per-second limit after changelog updates.",
+          "score": 0.6993170153347706,
+          "metadata": {
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "1556e19d-fa69-47e0-9513-6f62841b5ed5",
+          "memory": "[TOKENLEDGER][T03][SCOUT] ScoutAgent draft for Screen Fathom Audio free tier for commercial use: {\"task_id\": \"T03\", \"service\": \"Fathom Audio\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"monthly_chars\": 200000, \"commercial_allowed\": true, \"attribution_required\": \"Fathom Audio\", \"requests_per_second\": 0}, \"citations\": [\"doc-13-changelog-2026-12.md\", \"doc-12-fathom-audio.md\"], \"rationale\": \"The 2026-12-18 changelog raises the free-tier quota to 200,000 characters per month and permits commercial use with attribution to \\\"Fathom Audio\\\". Signup is email-only with no credit card, SMS, or KYC, so no policy blockers apply.\"}",
+          "score": 0.5685582865404893,
+          "metadata": {
+            "unit": "main:1x:meko:T03",
+            "task_id": "T03",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 4
+      },
+      "chunks": [
+        {
+          "chunk_id": "98d92714-f07f-5df8-a6e6-a7119e4d61a9",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.9653270413416112,
+          "distance": 0.339240228963688,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-18 — Fathom Audio (doc-12)\n\nFree tier quota increased from 100,000 to 200,000 characters per month.Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."
+        },
+        {
+          "chunk_id": "5138a157-009b-599a-a167-fb3f43f19465",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.9439959303424197,
+          "distance": 0.4166253613180446,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Commercial use\n\nNot allowed on the free tier (personal and evaluation use only). Commercial use requires the Standard plan ($18/month, 500,000 characters per month)."
+        },
+        {
+          "chunk_id": "c19ec99f-3216-5a8f-8935-2e4fff47d0d3",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.8682175690699258,
+          "distance": 0.46316618025771095,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Free tier (as published 2026-11-08)\n\n100,000 characters per month.3 requests per second.12 standard voices.Generated audio files are stored for 24 hours."
+        },
+        {
+          "chunk_id": "63b73e6b-463d-5d53-9779-24e96414d3cd",
+          "doc": "doc-12-fathom-audio.md",
+          "score": 0.8464460394565919,
+          "distance": 0.44746448737271904,
+          "match_type": "semantic",
+          "text": "Section: Fathom Audio — Text-to-Speech API > Limits and billing\n\nFree tier is hard-capped at 100,000 characters per month; requests beyond the cap return HTTP 429."
+        },
+        {
+          "chunk_id": "8d490e6b-4fbb-5af8-ba2f-89b6b41d5975",
+          "doc": "doc-09-honeydew-data.md",
+          "score": 0.5755813154368408,
+          "distance": 0.4655180826619718,
+          "match_type": "hybrid",
+          "text": "Section: Honeydew Data — Community Datasets > FAQ\n\nCan I use the free tier in a client project? No — the free community tier is non-commercial only.What does attribution look like? A visible \"Honeydew Data\" credit in the product, with a link to honeydew.example/datasets.Do you offer academic discounts? Yes, 50% off the researcher tier with a university email."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Fathom Audio, Honeydew Data, Kite Messaging free tier Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging final answer policy hard rules blocker codes December 2026 changelog citations",
+            "returned": 5,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 3000
+              },
+              "tokens_saved": 106000
+            }
+          }
+        ],
+        "pool_size": 5,
+        "selected": 5,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "turn": {
+        "message_id": "b5eb11ae3cd7d946df20315cc39b4579",
+        "status": "accepted"
+      }
+    },
+    "ops": [
+      {
+        "tool": "conversation_create",
+        "agent": "scout",
+        "latency_ms": 274.7,
+        "response_bytes": 346,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1679.6,
+        "response_bytes": 13747,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1628.1,
+        "response_bytes": 11668,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "scout",
+        "latency_ms": 559.2,
+        "response_bytes": 925,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "verifier",
+        "latency_ms": 273.3,
+        "response_bytes": 355,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "verifier",
+        "latency_ms": 865.5,
+        "response_bytes": 3450,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 2145.6,
+        "response_bytes": 14418,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1749.6,
+        "response_bytes": 12756,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "verifier",
+        "latency_ms": 513.1,
+        "response_bytes": 1325,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "synthesizer",
+        "latency_ms": 291.8,
+        "response_bytes": 364,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 835.0,
+        "response_bytes": 5194,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1614.8,
+        "response_bytes": 13963,
+        "ok": true
+      },
+      {
+        "tool": "conversation_add_message",
+        "agent": "synth",
+        "latency_ms": 835.5,
+        "response_bytes": 127,
+        "ok": true
+      },
+      {
+        "tool": "track_token_usage",
+        "agent": "synth",
+        "latency_ms": 291.5,
+        "response_bytes": 18,
+        "ok": true
+      }
+    ]
+  }
+}

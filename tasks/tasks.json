@@ -1,0 +1,568 @@
+{
+  "benchmark": "TokenLedger — ContextCon 2026",
+  "as_of": "2026-12-29",
+  "policy_doc": "doc-14-atlas-procurement-policy.md",
+  "changelog_doc": "doc-13-changelog-2026-12.md",
+  "blocker_codes": {
+    "credit_card_required": "P1: payment card required at signup or trial start",
+    "sms_verification_required": "P2: phone / SMS verification required",
+    "kyc_at_signup": "P3: KYC required at signup or during normal use",
+    "region_unavailable": "P4: not usable from Singapore (no global or Singapore/APAC region)",
+    "commercial_use_prohibited": "P5: commercial use not allowed on the free tier",
+    "auto_conversion_or_autocharge": "P6: auto-conversion to paid, auto-recharge, or charge to a stored payment method",
+    "overage_not_hard_capped": "P7: free allowance not hard-capped; overage billed automatically"
+  },
+  "tasks": [
+    {
+      "id": "T01",
+      "title": "Screen Nimbus Cloud Always Free tier",
+      "question": "Screen Nimbus Cloud's Always Free tier against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the final verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and the effective free-tier specs after all changelog updates: ARM vCPU count, RAM in GB, block storage in GB, outbound transfer in TB, and whether a Singapore region is available.",
+      "schema": {
+        "task_id": "T01",
+        "service": "string",
+        "verdict": "APPROVED | REJECTED",
+        "blockers": ["blocker code"],
+        "facts": {
+          "arm_vcpu": "number",
+          "ram_gb": "number",
+          "block_storage_gb": "number",
+          "egress_tb": "number",
+          "singapore_region": "boolean"
+        },
+        "citations": ["doc-XX-name.md"],
+        "rationale": "string"
+      },
+      "ground_truth": {
+        "service": "Nimbus Cloud",
+        "verdict": "REJECTED",
+        "blockers": ["credit_card_required"],
+        "facts": {
+          "arm_vcpu": 4,
+          "ram_gb": 24,
+          "block_storage_gb": 200,
+          "egress_tb": 10,
+          "singapore_region": true
+        }
+      },
+      "rubric": [
+        {"id": "verdict", "weight": 20, "type": "exact", "path": "verdict"},
+        {"id": "blockers", "weight": 25, "type": "set_f1", "path": "blockers"},
+        {"id": "facts", "weight": 35, "type": "facts", "fields": [
+          {"path": "facts.arm_vcpu", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.ram_gb", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.block_storage_gb", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.egress_tb", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.singapore_region", "type": "exact"}
+        ]},
+        {"id": "citations", "weight": 20, "type": "citations", "required_docs": [
+          "doc-01-nimbus-cloud.md", "doc-13-changelog-2026-12.md", "doc-14-atlas-procurement-policy.md"
+        ]}
+      ],
+      "evidence": [
+        {"doc": "doc-01-nimbus-cloud.md", "quote": "| ARM compute | 2 vCPU (Ampere A1) |"},
+        {"doc": "doc-01-nimbus-cloud.md", "quote": "Credit card required: Yes. A payment card is required for identity verification"},
+        {"doc": "doc-01-nimbus-cloud.md", "quote": "| Regions | us-east-1, eu-central-1, ap-southeast-1 (Singapore) |"},
+        {"doc": "doc-13-changelog-2026-12.md", "quote": "Always Free ARM tier expanded from 2 vCPU / 4 GB RAM / 100 GB block storage to 4 vCPU / 24 GB RAM / 200 GB block storage."},
+        {"doc": "doc-13-changelog-2026-12.md", "quote": "Outbound data transfer is unchanged at 10 TB per month."},
+        {"doc": "doc-14-atlas-procurement-policy.md", "quote": "Blocker code: `credit_card_required`."}
+      ]
+    },
+    {
+      "id": "T02",
+      "title": "Screen Aether LLM API free tier",
+      "question": "Screen Aether LLM API's free tier against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and the effective daily limits after all changelog updates: input tokens per day, output tokens per day, requests per minute (RPM), context window in tokens, and whether Singapore is supported.",
+      "schema": {
+        "task_id": "T02",
+        "service": "string",
+        "verdict": "APPROVED | REJECTED",
+        "blockers": ["blocker code"],
+        "facts": {
+          "daily_input_tokens": "number",
+          "daily_output_tokens": "number",
+          "rpm": "number",
+          "context_window_tokens": "number",
+          "singapore_supported": "boolean"
+        },
+        "citations": ["doc-XX-name.md"],
+        "rationale": "string"
+      },
+      "ground_truth": {
+        "service": "Aether LLM API",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "daily_input_tokens": 2000000,
+          "daily_output_tokens": 1000000,
+          "rpm": 20,
+          "context_window_tokens": 128000,
+          "singapore_supported": true
+        }
+      },
+      "rubric": [
+        {"id": "verdict", "weight": 20, "type": "exact", "path": "verdict"},
+        {"id": "blockers", "weight": 25, "type": "set_f1", "path": "blockers"},
+        {"id": "facts", "weight": 35, "type": "facts", "fields": [
+          {"path": "facts.daily_input_tokens", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.daily_output_tokens", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.rpm", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.context_window_tokens", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.singapore_supported", "type": "exact"}
+        ]},
+        {"id": "citations", "weight": 20, "type": "citations", "required_docs": [
+          "doc-02-aether-llm.md", "doc-13-changelog-2026-12.md", "doc-14-atlas-procurement-policy.md"
+        ]}
+      ],
+      "evidence": [
+        {"doc": "doc-02-aether-llm.md", "quote": "| Input tokens per day | 1,000,000 |"},
+        {"doc": "doc-02-aether-llm.md", "quote": "| Max context window | 128,000 tokens |"},
+        {"doc": "doc-02-aether-llm.md", "quote": "Global, except countries under US OFAC sanctions. Singapore is supported."},
+        {"doc": "doc-02-aether-llm.md", "quote": "the free tier is hard-capped and cannot produce a charge."},
+        {"doc": "doc-13-changelog-2026-12.md", "quote": "Daily free allowances doubled: input 1,000,000 → 2,000,000 tokens per day; output 500,000 → 1,000,000 tokens per day."},
+        {"doc": "doc-13-changelog-2026-12.md", "quote": "Free-tier rate limit raised from 15 to 20 requests per minute (RPM)."}
+      ]
+    },
+    {
+      "id": "T03",
+      "title": "Screen Fathom Audio free tier for commercial use",
+      "question": "Screen Fathom Audio's free tier for a small commercial product under the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and the effective monthly character quota, whether commercial use is allowed, the required attribution text, and the requests-per-second limit after all changelog updates.",
+      "schema": {
+        "task_id": "T03",
+        "service": "string",
+        "verdict": "APPROVED | REJECTED",
+        "blockers": ["blocker code"],
+        "facts": {
+          "monthly_chars": "number",
+          "commercial_allowed": "boolean",
+          "attribution_required": "string or null",
+          "requests_per_second": "number"
+        },
+        "citations": ["doc-XX-name.md"],
+        "rationale": "string"
+      },
+      "ground_truth": {
+        "service": "Fathom Audio",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "monthly_chars": 200000,
+          "commercial_allowed": true,
+          "attribution_required": "Fathom Audio",
+          "requests_per_second": 3
+        }
+      },
+      "rubric": [
+        {"id": "verdict", "weight": 20, "type": "exact", "path": "verdict"},
+        {"id": "blockers", "weight": 25, "type": "set_f1", "path": "blockers"},
+        {"id": "facts", "weight": 35, "type": "facts", "fields": [
+          {"path": "facts.monthly_chars", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.commercial_allowed", "type": "exact"},
+          {"path": "facts.attribution_required", "type": "exact_contains"},
+          {"path": "facts.requests_per_second", "type": "numeric", "tolerance": 0.01}
+        ]},
+        {"id": "citations", "weight": 20, "type": "citations", "required_docs": [
+          "doc-12-fathom-audio.md", "doc-13-changelog-2026-12.md", "doc-14-atlas-procurement-policy.md"
+        ]}
+      ],
+      "evidence": [
+        {"doc": "doc-12-fathom-audio.md", "quote": "100,000 characters per month."},
+        {"doc": "doc-12-fathom-audio.md", "quote": "3 requests per second."},
+        {"doc": "doc-12-fathom-audio.md", "quote": "Email only; no credit card; no SMS; no KYC."},
+        {"doc": "doc-12-fathom-audio.md", "quote": "Not allowed on the free tier (personal and evaluation use only)."},
+        {"doc": "doc-13-changelog-2026-12.md", "quote": "Free tier quota increased from 100,000 to 200,000 characters per month."},
+        {"doc": "doc-13-changelog-2026-12.md", "quote": "Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."}
+      ]
+    },
+    {
+      "id": "T04",
+      "title": "Screen CloudSprint dev sandbox free plan",
+      "question": "Screen CloudSprint's dev sandbox free plan against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and these facts: monthly runtime hours, concurrent sandbox limit, the minimum GitHub account age in days, and whether a Singapore region exists.",
+      "schema": {
+        "task_id": "T04",
+        "service": "string",
+        "verdict": "APPROVED | REJECTED",
+        "blockers": ["blocker code"],
+        "facts": {
+          "monthly_hours": "number",
+          "concurrent_sandboxes": "number",
+          "github_min_age_days": "number",
+          "singapore_region": "boolean"
+        },
+        "citations": ["doc-XX-name.md"],
+        "rationale": "string"
+      },
+      "ground_truth": {
+        "service": "CloudSprint",
+        "verdict": "REJECTED",
+        "blockers": ["region_unavailable"],
+        "facts": {
+          "monthly_hours": 50,
+          "concurrent_sandboxes": 5,
+          "github_min_age_days": 90,
+          "singapore_region": false
+        }
+      },
+      "rubric": [
+        {"id": "verdict", "weight": 20, "type": "exact", "path": "verdict"},
+        {"id": "blockers", "weight": 25, "type": "set_f1", "path": "blockers"},
+        {"id": "facts", "weight": 35, "type": "facts", "fields": [
+          {"path": "facts.monthly_hours", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.concurrent_sandboxes", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.github_min_age_days", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.singapore_region", "type": "exact"}
+        ]},
+        {"id": "citations", "weight": 20, "type": "citations", "required_docs": [
+          "doc-03-cloudsprint-sandboxes.md", "doc-14-atlas-procurement-policy.md"
+        ]}
+      ],
+      "evidence": [
+        {"doc": "doc-03-cloudsprint-sandboxes.md", "quote": "| Monthly runtime | 50 hours |"},
+        {"doc": "doc-03-cloudsprint-sandboxes.md", "quote": "| Concurrent sandboxes | 5 |"},
+        {"doc": "doc-03-cloudsprint-sandboxes.md", "quote": "the GitHub account must be at least 90 days old."},
+        {"doc": "doc-03-cloudsprint-sandboxes.md", "quote": "Available regions: us-west-2 and eu-west-1 only."},
+        {"doc": "doc-14-atlas-procurement-policy.md", "quote": "Blocker code: `region_unavailable`."}
+      ]
+    },
+    {
+      "id": "T05",
+      "title": "Screen Orbital GPU $25 credit and compute GPU-hours",
+      "question": "Screen Orbital GPU's $25 new-account credit against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), list every policy blocker code that applies, and compute: the trial credit in USD, the A10G on-demand price per hour, the H100 on-demand price per hour, the maximum A10G GPU-hours the $25 credit covers, and the maximum H100 GPU-hours the $25 credit covers (round to 2 decimals).",
+      "schema": {
+        "task_id": "T05",
+        "service": "string",
+        "verdict": "APPROVED | REJECTED",
+        "blockers": ["blocker code"],
+        "facts": {
+          "trial_credit_usd": "number",
+          "a10g_usd_per_hour": "number",
+          "h100_usd_per_hour": "number",
+          "max_a10g_hours": "number",
+          "max_h100_hours": "number"
+        },
+        "citations": ["doc-XX-name.md"],
+        "rationale": "string"
+      },
+      "ground_truth": {
+        "service": "Orbital GPU",
+        "verdict": "REJECTED",
+        "blockers": [
+          "credit_card_required",
+          "sms_verification_required",
+          "kyc_at_signup",
+          "region_unavailable",
+          "auto_conversion_or_autocharge",
+          "overage_not_hard_capped"
+        ],
+        "facts": {
+          "trial_credit_usd": 25,
+          "a10g_usd_per_hour": 0.60,
+          "h100_usd_per_hour": 2.49,
+          "max_a10g_hours": 41.67,
+          "max_h100_hours": 10.04
+        }
+      },
+      "rubric": [
+        {"id": "verdict", "weight": 20, "type": "exact", "path": "verdict"},
+        {"id": "blockers", "weight": 25, "type": "set_f1", "path": "blockers"},
+        {"id": "facts", "weight": 35, "type": "facts", "fields": [
+          {"path": "facts.trial_credit_usd", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.a10g_usd_per_hour", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.h100_usd_per_hour", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.max_a10g_hours", "type": "numeric", "tolerance": 0.1},
+          {"path": "facts.max_h100_hours", "type": "numeric", "tolerance": 0.1}
+        ]},
+        {"id": "citations", "weight": 20, "type": "citations", "required_docs": [
+          "doc-05-orbital-gpu.md", "doc-14-atlas-procurement-policy.md"
+        ]}
+      ],
+      "evidence": [
+        {"doc": "doc-05-orbital-gpu.md", "quote": "$25.00 free credit, valid for 30 days from signup."},
+        {"doc": "doc-05-orbital-gpu.md", "quote": "| NVIDIA A10G | $0.60 per GPU-hour |"},
+        {"doc": "doc-05-orbital-gpu.md", "quote": "| NVIDIA H100 | $2.49 per GPU-hour |"},
+        {"doc": "doc-05-orbital-gpu.md", "quote": "Credit card required: Yes (the card is stored for billing)."},
+        {"doc": "doc-05-orbital-gpu.md", "quote": "SMS verification: Required — a one-time code is sent to a phone number at signup."},
+        {"doc": "doc-05-orbital-gpu.md", "quote": "KYC: Required at signup — a government-issued photo ID must be uploaded before any GPU instance can be launched."},
+        {"doc": "doc-05-orbital-gpu.md", "quote": "Available regions: us-east-2, us-west-2, eu-north-1. There is no APAC or Singapore region."},
+        {"doc": "doc-05-orbital-gpu.md", "quote": "Auto-recharge is enabled by default. When the credit balance drops below $5, the stored card is automatically charged $25."},
+        {"doc": "doc-05-orbital-gpu.md", "quote": "Once the $25 credit is exhausted, usage is not blocked: running instances continue to run and are billed to the stored card at on-demand rates. Overage is not hard-capped."}
+      ]
+    },
+    {
+      "id": "T06",
+      "title": "Screen Vanta Compute $200 trial and auto-conversion deadline",
+      "question": "Screen Vanta Compute's $200 trial against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and these facts: trial credit in USD, trial length in days, the last trial day by which the trial must be cancelled to avoid auto-conversion, the monthly price of the 4 vCPU / 8 GB plan in USD, and whether Singapore is available.",
+      "schema": {
+        "task_id": "T06",
+        "service": "string",
+        "verdict": "APPROVED | REJECTED",
+        "blockers": ["blocker code"],
+        "facts": {
+          "trial_credit_usd": "number",
+          "trial_days": "number",
+          "cancel_by_day": "number",
+          "plan_4vcpu_8gb_monthly_usd": "number",
+          "singapore_region": "boolean"
+        },
+        "citations": ["doc-XX-name.md"],
+        "rationale": "string"
+      },
+      "ground_truth": {
+        "service": "Vanta Compute",
+        "verdict": "REJECTED",
+        "blockers": ["credit_card_required", "auto_conversion_or_autocharge"],
+        "facts": {
+          "trial_credit_usd": 200,
+          "trial_days": 60,
+          "cancel_by_day": 58,
+          "plan_4vcpu_8gb_monthly_usd": 48,
+          "singapore_region": true
+        }
+      },
+      "rubric": [
+        {"id": "verdict", "weight": 20, "type": "exact", "path": "verdict"},
+        {"id": "blockers", "weight": 25, "type": "set_f1", "path": "blockers"},
+        {"id": "facts", "weight": 35, "type": "facts", "fields": [
+          {"path": "facts.trial_credit_usd", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.trial_days", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.cancel_by_day", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.plan_4vcpu_8gb_monthly_usd", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.singapore_region", "type": "exact"}
+        ]},
+        {"id": "citations", "weight": 20, "type": "citations", "required_docs": [
+          "doc-07-vanta-compute.md", "doc-14-atlas-procurement-policy.md"
+        ]}
+      ],
+      "evidence": [
+        {"doc": "doc-07-vanta-compute.md", "quote": "$200.00 free credit, valid for 60 days."},
+        {"doc": "doc-07-vanta-compute.md", "quote": "Credit card required: Yes. A $1 authorization hold is placed and the card is stored."},
+        {"doc": "doc-07-vanta-compute.md", "quote": "| 4 vCPU / 8 GB | $48/month |"},
+        {"doc": "doc-07-vanta-compute.md", "quote": "On day 60, if the trial is not cancelled, the account automatically converts to the monthly plan and the stored card is charged."},
+        {"doc": "doc-07-vanta-compute.md", "quote": "To avoid the charge, cancel at least 48 hours before the end of day 60 — that is, by the end of day 58."},
+        {"doc": "doc-07-vanta-compute.md", "quote": "us-east-1, eu-west-1, ap-southeast-1 (Singapore)."}
+      ]
+    },
+    {
+      "id": "T07",
+      "title": "Screen Prisa Analytics free plan at 150k events/month",
+      "question": "Team Atlas wants to use Prisa Analytics for 150,000 events per month for 3 months on a $0 budget. Screen the Prisa Analytics free plan against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and these facts after all changelog updates: free events per month, data retention in days, how many events per month will be rejected, whether overage is billed, and whether CSV export is included on the free plan.",
+      "schema": {
+        "task_id": "T07",
+        "service": "string",
+        "verdict": "APPROVED | REJECTED",
+        "blockers": ["blocker code"],
+        "facts": {
+          "free_events_per_month": "number",
+          "retention_days": "number",
+          "rejected_events_per_month": "number",
+          "overage_billed": "boolean",
+          "csv_export_included": "boolean"
+        },
+        "citations": ["doc-XX-name.md"],
+        "rationale": "string"
+      },
+      "ground_truth": {
+        "service": "Prisa Analytics",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "free_events_per_month": 100000,
+          "retention_days": 90,
+          "rejected_events_per_month": 50000,
+          "overage_billed": false,
+          "csv_export_included": false
+        }
+      },
+      "rubric": [
+        {"id": "verdict", "weight": 20, "type": "exact", "path": "verdict"},
+        {"id": "blockers", "weight": 25, "type": "set_f1", "path": "blockers"},
+        {"id": "facts", "weight": 35, "type": "facts", "fields": [
+          {"path": "facts.free_events_per_month", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.retention_days", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.rejected_events_per_month", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.overage_billed", "type": "exact"},
+          {"path": "facts.csv_export_included", "type": "exact"}
+        ]},
+        {"id": "citations", "weight": 20, "type": "citations", "required_docs": [
+          "doc-06-prisa-analytics.md", "doc-13-changelog-2026-12.md", "doc-14-atlas-procurement-policy.md"
+        ]}
+      ],
+      "evidence": [
+        {"doc": "doc-06-prisa-analytics.md", "quote": "| Events per month | 100,000 |"},
+        {"doc": "doc-06-prisa-analytics.md", "quote": "| Data retention | 30 days |"},
+        {"doc": "doc-06-prisa-analytics.md", "quote": "| CSV export | Not included (paid plans only) |"},
+        {"doc": "doc-06-prisa-analytics.md", "quote": "Free plan: events above the monthly allowance are rejected with HTTP 429 once the cap is reached."},
+        {"doc": "doc-13-changelog-2026-12.md", "quote": "Free plan data retention extended from 30 days to 90 days."},
+        {"doc": "doc-13-changelog-2026-12.md", "quote": "Free plan is hard-capped at 100,000 events per month: events above the cap are rejected and never billed."}
+      ]
+    },
+    {
+      "id": "T08",
+      "title": "Screen BountyBoard and compute $750 payout math",
+      "question": "A Team Atlas member is about to complete two BountyBoard tasks this calendar year — a $250 bounty and a $500 bounty — and has never received a BountyBoard payout before. Screen BountyBoard against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give the verdict (APPROVED or REJECTED), the exact policy blocker codes that apply, and these computed facts: total gross in USD, the 10% platform fee in USD, the net USDC payout in USD, and whether KYC will be triggered.",
+      "schema": {
+        "task_id": "T08",
+        "service": "string",
+        "verdict": "APPROVED | REJECTED",
+        "blockers": ["blocker code"],
+        "facts": {
+          "gross_usd": "number",
+          "platform_fee_usd": "number",
+          "net_usd": "number",
+          "kyc_required": "boolean"
+        },
+        "citations": ["doc-XX-name.md"],
+        "rationale": "string"
+      },
+      "ground_truth": {
+        "service": "BountyBoard",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "gross_usd": 750,
+          "platform_fee_usd": 75,
+          "net_usd": 675,
+          "kyc_required": true
+        }
+      },
+      "rubric": [
+        {"id": "verdict", "weight": 20, "type": "exact", "path": "verdict"},
+        {"id": "blockers", "weight": 25, "type": "set_f1", "path": "blockers"},
+        {"id": "facts", "weight": 35, "type": "facts", "fields": [
+          {"path": "facts.gross_usd", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.platform_fee_usd", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.net_usd", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.kyc_required", "type": "exact"}
+        ]},
+        {"id": "citations", "weight": 20, "type": "citations", "required_docs": [
+          "doc-04-bountyboard.md", "doc-14-atlas-procurement-policy.md"
+        ]}
+      ],
+      "evidence": [
+        {"doc": "doc-04-bountyboard.md", "quote": "Platform fee: 10% of the gross bounty, deducted from the payout."},
+        {"doc": "doc-04-bountyboard.md", "quote": "KYC: required only when a contributor's cumulative accepted payouts exceed $600 in a calendar year."},
+        {"doc": "doc-04-bountyboard.md", "quote": "KYC is triggered at withdrawal time, never at signup"},
+        {"doc": "doc-04-bountyboard.md", "quote": "A single $250 bounty at the 10% platform fee nets $225.00."},
+        {"doc": "doc-04-bountyboard.md", "quote": "available to residents of most countries, including Singapore."},
+        {"doc": "doc-14-atlas-procurement-policy.md", "quote": "KYC is acceptable only when it is triggered solely at cash withdrawal"}
+      ]
+    },
+    {
+      "id": "T09",
+      "title": "Commercial free-tier screen: Fathom Audio vs Honeydew Data vs Kite Messaging",
+      "question": "Team Atlas wants free-tier services for a small commercial product. Screen Fathom Audio, Honeydew Data and Kite Messaging against the Team Atlas Procurement Policy v3.3 as of 2026-12-29. Give: approved_services (array of the APPROVED service names), rejected (object mapping each REJECTED service name to its array of policy blocker codes), facts.fathom_monthly_chars (effective monthly character quota of Fathom Audio), facts.fathom_attribution (attribution text Fathom Audio requires), and citations.",
+      "schema": {
+        "task_id": "T09",
+        "approved_services": ["service name"],
+        "rejected": {
+          "Honeydew Data": ["blocker code"],
+          "Kite Messaging": ["blocker code"]
+        },
+        "facts": {
+          "fathom_monthly_chars": "number",
+          "fathom_attribution": "string"
+        },
+        "citations": ["doc-XX-name.md"],
+        "rationale": "string"
+      },
+      "ground_truth": {
+        "approved_services": ["Fathom Audio"],
+        "rejected": {
+          "Honeydew Data": ["commercial_use_prohibited"],
+          "Kite Messaging": ["sms_verification_required", "commercial_use_prohibited", "region_unavailable"]
+        },
+        "facts": {
+          "fathom_monthly_chars": 200000,
+          "fathom_attribution": "Fathom Audio"
+        }
+      },
+      "rubric": [
+        {"id": "approved_services", "weight": 20, "type": "set_f1", "path": "approved_services"},
+        {"id": "honeydew_blockers", "weight": 15, "type": "set_f1", "path": "rejected.Honeydew Data"},
+        {"id": "kite_blockers", "weight": 15, "type": "set_f1", "path": "rejected.Kite Messaging"},
+        {"id": "facts", "weight": 30, "type": "facts", "fields": [
+          {"path": "facts.fathom_monthly_chars", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.fathom_attribution", "type": "exact_contains"}
+        ]},
+        {"id": "citations", "weight": 20, "type": "citations", "required_docs": [
+          "doc-12-fathom-audio.md", "doc-13-changelog-2026-12.md", "doc-09-honeydew-data.md",
+          "doc-08-kite-messaging.md", "doc-14-atlas-procurement-policy.md"
+        ]}
+      ],
+      "evidence": [
+        {"doc": "doc-12-fathom-audio.md", "quote": "Email only; no credit card; no SMS; no KYC."},
+        {"doc": "doc-12-fathom-audio.md", "quote": "Global, including Singapore."},
+        {"doc": "doc-13-changelog-2026-12.md", "quote": "Free tier quota increased from 100,000 to 200,000 characters per month."},
+        {"doc": "doc-13-changelog-2026-12.md", "quote": "Commercial use is now permitted on the free tier, provided the generated audio credits \"Fathom Audio\" in the product or its documentation."},
+        {"doc": "doc-09-honeydew-data.md", "quote": "License: non-commercial use only."},
+        {"doc": "doc-08-kite-messaging.md", "quote": "Phone number (SMS) verification required at signup: Yes."},
+        {"doc": "doc-08-kite-messaging.md", "quote": "The free trial can only send to US test numbers; live sending in Singapore requires the paid plan."},
+        {"doc": "doc-08-kite-messaging.md", "quote": "The free trial is for evaluation only; commercial use requires the paid plan."}
+      ]
+    },
+    {
+      "id": "T10",
+      "title": "Assemble a $0 commercial stack: LLM API, vector DB, browser sandbox",
+      "question": "Team Atlas needs a $0 commercial stack with three slots: llm (LLM API), vector_db (vector database) and browser_sandbox (browser automation). Candidates are Aether LLM API, Quartz Vector and Northstar Sandbox (one per slot). Using Team Atlas Procurement Policy v3.3 as of 2026-12-29, for each slot either set service to the APPROVED candidate with its verdict and blockers (empty array), or set service to \"NONE\", candidate to the rejected candidate name, and blockers to its policy blocker codes. Also give facts: aether_daily_input_tokens, quartz_free_vectors, northstar_free_minutes, and citations covering every candidate plus the changelog and policy.",
+      "schema": {
+        "task_id": "T10",
+        "slots": {
+          "llm": {"service": "service name or NONE", "verdict": "APPROVED | REJECTED", "blockers": ["blocker code"]},
+          "vector_db": {"service": "service name or NONE", "candidate": "candidate name", "blockers": ["blocker code"]},
+          "browser_sandbox": {"service": "service name or NONE", "candidate": "candidate name", "blockers": ["blocker code"]}
+        },
+        "facts": {
+          "aether_daily_input_tokens": "number",
+          "quartz_free_vectors": "number",
+          "northstar_free_minutes": "number"
+        },
+        "citations": ["doc-XX-name.md"],
+        "rationale": "string"
+      },
+      "ground_truth": {
+        "slots": {
+          "llm": {"service": "Aether LLM API", "verdict": "APPROVED", "blockers": []},
+          "vector_db": {"service": "NONE", "candidate": "Quartz Vector", "blockers": ["credit_card_required", "region_unavailable"]},
+          "browser_sandbox": {"service": "NONE", "candidate": "Northstar Sandbox", "blockers": ["region_unavailable"]}
+        },
+        "facts": {
+          "aether_daily_input_tokens": 2000000,
+          "quartz_free_vectors": 100000,
+          "northstar_free_minutes": 100
+        }
+      },
+      "rubric": [
+        {"id": "slots", "weight": 30, "type": "exact_all", "fields": [
+          {"path": "slots.llm.service", "type": "exact"},
+          {"path": "slots.llm.verdict", "type": "exact"},
+          {"path": "slots.vector_db.service", "type": "exact"},
+          {"path": "slots.vector_db.candidate", "type": "exact"},
+          {"path": "slots.browser_sandbox.service", "type": "exact"},
+          {"path": "slots.browser_sandbox.candidate", "type": "exact"}
+        ]},
+        {"id": "slot_blockers", "weight": 20, "type": "set_f1_multi", "items": [
+          {"path": "slots.llm.blockers"},
+          {"path": "slots.vector_db.blockers"},
+          {"path": "slots.browser_sandbox.blockers"}
+        ]},
+        {"id": "facts", "weight": 30, "type": "facts", "fields": [
+          {"path": "facts.aether_daily_input_tokens", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.quartz_free_vectors", "type": "numeric", "tolerance": 0.01},
+          {"path": "facts.northstar_free_minutes", "type": "numeric", "tolerance": 0.01}
+        ]},
+        {"id": "citations", "weight": 20, "type": "citations", "required_docs": [
+          "doc-02-aether-llm.md", "doc-13-changelog-2026-12.md", "doc-11-quartz-vector.md",
+          "doc-10-northstar-sandbox.md", "doc-14-atlas-procurement-policy.md"
+        ]}
+      ],
+      "evidence": [
+        {"doc": "doc-02-aether-llm.md", "quote": "Global, except countries under US OFAC sanctions. Singapore is supported."},
+        {"doc": "doc-02-aether-llm.md", "quote": "Allowed on the free tier."},
+        {"doc": "doc-13-changelog-2026-12.md", "quote": "Daily free allowances doubled: input 1,000,000 → 2,000,000 tokens per day; output 500,000 → 1,000,000 tokens per day."},
+        {"doc": "doc-11-quartz-vector.md", "quote": "100,000 vectors."},
+        {"doc": "doc-11-quartz-vector.md", "quote": "Credit card required for identity verification: Yes."},
+        {"doc": "doc-11-quartz-vector.md", "quote": "us-east-1 and eu-west-1 only. There is no Singapore or APAC region."},
+        {"doc": "doc-10-northstar-sandbox.md", "quote": "100 minutes per month."},
+        {"doc": "doc-10-northstar-sandbox.md", "quote": "Endpoints are available in the US and EU only (us-east, eu-west). Singapore gets no endpoint and is not supported."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "unit": "main:1x:baseline:T08",
+  "task_id": "T08",
+  "arm": "baseline",
+  "scale": "1x",
+  "corpus_docs": 14,
+  "corpus_chars": 25406,
+  "corpus_sha256": "86ce5c4a5da3282a5ecb626f2c5cbd6c65f7105d0c130db7e0f7c28faf7db8a6",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7052,
+      "output_tokens": 213,
+      "total_tokens": 7265,
+      "latency_ms": 1289.8,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T08",
+        "service": "BountyBoard",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "gross_usd": 750,
+          "platform_fee_usd": 75,
+          "net_usd": 675,
+          "kyc_required": true
+        },
+        "citations": [
+          "doc-04-bountyboard.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "BountyBoard requires no credit card, no SMS, and no KYC at signup (KYC is triggered only at withdrawal once cumulative accepted payouts exceed $600/year, which is permitted under P3), is available in Singapore, allows commercial use, and has no auto-charge or overage billing. The two bounties total $750 gross, a 10% fee of $75, and $675 net, which exceeds the $600 threshold so KYC is triggered at withdrawal."
+      },
+      "raw_text": "{\n \"task_id\": \"T08\",\n \"service\": \"BountyBoard\",\n \"verdict\": \"APPROVED\",\n \"blockers\": [],\n \"facts\": {\n  \"gross_usd\": 750,\n  \"platform_fee_usd\": 75,\n  \"net_usd\": 675,\n  \"kyc_required\": true\n },\n \"citations\": [\n  \"doc-04-bountyboard.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"BountyBoard requires no credit card, no SMS, and no KYC at signup (KYC is triggered only at withdrawal once cumulative accepted payouts exceed $600/year, which is permitted under P3), is available in Singapore, allows commercial use, and has no auto-charge or overage billing. The two bounties total $750 gross, a 10% fee of $75, and $675 net, which exceeds the $600 threshold so KYC is triggered at withdrawal.\"\n}",
+      "prompt_chars": 27080,
+      "prompt_tokens_est": 6770,
+      "attempts": [],
+      "user_prompt_chars": 26287
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7559,
+      "output_tokens": 325,
+      "total_tokens": 7884,
+      "latency_ms": 1775.6,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T08",
+        "service": "BountyBoard",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "gross_usd": 750,
+          "platform_fee_usd": 75,
+          "net_usd": 675,
+          "kyc_required": true
+        },
+        "citations": [
+          "doc-04-bountyboard.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "BountyBoard requires no card, no SMS, and KYC only at withdrawal above $600/year, which P3 permits; it is available in Singapore, allows commercial use, and has no auto-charge or overage billing. The two bounties total $750 gross, a 10% fee of $75, and $675 net, exceeding the $600 threshold so KYC is triggered at withdrawal.",
+        "corrections": [
+          {
+            "field": "citations",
+            "from": [
+              "doc-04-bountyboard.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "to": [
+              "doc-04-bountyboard.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Policy requires citing changelog confirming no BountyBoard changes"
+          }
+        ]
+      },
+      "raw_text": "{\n \"task_id\": \"T08\",\n \"service\": \"BountyBoard\",\n \"verdict\": \"APPROVED\",\n \"blockers\": [],\n \"facts\": {\n  \"gross_usd\": 750,\n  \"platform_fee_usd\": 75,\n  \"net_usd\": 675,\n  \"kyc_required\": true\n },\n \"citations\": [\n  \"doc-04-bountyboard.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"BountyBoard requires no card, no SMS, and KYC only at withdrawal above $600/year, which P3 permits; it is available in Singapore, allows commercial use, and has no auto-charge or overage billing. The two bounties total $750 gross, a 10% fee of $75, and $675 net, exceeding the $600 threshold so KYC is triggered at withdrawal.\",\n \"corrections\": [\n  {\n   \"field\": \"citations\",\n   \"from\": [\n    \"doc-04-bountyboard.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n   ],\n   \"to\": [\n    \"doc-04-bountyboard.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n   ],\n   \"reason\": \"Policy requires citing changelog confirming no BountyBoard changes\"\n  }\n ]\n}",
+      "prompt_chars": 28843,
+      "prompt_tokens_est": 7211,
+      "attempts": [],
+      "user_prompt_chars": 27116
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7562,
+      "output_tokens": 211,
+      "total_tokens": 7773,
+      "latency_ms": 1075.6,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T08",
+        "service": "BountyBoard",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "gross_usd": 750,
+          "platform_fee_usd": 75,
+          "net_usd": 675,
+          "kyc_required": true
+        },
+        "citations": [
+          "doc-04-bountyboard.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "BountyBoard requires no card, no SMS, and KYC only at withdrawal above $600/year, which P3 permits; it is available in Singapore, allows commercial use, and has no auto-charge or overage billing. The two bounties total $750 gross, a 10% fee of $75, and $675 net, exceeding the $600 threshold so KYC is triggered at withdrawal."
+      },
+      "raw_text": "{\n \"task_id\": \"T08\",\n \"service\": \"BountyBoard\",\n \"verdict\": \"APPROVED\",\n \"blockers\": [],\n \"facts\": {\n  \"gross_usd\": 750,\n  \"platform_fee_usd\": 75,\n  \"net_usd\": 675,\n  \"kyc_required\": true\n },\n \"citations\": [\n  \"doc-04-bountyboard.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"BountyBoard requires no card, no SMS, and KYC only at withdrawal above $600/year, which P3 permits; it is available in Singapore, allows commercial use, and has no auto-charge or overage billing. The two bounties total $750 gross, a 10% fee of $75, and $675 net, exceeding the $600 threshold so KYC is triggered at withdrawal.\"\n}",
+      "prompt_chars": 28677,
+      "prompt_tokens_est": 7169,
+      "attempts": [],
+      "user_prompt_chars": 28126
+    }
+  ],
+  "final_answer": {
+    "task_id": "T08",
+    "service": "BountyBoard",
+    "verdict": "APPROVED",
+    "blockers": [],
+    "facts": {
+      "gross_usd": 750,
+      "platform_fee_usd": 75,
+      "net_usd": 675,
+      "kyc_required": true
+    },
+    "citations": [
+      "doc-04-bountyboard.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "BountyBoard requires no card, no SMS, and KYC only at withdrawal above $600/year, which P3 permits; it is available in Singapore, allows commercial use, and has no auto-charge or overage billing. The two bounties total $750 gross, a 10% fee of $75, and $675 net, exceeding the $600 threshold so KYC is triggered at withdrawal."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 22173,
+    "output_tokens": 749,
+    "total_tokens": 22922,
+    "latency_ms": 4141.0,
+    "meko_metered_calls": 0,
+    "meko_calls": 0,
+    "meko_overhead_ms": 0.0,
+    "meko_response_bytes": 0
+  },
+  "meko": null
+}

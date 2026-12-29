@@ -1,0 +1,163 @@
+{
+  "unit": "main:1x:baseline:T02",
+  "task_id": "T02",
+  "arm": "baseline",
+  "scale": "1x",
+  "corpus_docs": 14,
+  "corpus_chars": 25406,
+  "corpus_sha256": "86ce5c4a5da3282a5ecb626f2c5cbd6c65f7105d0c130db7e0f7c28faf7db8a6",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7032,
+      "output_tokens": 181,
+      "total_tokens": 7213,
+      "latency_ms": 1297.0,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T02",
+        "service": "Aether LLM API",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "daily_input_tokens": 2000000,
+          "daily_output_tokens": 1000000,
+          "rpm": 20,
+          "context_window_tokens": 128000,
+          "singapore_supported": true
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API's free tier requires no card, SMS, or KYC, is available in Singapore, permits commercial use, and is hard-capped with no auto-charge, so it violates none of P1–P7. The changelog doubles the daily token allowances and raises the rate limit to 20 RPM."
+      },
+      "raw_text": "{\"task_id\":\"T02\",\"service\":\"Aether LLM API\",\"verdict\":\"APPROVED\",\"blockers\":[],\"facts\":{\"daily_input_tokens\":2000000,\"daily_output_tokens\":1000000,\"rpm\":20,\"context_window_tokens\":128000,\"singapore_supported\":true},\"citations\":[\"doc-02-aether-llm.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Aether LLM API's free tier requires no card, SMS, or KYC, is available in Singapore, permits commercial use, and is hard-capped with no auto-charge, so it violates none of P1–P7. The changelog doubles the daily token allowances and raises the rate limit to 20 RPM.\"}",
+      "prompt_chars": 27033,
+      "prompt_tokens_est": 6758,
+      "attempts": [],
+      "user_prompt_chars": 26240
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7507,
+      "output_tokens": 187,
+      "total_tokens": 7694,
+      "latency_ms": 1044.5,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T02",
+        "service": "Aether LLM API",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "daily_input_tokens": 2000000,
+          "daily_output_tokens": 1000000,
+          "rpm": 20,
+          "context_window_tokens": 128000,
+          "singapore_supported": true
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API's free tier requires no card, SMS, or KYC, is available in Singapore, permits commercial use, and is hard-capped with no auto-charge, so it violates none of P1–P7. The changelog doubles the daily token allowances and raises the rate limit to 20 RPM.",
+        "corrections": []
+      },
+      "raw_text": "{\"task_id\":\"T02\",\"service\":\"Aether LLM API\",\"verdict\":\"APPROVED\",\"blockers\":[],\"facts\":{\"daily_input_tokens\":2000000,\"daily_output_tokens\":1000000,\"rpm\":20,\"context_window_tokens\":128000,\"singapore_supported\":true},\"citations\":[\"doc-02-aether-llm.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Aether LLM API's free tier requires no card, SMS, or KYC, is available in Singapore, permits commercial use, and is hard-capped with no auto-charge, so it violates none of P1–P7. The changelog doubles the daily token allowances and raises the rate limit to 20 RPM.\",\"corrections\":[]}",
+      "prompt_chars": 28687,
+      "prompt_tokens_est": 7172,
+      "attempts": [],
+      "user_prompt_chars": 26960
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 7372,
+      "output_tokens": 182,
+      "total_tokens": 7554,
+      "latency_ms": 1312.2,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T02",
+        "service": "Aether LLM API",
+        "verdict": "APPROVED",
+        "blockers": [],
+        "facts": {
+          "daily_input_tokens": 2000000,
+          "daily_output_tokens": 1000000,
+          "rpm": 20,
+          "context_window_tokens": 128000,
+          "singapore_supported": true
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API's free tier requires no card, SMS, or KYC, is available in Singapore, permits commercial use, and is hard-capped with no auto-charge, so it violates none of P1–P7. The December changelog doubles the daily token allowances and raises the rate limit to 20 RPM."
+      },
+      "raw_text": "{\"task_id\":\"T02\",\"service\":\"Aether LLM API\",\"verdict\":\"APPROVED\",\"blockers\":[],\"facts\":{\"daily_input_tokens\":2000000,\"daily_output_tokens\":1000000,\"rpm\":20,\"context_window_tokens\":128000,\"singapore_supported\":true},\"citations\":[\"doc-02-aether-llm.md\",\"doc-13-changelog-2026-12.md\",\"doc-14-atlas-procurement-policy.md\"],\"rationale\":\"Aether LLM API's free tier requires no card, SMS, or KYC, is available in Singapore, permits commercial use, and is hard-capped with no auto-charge, so it violates none of P1–P7. The December changelog doubles the daily token allowances and raises the rate limit to 20 RPM.\"}",
+      "prompt_chars": 28133,
+      "prompt_tokens_est": 7033,
+      "attempts": [],
+      "user_prompt_chars": 27582
+    }
+  ],
+  "final_answer": {
+    "task_id": "T02",
+    "service": "Aether LLM API",
+    "verdict": "APPROVED",
+    "blockers": [],
+    "facts": {
+      "daily_input_tokens": 2000000,
+      "daily_output_tokens": 1000000,
+      "rpm": 20,
+      "context_window_tokens": 128000,
+      "singapore_supported": true
+    },
+    "citations": [
+      "doc-02-aether-llm.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Aether LLM API's free tier requires no card, SMS, or KYC, is available in Singapore, permits commercial use, and is hard-capped with no auto-charge, so it violates none of P1–P7. The December changelog doubles the daily token allowances and raises the rate limit to 20 RPM."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 21911,
+    "output_tokens": 550,
+    "total_tokens": 22461,
+    "latency_ms": 3653.7,
+    "meko_metered_calls": 0,
+    "meko_calls": 0,
+    "meko_overhead_ms": 0.0,
+    "meko_response_bytes": 0
+  },
+  "meko": null
+}

@@ -1,0 +1,716 @@
+{
+  "unit": "main:1x:meko:T10",
+  "task_id": "T10",
+  "arm": "meko",
+  "scale": "1x",
+  "steps": [
+    {
+      "role": "scout",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 1188,
+      "output_tokens": 274,
+      "total_tokens": 1462,
+      "latency_ms": 1356.4,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T10",
+        "slots": {
+          "llm": {
+            "service": "Aether LLM API",
+            "verdict": "APPROVED",
+            "blockers": []
+          },
+          "vector_db": {
+            "service": "NONE",
+            "candidate": "Quartz Vector",
+            "blockers": []
+          },
+          "browser_sandbox": {
+            "service": "NONE",
+            "candidate": "Northstar Sandbox",
+            "blockers": []
+          }
+        },
+        "facts": {
+          "aether_daily_input_tokens": "number",
+          "quartz_free_vectors": "number",
+          "northstar_free_minutes": "number"
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API meets the policy: no credit card, no SMS, no KYC, Singapore supported, and the free tier is hard-capped with no stored card. The retrieved context contains no documents for Quartz Vector or Northstar Sandbox, so their facts and blockers cannot be determined."
+      },
+      "raw_text": "{\n \"task_id\": \"T10\",\n \"slots\": {\n  \"llm\": {\n   \"service\": \"Aether LLM API\",\n   \"verdict\": \"APPROVED\",\n   \"blockers\": []\n  },\n  \"vector_db\": {\n   \"service\": \"NONE\",\n   \"candidate\": \"Quartz Vector\",\n   \"blockers\": []\n  },\n  \"browser_sandbox\": {\n   \"service\": \"NONE\",\n   \"candidate\": \"Northstar Sandbox\",\n   \"blockers\": []\n  }\n },\n \"facts\": {\n  \"aether_daily_input_tokens\": \"number\",\n  \"quartz_free_vectors\": \"number\",\n  \"northstar_free_minutes\": \"number\"\n },\n \"citations\": [\n  \"doc-02-aether-llm.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Aether LLM API meets the policy: no credit card, no SMS, no KYC, Singapore supported, and the free tier is hard-capped with no stored card. The retrieved context contains no documents for Quartz Vector or Northstar Sandbox, so their facts and blockers cannot be determined.\"\n}",
+      "prompt_chars": 4523,
+      "prompt_tokens_est": 1131,
+      "attempts": [],
+      "user_prompt_chars": 3730
+    },
+    {
+      "role": "verifier",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2603,
+      "output_tokens": 530,
+      "total_tokens": 3133,
+      "latency_ms": 2397.7,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T10",
+        "slots": {
+          "llm": {
+            "service": "Aether LLM API",
+            "verdict": "APPROVED",
+            "blockers": []
+          },
+          "vector_db": {
+            "service": "NONE",
+            "candidate": "Quartz Vector",
+            "blockers": [
+              "credit_card_required"
+            ]
+          },
+          "browser_sandbox": {
+            "service": "NONE",
+            "candidate": "Northstar Sandbox",
+            "blockers": []
+          }
+        },
+        "facts": {
+          "aether_daily_input_tokens": 2000000,
+          "quartz_free_vectors": "number",
+          "northstar_free_minutes": "number"
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-11-quartz-vector.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API violates none of P1-P7, so it is approved for the LLM slot. Quartz Vector requires a credit card for identity verification (P1), so it is rejected; no Northstar Sandbox document was retrieved, so its facts and blockers cannot be determined.",
+        "corrections": [
+          {
+            "field": "slots.vector_db.blockers",
+            "from": [],
+            "to": [
+              "credit_card_required"
+            ],
+            "reason": "Quartz requires credit card for identity verification (P1)"
+          },
+          {
+            "field": "facts.aether_daily_input_tokens",
+            "from": "number",
+            "to": 2000000,
+            "reason": "Aether free tier allows 2,000,000 input tokens daily"
+          },
+          {
+            "field": "citations",
+            "from": [
+              "doc-02-aether-llm.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "to": [
+              "doc-02-aether-llm.md",
+              "doc-11-quartz-vector.md",
+              "doc-13-changelog-2026-12.md",
+              "doc-14-atlas-procurement-policy.md"
+            ],
+            "reason": "Add Quartz Vector vendor document citation"
+          }
+        ]
+      },
+      "raw_text": "{\n  \"task_id\": \"T10\",\n  \"slots\": {\n    \"llm\": {\n      \"service\": \"Aether LLM API\",\n      \"verdict\": \"APPROVED\",\n      \"blockers\": []\n    },\n    \"vector_db\": {\n      \"service\": \"NONE\",\n      \"candidate\": \"Quartz Vector\",\n      \"blockers\": [\"credit_card_required\"]\n    },\n    \"browser_sandbox\": {\n      \"service\": \"NONE\",\n      \"candidate\": \"Northstar Sandbox\",\n      \"blockers\": []\n    }\n  },\n  \"facts\": {\n    \"aether_daily_input_tokens\": 2000000,\n    \"quartz_free_vectors\": \"number\",\n    \"northstar_free_minutes\": \"number\"\n  },\n  \"citations\": [\n    \"doc-02-aether-llm.md\",\n    \"doc-11-quartz-vector.md\",\n    \"doc-13-changelog-2026-12.md\",\n    \"doc-14-atlas-procurement-policy.md\"\n  ],\n  \"rationale\": \"Aether LLM API violates none of P1-P7, so it is approved for the LLM slot. Quartz Vector requires a credit card for identity verification (P1), so it is rejected; no Northstar Sandbox document was retrieved, so its facts and blockers cannot be determined.\",\n  \"corrections\": [\n    {\n      \"field\": \"slots.vector_db.blockers\",\n      \"from\": [],\n      \"to\": [\"credit_card_required\"],\n      \"reason\": \"Quartz requires credit card for identity verification (P1)\"\n    },\n    {\n      \"field\": \"facts.aether_daily_input_tokens\",\n      \"from\": \"number\",\n      \"to\": 2000000,\n      \"reason\": \"Aether free tier allows 2,000,000 input tokens daily\"\n    },\n    {\n      \"field\": \"citations\",\n      \"from\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"],\n      \"to\": [\"doc-02-aether-llm.md\", \"doc-11-quartz-vector.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"],\n      \"reason\": \"Add Quartz Vector vendor document citation\"\n    }\n  ]\n}",
+      "prompt_chars": 9270,
+      "prompt_tokens_est": 2318,
+      "attempts": [],
+      "user_prompt_chars": 7543
+    },
+    {
+      "role": "synth",
+      "llm_calls": 1,
+      "repairs": 0,
+      "input_tokens": 2374,
+      "output_tokens": 313,
+      "total_tokens": 2687,
+      "latency_ms": 1249.8,
+      "provider": "sybil",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "providers_used": [
+        "sybil"
+      ],
+      "reasoning_chars": 0,
+      "parse_ok": true,
+      "parsed": {
+        "task_id": "T10",
+        "slots": {
+          "llm": {
+            "service": "Aether LLM API",
+            "verdict": "APPROVED",
+            "blockers": []
+          },
+          "vector_db": {
+            "service": "NONE",
+            "candidate": "Quartz Vector",
+            "blockers": [
+              "credit_card_required"
+            ]
+          },
+          "browser_sandbox": {
+            "service": "NONE",
+            "candidate": "Northstar Sandbox",
+            "blockers": []
+          }
+        },
+        "facts": {
+          "aether_daily_input_tokens": 2000000,
+          "quartz_free_vectors": "number",
+          "northstar_free_minutes": "number"
+        },
+        "citations": [
+          "doc-02-aether-llm.md",
+          "doc-11-quartz-vector.md",
+          "doc-13-changelog-2026-12.md",
+          "doc-14-atlas-procurement-policy.md"
+        ],
+        "rationale": "Aether LLM API triggers none of P1-P7 (no card, SMS, or KYC; Singapore supported; hard-capped free tier), so it is approved for the LLM slot. Quartz Vector requires a credit card for identity verification (P1), so it is rejected, and no Northstar Sandbox document was retrieved, leaving its facts and blockers undetermined."
+      },
+      "raw_text": "{\n \"task_id\": \"T10\",\n \"slots\": {\n  \"llm\": {\n   \"service\": \"Aether LLM API\",\n   \"verdict\": \"APPROVED\",\n   \"blockers\": []\n  },\n  \"vector_db\": {\n   \"service\": \"NONE\",\n   \"candidate\": \"Quartz Vector\",\n   \"blockers\": [\n    \"credit_card_required\"\n   ]\n  },\n  \"browser_sandbox\": {\n   \"service\": \"NONE\",\n   \"candidate\": \"Northstar Sandbox\",\n   \"blockers\": []\n  }\n },\n \"facts\": {\n  \"aether_daily_input_tokens\": 2000000,\n  \"quartz_free_vectors\": \"number\",\n  \"northstar_free_minutes\": \"number\"\n },\n \"citations\": [\n  \"doc-02-aether-llm.md\",\n  \"doc-11-quartz-vector.md\",\n  \"doc-13-changelog-2026-12.md\",\n  \"doc-14-atlas-procurement-policy.md\"\n ],\n \"rationale\": \"Aether LLM API triggers none of P1-P7 (no card, SMS, or KYC; Singapore supported; hard-capped free tier), so it is approved for the LLM slot. Quartz Vector requires a credit card for identity verification (P1), so it is rejected, and no Northstar Sandbox document was retrieved, leaving its facts and blockers undetermined.\"\n}",
+      "prompt_chars": 7657,
+      "prompt_tokens_est": 1914,
+      "attempts": [],
+      "user_prompt_chars": 7106
+    }
+  ],
+  "final_answer": {
+    "task_id": "T10",
+    "slots": {
+      "llm": {
+        "service": "Aether LLM API",
+        "verdict": "APPROVED",
+        "blockers": []
+      },
+      "vector_db": {
+        "service": "NONE",
+        "candidate": "Quartz Vector",
+        "blockers": [
+          "credit_card_required"
+        ]
+      },
+      "browser_sandbox": {
+        "service": "NONE",
+        "candidate": "Northstar Sandbox",
+        "blockers": []
+      }
+    },
+    "facts": {
+      "aether_daily_input_tokens": 2000000,
+      "quartz_free_vectors": "number",
+      "northstar_free_minutes": "number"
+    },
+    "citations": [
+      "doc-02-aether-llm.md",
+      "doc-11-quartz-vector.md",
+      "doc-13-changelog-2026-12.md",
+      "doc-14-atlas-procurement-policy.md"
+    ],
+    "rationale": "Aether LLM API triggers none of P1-P7 (no card, SMS, or KYC; Singapore supported; hard-capped free tier), so it is approved for the LLM slot. Quartz Vector requires a credit card for identity verification (P1), so it is rejected, and no Northstar Sandbox document was retrieved, leaving its facts and blockers undetermined."
+  },
+  "totals": {
+    "llm_calls": 3,
+    "input_tokens": 6165,
+    "output_tokens": 1117,
+    "total_tokens": 7282,
+    "latency_ms": 5003.9,
+    "meko_metered_calls": 10,
+    "meko_calls": 14,
+    "meko_overhead_ms": 13348.2,
+    "meko_response_bytes": 126103
+  },
+  "meko": {
+    "scout": {
+      "conversation_id": "78f094fd77844113a6372e46ceefafc5",
+      "chunks": [
+        {
+          "chunk_id": "57665a5a-7442-58a9-bd7d-689fd6707fef",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.929842694512771,
+          "distance": 0.31443055054704616,
+          "match_type": "semantic",
+          "text": "Section: Aether LLM API — Free Tier > Region availability\n\nGlobal, except countries under US OFAC sanctions. Singapore is supported."
+        },
+        {
+          "chunk_id": "1157f848-e021-5552-9c2f-f4333c116bf5",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.9133309681073843,
+          "distance": 0.2522175496222696,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Signup and verification\n\nCredit card required: No.SMS verification: Not required.KYC: Not required — email verification only."
+        },
+        {
+          "chunk_id": "fea3ba87-988a-52db-bb3c-83a839e74e11",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.9116667708147096,
+          "distance": 0.3977990506022673,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Limits and billing\n\nNo payment card is stored by default. Once the daily free allowance is exhausted, requests return HTTP 429 with error code quota_exceeded until the next UTC day: the free tier is hard-capped and cannot produce a charge. Paid usage requires a separate explicit upgrade with a card."
+        },
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.8104222483003002,
+          "distance": 0.29012033943333126,
+          "match_type": "hybrid",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        },
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.43573328072667433,
+          "distance": 0.49371008171099984,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Aether LLM API, Quartz Vector, Northstar Sandbox free tier signup verification credit card SMS KYC region availability Singapore commercial use",
+            "returned": 7,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 7000,
+              "knowledge_base": {
+                "tokens_sent": 7000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 5000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 6000
+              },
+              "tokens_saved": 103000
+            }
+          },
+          {
+            "query": "Aether LLM API, Quartz Vector, Northstar Sandbox free tier specifications limits quota credit billing auto-recharge hard cap December 2026 changelog update",
+            "returned": 4,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 4000,
+              "knowledge_base": {
+                "tokens_sent": 4000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 2000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 3000
+              },
+              "tokens_saved": 106000
+            }
+          }
+        ],
+        "pool_size": 9,
+        "selected": 5,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "b76ffe90-93d1-4c7b-8123-f2bfb408243d",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T10][SCOUT] ScoutAgent draft for Assemble a $0 commercial stack: LLM API, vector DB, browser sandbox: {\"task_id\": \"T10\", \"slots\": {\"llm\": {\"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": []}, \"vector_db\": {\"service\": \"NONE\", \"candidate\": \"Quartz Vector\", \"blockers\": []}, \"browser_sandbox\": {\"service\": \"NONE\", \"candidate\": \"Northstar Sandbox\", \"blockers\": []}}, \"facts\": {\"aether_daily_input_tokens\": \"number\", \"quartz_free_vectors\": \"number\", \"northstar_free_minutes\": \"number\"}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API meets the policy: no credit card, no SMS, no KYC, Singapore supported, and the free tier is hard-capped with no stored card. The retrieved context contains no documents for Quartz Vector or Northstar Sandbox, so their facts and blockers cannot be determined.\"}",
+        "text_chars": 909
+      }
+    },
+    "verifier": {
+      "conversation_id": "af7618c66cfd4c18a816749989879575",
+      "memory_hits": [
+        {
+          "memory_id": "b76ffe90-93d1-4c7b-8123-f2bfb408243d",
+          "memory": "[TOKENLEDGER][T10][SCOUT] ScoutAgent draft for Assemble a $0 commercial stack: LLM API, vector DB, browser sandbox: {\"task_id\": \"T10\", \"slots\": {\"llm\": {\"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": []}, \"vector_db\": {\"service\": \"NONE\", \"candidate\": \"Quartz Vector\", \"blockers\": []}, \"browser_sandbox\": {\"service\": \"NONE\", \"candidate\": \"Northstar Sandbox\", \"blockers\": []}}, \"facts\": {\"aether_daily_input_tokens\": \"number\", \"quartz_free_vectors\": \"number\", \"northstar_free_minutes\": \"number\"}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API meets the policy: no credit card, no SMS, no KYC, Singapore supported, and the free tier is hard-capped with no stored card. The retrieved context contains no documents for Quartz Vector or Northstar Sandbox, so their facts and blockers cannot be determined.\"}",
+          "score": 0.8128956454322854,
+          "metadata": {
+            "unit": "main:1x:meko:T10",
+            "task_id": "T10",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "07c226f9-e170-4aab-b9be-f9cfc36c30d8",
+          "memory": "[TOKENLEDGER][T02][SCOUT] ScoutAgent draft for Screen Aether LLM API free tier: {\"task_id\": \"T02\", \"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"daily_input_tokens\": 2000000, \"daily_output_tokens\": 1000000, \"rpm\": 20, \"context_window_tokens\": 0, \"singapore_supported\": true}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API's free tier requires no credit card, SMS, or KYC, supports Singapore, and is hard-capped with no auto-charge, so no policy blockers apply. Effective limits after changelog updates are 2,000,000 input and 1,000,000 output tokens per day and 20 RPM; the context window is not stated in the retrieved context.\"}",
+          "score": 0.5819959109422109,
+          "metadata": {
+            "unit": "main:1x:meko:T02",
+            "task_id": "T02",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "d711c75b-85fd-4a85-981a-6de04ad4accc",
+          "memory": "[TOKENLEDGER][T04][SCOUT] ScoutAgent draft for Screen CloudSprint dev sandbox free plan: {\"task_id\": \"T04\", \"service\": \"CloudSprint Dev Sandbox Free Plan\", \"verdict\": \"REJECTED\", \"blockers\": [\"region_unavailable\"], \"facts\": {\"monthly_hours\": 50, \"concurrent_sandboxes\": 0, \"github_min_age_days\": 90, \"singapore_region\": false}, \"citations\": [\"doc-03-cloudsprint-sandboxes.md\"], \"rationale\": \"CloudSprint does not operate an APAC or Singapore region, which violates the Team Atlas Procurement Policy v3.3 region requirement. Signup requires no credit card, SMS, or KYC, and the 50-hour monthly cap is a hard cap.\"}",
+          "score": 0.5725635124931548,
+          "metadata": {
+            "unit": "main:1x:meko:T04",
+            "task_id": "T04",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 3
+      },
+      "chunks": [
+        {
+          "chunk_id": "ddfb1369-373c-53d9-ae4b-309268866444",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9977276899322556,
+          "distance": 0.3076578702097208,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Hard rules (any violation = REJECTED)\n\nP1 — No payment card. A service must not require a credit or debit card, or any other payment method, to sign up or start a trial. Blocker code: credit_card_required.P2 — No SMS verification. A service must not require phone or SMS verification. Blocker code: sms_verification_required.P3 — No KYC at signup or during normal use. KYC is acceptable only when it is triggered solely at cash withdrawal (for example, a payout above a threshold). Blocker code: kyc_at_signup.P4 — Singapore availability. The service must be usable from Singapore: either global availability or a Singapore/APAC region. Blocker code: region_unavailable.P5 — Commercial use allowed on the free tier. Blocker code: commercial_use_prohibited.P6 — No automatic conversion to paid, no auto-recharge, and no charge to a stored payment method without an explicit opt-in. Blocker code: auto_conversion_or_autocharge.P7 — Hard cap on the free allowance. Once the free quota is exhausted, usage must stop or be refused; overage must never be billed automatically. Blocker code: overage_not_hard_capped."
+        },
+        {
+          "chunk_id": "962adb66-8008-51f6-bb62-ada60d12cec1",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9943837569751002,
+          "distance": 0.38185723218942347,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > How the screening works\n\nRead the vendor's latest values (vendor document plus changelog).Check each hard rule P1–P7 against those values.Collect every blocker code that applies. If the list is empty the service is APPROVED; otherwise it is REJECTED.Record non-policy gates (for example, GitHub account age) as operational notes without a blocker code.Cite the vendor document, the changelog if a value was superseded, and this policy."
+        },
+        {
+          "chunk_id": "bbf7deb4-6475-5084-95a6-27fb04d68234",
+          "doc": "doc-14-atlas-procurement-policy.md",
+          "score": 0.9924352734296176,
+          "distance": 0.3413515077800493,
+          "match_type": "hybrid",
+          "text": "Section: Team Atlas Procurement Policy — v3.3 > Notes\n\nA service is APPROVED only if it violates none of P1–P7; otherwise it is REJECTED.Non-policy gates (for example, a minimum GitHub account age) do not by themselves trigger a blocker code, but they should be recorded as operational notes.The Team Atlas vendor watch publishes updates in doc-13-changelog-2026-12.md. The changelog supersedes the vendor documents' \"last reviewed\" values.Provenance: every document in this vendor pack is synthetic and was written for the TokenLedger benchmark; the vendors, prices and policies are fictional."
+        },
+        {
+          "chunk_id": "1157f848-e021-5552-9c2f-f4333c116bf5",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.9097378604820738,
+          "distance": 0.3342707577565074,
+          "match_type": "hybrid",
+          "text": "Section: Aether LLM API — Free Tier > Signup and verification\n\nCredit card required: No.SMS verification: Not required.KYC: Not required — email verification only."
+        },
+        {
+          "chunk_id": "57665a5a-7442-58a9-bd7d-689fd6707fef",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.7919569804854597,
+          "distance": 0.3796421429715635,
+          "match_type": "semantic",
+          "text": "Section: Aether LLM API — Free Tier > Region availability\n\nGlobal, except countries under US OFAC sanctions. Singapore is supported."
+        },
+        {
+          "chunk_id": "fcbe6528-c1a6-56cd-8e4e-00f1fcedb8a9",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.7331527310274589,
+          "distance": 0.40161749815992986,
+          "match_type": "semantic",
+          "text": "Section: Aether LLM API — Free Tier > Commercial use\n\nAllowed on the free tier."
+        },
+        {
+          "chunk_id": "e32ae91c-04d2-5897-9c89-4a1bf51028db",
+          "doc": "doc-13-changelog-2026-12.md",
+          "score": 0.6969856432636291,
+          "distance": 0.3475127089608929,
+          "match_type": "semantic",
+          "text": "Section: Vendor Changelog — December 2026 > 2026-12-27 — Aether LLM API (doc-02)\n\nFree-tier rate limit raised from 15 to 20 requests per minute (RPM)."
+        },
+        {
+          "chunk_id": "324e94b3-01d7-5c39-bcd1-f2dbda941030",
+          "doc": "doc-11-quartz-vector.md",
+          "score": 0.2903732602933461,
+          "distance": 0.49387404424143555,
+          "match_type": "hybrid",
+          "text": "Section: Quartz Vector — Vector Database > Signup and verification\n\nCredit card required for identity verification: Yes.SMS: not required.KYC: not required."
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Team Atlas Procurement Policy v3.3 hard rules P1 P2 P3 P4 P5 P6 P7 blocker codes Aether LLM API, Quartz Vector, Northstar Sandbox",
+            "returned": 5,
+            "match_quality": "mid",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 3000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 4000
+              },
+              "tokens_saved": 105000
+            }
+          },
+          {
+            "query": "Aether LLM API, Quartz Vector, Northstar Sandbox free tier signup verification credit card SMS KYC region Singapore commercial use billing limits December 2026 changelog update",
+            "returned": 9,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 9000,
+              "knowledge_base": {
+                "tokens_sent": 9000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 7000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 8000
+              },
+              "tokens_saved": 101000
+            }
+          }
+        ],
+        "pool_size": 14,
+        "selected": 8,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "memory_write": {
+        "memory_id": "7a9dc0ca-d94e-46ef-b4d8-8a62d2c6f3cf",
+        "event": "ADD",
+        "memory": "[TOKENLEDGER][T10][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Assemble a $0 commercial stack: LLM API, vector DB, browser sandbox: {\"task_id\": \"T10\", \"slots\": {\"llm\": {\"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": []}, \"vector_db\": {\"service\": \"NONE\", \"candidate\": \"Quartz Vector\", \"blockers\": [\"credit_card_required\"]}, \"browser_sandbox\": {\"service\": \"NONE\", \"candidate\": \"Northstar Sandbox\", \"blockers\": []}}, \"facts\": {\"aether_daily_input_tokens\": 2000000, \"quartz_free_vectors\": \"number\", \"northstar_free_minutes\": \"number\"}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-11-quartz-vector.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API violates none of P1-P7, so it is approved for the LLM slot. Quartz Vector requires a credit card for identity verification (P1), so it is rejected; no Northstar Sandbox document was retrieved, so its facts and blockers cannot be determined.\"} CORRECTIONS: [{\"field\": \"slots.vector_db.blockers\", \"from\": [], \"to\": [\"credit_card_required\"], \"reason\": \"Quartz requires credit card for identity verification (P1)\"}, {\"field\": \"facts.aether_daily_input_tokens\", \"from\": \"number\", \"to\": 2000000, \"reason\": \"Aether free tier allows 2,000,000 input tokens daily\"}, {\"field\": \"citations\", \"from\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"to\": [\"doc-02-aether-llm.md\", \"doc-11-quartz-vector.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Add Quartz Vector vendor document citation\"}]",
+        "text_chars": 1583
+      }
+    },
+    "synthesizer": {
+      "conversation_id": "b2de7f57b245451380026661035e072b",
+      "memory_hits": [
+        {
+          "memory_id": "b76ffe90-93d1-4c7b-8123-f2bfb408243d",
+          "memory": "[TOKENLEDGER][T10][SCOUT] ScoutAgent draft for Assemble a $0 commercial stack: LLM API, vector DB, browser sandbox: {\"task_id\": \"T10\", \"slots\": {\"llm\": {\"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": []}, \"vector_db\": {\"service\": \"NONE\", \"candidate\": \"Quartz Vector\", \"blockers\": []}, \"browser_sandbox\": {\"service\": \"NONE\", \"candidate\": \"Northstar Sandbox\", \"blockers\": []}}, \"facts\": {\"aether_daily_input_tokens\": \"number\", \"quartz_free_vectors\": \"number\", \"northstar_free_minutes\": \"number\"}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API meets the policy: no credit card, no SMS, no KYC, Singapore supported, and the free tier is hard-capped with no stored card. The retrieved context contains no documents for Quartz Vector or Northstar Sandbox, so their facts and blockers cannot be determined.\"}",
+          "score": 0.6370382132070591,
+          "metadata": {
+            "unit": "main:1x:meko:T10",
+            "task_id": "T10",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "7a9dc0ca-d94e-46ef-b4d8-8a62d2c6f3cf",
+          "memory": "[TOKENLEDGER][T10][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Assemble a $0 commercial stack: LLM API, vector DB, browser sandbox: {\"task_id\": \"T10\", \"slots\": {\"llm\": {\"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": []}, \"vector_db\": {\"service\": \"NONE\", \"candidate\": \"Quartz Vector\", \"blockers\": [\"credit_card_required\"]}, \"browser_sandbox\": {\"service\": \"NONE\", \"candidate\": \"Northstar Sandbox\", \"blockers\": []}}, \"facts\": {\"aether_daily_input_tokens\": 2000000, \"quartz_free_vectors\": \"number\", \"northstar_free_minutes\": \"number\"}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-11-quartz-vector.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API violates none of P1-P7, so it is approved for the LLM slot. Quartz Vector requires a credit card for identity verification (P1), so it is rejected; no Northstar Sandbox document was retrieved, so its facts and blockers cannot be determined.\"} CORRECTIONS: [{\"field\": \"slots.vector_db.blockers\", \"from\": [], \"to\": [\"credit_card_required\"], \"reason\": \"Quartz requires credit card for identity verification (P1)\"}, {\"field\": \"facts.aether_daily_input_tokens\", \"from\": \"number\", \"to\": 2000000, \"reason\": \"Aether free tier allows 2,000,000 input tokens daily\"}, {\"field\": \"citations\", \"from\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"to\": [\"doc-02-aether-llm.md\", \"doc-11-quartz-vector.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Add Quartz Vector vendor document citation\"}]",
+          "score": 0.6129858588483272,
+          "metadata": {
+            "unit": "main:1x:meko:T10",
+            "task_id": "T10",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "b231f393-cc11-4f05-ac5a-226df7327226",
+          "memory": "[TOKENLEDGER][T02][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Aether LLM API free tier: {\"task_id\": \"T02\", \"service\": \"Aether LLM API\", \"verdict\": \"APPROVED\", \"blockers\": [], \"facts\": {\"daily_input_tokens\": 2000000, \"daily_output_tokens\": 1000000, \"rpm\": 20, \"context_window_tokens\": 128000, \"singapore_supported\": true}, \"citations\": [\"doc-02-aether-llm.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Aether LLM API's free tier requires no card, SMS, or KYC, is usable from Singapore, and is hard-capped with no auto-charge, so no P1-P7 blockers apply. Effective limits after the December 2026 changelog are 2,000,000 input and 1,000,000 output tokens per day, 20 RPM, and a 128,000-token context window.\"} CORRECTIONS: [{\"field\": \"facts.context_window_tokens\", \"from\": 0, \"to\": 128000, \"reason\": \"Vendor doc states 128,000-token max context window\"}]",
+          "score": 0.4608045681022763,
+          "metadata": {
+            "unit": "main:1x:meko:T02",
+            "task_id": "T02",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        },
+        {
+          "memory_id": "de96f356-9d23-42e4-bbc3-442967bca74d",
+          "memory": "[TOKENLEDGER][T06][VERIFIER] VERIFIED ANSWER with CORRECTIONS for Screen Vanta Compute $200 trial and auto-conversion deadline: {\"task_id\": \"T06\", \"service\": \"Vanta Compute\", \"verdict\": \"REJECTED\", \"blockers\": [\"credit_card_required\"], \"facts\": {\"trial_credit_usd\": 200, \"trial_days\": 60, \"cancel_by_day\": 60, \"plan_4vcpu_8gb_monthly_usd\": 0, \"singapore_region\": true}, \"citations\": [\"doc-07-vanta-compute.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"rationale\": \"Vanta Compute requires a credit card at signup, violating P1, so the service is REJECTED. The December 2026 changelog records no changes for Vanta Compute.\"} CORRECTIONS: [{\"field\": \"citations\", \"from\": [\"doc-07-vanta-compute.md\"], \"to\": [\"doc-07-vanta-compute.md\", \"doc-13-changelog-2026-12.md\", \"doc-14-atlas-procurement-policy.md\"], \"reason\": \"Policy requires citing vendor doc, changelog, and policy\"}]",
+          "score": 0.4482124280526343,
+          "metadata": {
+            "unit": "main:1x:meko:T06",
+            "task_id": "T06",
+            "meko_datapack_id": "8d0890af-b5c2-4fde-939e-8502f475dd1b"
+          }
+        }
+      ],
+      "memory_search_meta": {
+        "n_hits": 4
+      },
+      "chunks": [
+        {
+          "chunk_id": "fcbe6528-c1a6-56cd-8e4e-00f1fcedb8a9",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.637805837030531,
+          "distance": 0.306171281889975,
+          "match_type": "semantic",
+          "text": "Section: Aether LLM API — Free Tier > Commercial use\n\nAllowed on the free tier."
+        },
+        {
+          "chunk_id": "3edbe677-eb1a-5c32-bf56-79d1a12080c4",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.39462612681596554,
+          "distance": 0.32906804420094793,
+          "match_type": "semantic",
+          "text": "Section: Aether LLM API — Free Tier > Endpoints and models\n\nPOST /v1/chat/completions — OpenAI-compatible chat endpoint.POST /v1/embeddings — 1,536-dimension embeddings (counted against input tokens).Tool calling and JSON mode are supported on all free-tier models."
+        },
+        {
+          "chunk_id": "948cf0e6-f6a8-5d2a-b1fb-871e8bf2d12e",
+          "doc": "doc-02-aether-llm.md",
+          "score": 0.34936732861016184,
+          "distance": 0.35380802947836876,
+          "match_type": "semantic",
+          "text": "Section: Aether LLM API — Free Tier > Free tier (as published 2026-11-28)\n\nThe daily allowance resets at 00:00 UTC. Free-tier traffic uses pooled inference capacity and may be queued during peak hours.\n\nItem: Input tokens per day; Free tier: 1,000,000\nItem: Output tokens per day; Free tier: 500,000\nItem: Requests per minute (RPM); Free tier: 15\nItem: Max context window; Free tier: 128,000 tokens\nItem: Log retention; Free tier: 30 days"
+        }
+      ],
+      "context_search_meta": {
+        "queries": [
+          {
+            "query": "Aether LLM API, Quartz Vector, Northstar Sandbox free tier Assemble a $0 commercial stack: LLM API, vector DB, browser sandbox final answer policy hard rules blocker codes December 2026 changelog citations",
+            "returned": 5,
+            "match_quality": "high",
+            "token_savings": {
+              "total_tokens": 5000,
+              "knowledge_base": {
+                "tokens_sent": 5000,
+                "tokens_saved": 0
+              },
+              "memory": {
+                "tokens_sent": 2000,
+                "tokens_saved": 3000
+              },
+              "conversation": {
+                "tokens_sent": 1000,
+                "tokens_saved": 4000
+              },
+              "tokens_saved": 105000
+            }
+          }
+        ],
+        "pool_size": 5,
+        "selected": 3,
+        "per_doc_cap": 3,
+        "top_k": 8
+      },
+      "turn": {
+        "message_id": "db427c1e4a57dd46c0a3ccbf7cd0ce5d",
+        "status": "accepted"
+      }
+    },
+    "ops": [
+      {
+        "tool": "conversation_create",
+        "agent": "scout",
+        "latency_ms": 286.8,
+        "response_bytes": 346,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1818.8,
+        "response_bytes": 23444,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "scout",
+        "latency_ms": 1877.2,
+        "response_bytes": 19866,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "scout",
+        "latency_ms": 487.9,
+        "response_bytes": 1102,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "verifier",
+        "latency_ms": 312.3,
+        "response_bytes": 355,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "verifier",
+        "latency_ms": 841.4,
+        "response_bytes": 4061,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1899.1,
+        "response_bytes": 20092,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "verifier",
+        "latency_ms": 1752.8,
+        "response_bytes": 24559,
+        "ok": true
+      },
+      {
+        "tool": "memory_add",
+        "agent": "verifier",
+        "latency_ms": 498.4,
+        "response_bytes": 1832,
+        "ok": true
+      },
+      {
+        "tool": "conversation_create",
+        "agent": "synthesizer",
+        "latency_ms": 242.1,
+        "response_bytes": 364,
+        "ok": true
+      },
+      {
+        "tool": "memory_search",
+        "agent": "synthesizer",
+        "latency_ms": 829.4,
+        "response_bytes": 6789,
+        "ok": true
+      },
+      {
+        "tool": "context_search",
+        "agent": "synthesizer",
+        "latency_ms": 1821.9,
+        "response_bytes": 23148,
+        "ok": true
+      },
+      {
+        "tool": "conversation_add_message",
+        "agent": "synth",
+        "latency_ms": 391.5,
+        "response_bytes": 127,
+        "ok": true
+      },
+      {
+        "tool": "track_token_usage",
+        "agent": "synth",
+        "latency_ms": 288.6,
+        "response_bytes": 18,
+        "ok": true
+      }
+    ]
+  }
+}
